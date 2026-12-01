@@ -94,6 +94,7 @@
     --br: #558b2f; --br-ink: #33691e; --br-tint: #eef5e6;
     --mx: #00695c; --mx-ink: #004d40; --mx-tint: #e0f2f1;
     --vn: #c79100; --vn-ink: #6d4c00; --vn-tint: #fff8e1;
+    --au: #00843d; --au-ink: #005a29; --au-tint: #e0f3e8;
     --jp: #8e24aa; --jp-ink: #4a148c; --jp-tint: #f3e5f5;
     --it: #0277bd; --it-ink: #01579b; --it-tint: #e1f5fe;
     --ph: #f4511e; --ph-ink: #bf360c; --ph-tint: #fbe9e7;
@@ -316,6 +317,7 @@
 .f-uk1 { --f: var(--uk1); --f-ink: var(--uk1-ink); --f-tint: var(--uk1-tint); }
 .f-uk2 { --f: var(--uk2); --f-ink: var(--uk2-ink); --f-tint: var(--uk2-tint); }
 .f-ca { --f: var(--ca); --f-ink: var(--ca-ink); --f-tint: var(--ca-tint); }
+.f-au { --f: var(--au); --f-ink: var(--au-ink); --f-tint: var(--au-tint); }
 .f-ie { --f: var(--ie); --f-ink: var(--ie-ink); --f-tint: var(--ie-tint); }
 .f-in { --f: var(--in); --f-ink: var(--in-ink); --f-tint: var(--in-tint); }
 .f-kr { --f: var(--kr); --f-ink: var(--kr-ink); --f-tint: var(--kr-tint); }
@@ -1160,15 +1162,16 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261124-nl-17';
+const DATA_VERSION = '20261201-au-1';
 const FIRST = 1968, LAST = 2026;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
-const REGION_OF = { us: 'americas', icho: 'world', imcho: 'world', bcho: 'europe', at: 'europe', nl: 'europe', gr: 'europe', de: 'europe', pl: 'europe', ca: 'americas', in: 'asia', jee: 'asia', nsec: 'asia', cypan: 'europe', grpan: 'europe', icp: 'world', icx: 'world' };
+const REGION_OF = { us: 'americas', icho: 'world', imcho: 'world', bcho: 'europe', at: 'europe', nl: 'europe', gr: 'europe', de: 'europe', pl: 'europe', ca: 'americas', in: 'asia', jee: 'asia', nsec: 'asia', cypan: 'europe', grpan: 'europe', icp: 'world', icx: 'world', au: 'oceania' };
 const regionOf = key => REGION_OF[key] || 'other';
 const PAGE = 20;
 const STORAGE_KEY = 'eisatopon-chemistry:set:v1';  // same origin as the math and physics banks: keep the keys apart
 
 const COUNTRIES = [
+    { key: 'au', name: 'Australia', flag: '🇦🇺', file: 'Australia-ASOE-problems.json', kind: 'years', scope: 'national', full: 'Australian Science Olympiad Exam (ASOE), Chemistry (National Qualifying Examination until 2011) · problems © Australian Science Innovations · not affiliated with, endorsed by or supported by Australian Science Innovations' },
     { key: 'at', name: 'Austria', flag: '🇦🇹', file: 'Austria-theory-problems.json', kind: 'years', scope: 'national', full: 'Austrian Chemistry Olympiad, national competition, theoretical problems · problems © the Austrian Chemistry Olympiad · not affiliated with, endorsed by or supported by the Austrian Chemistry Olympiad' },
     { key: 'nsec', name: 'India – NSEC', flag: '🇮🇳', file: 'India-NSEC-problems.json', kind: 'years', scope: 'national', full: 'National Standard Examination in Chemistry (IAPT), first stage of the Indian chemistry olympiad · problems © IAPT · not affiliated with, endorsed by or supported by the Indian Association of Physics Teachers' },
     { key: 'in', name: 'India', flag: '🇮🇳', file: 'India-theory-problems.json', kind: 'years', scope: 'national', full: 'Indian National Chemistry Olympiad (INChO, HBCSE-TIFR), theory · problems © HBCSE-TIFR · not affiliated with, endorsed by or supported by HBCSE-TIFR or the Indian Olympiad programme' },
@@ -2294,6 +2297,7 @@ const ORGANISERS = {
     in: () => ({name: 'Indian National Chemistry Olympiad (INChO)', org: 'the Homi Bhabha Centre for Science Education (HBCSE-TIFR)', rights: 'HBCSE-TIFR', aff: 'HBCSE-TIFR or the Indian Olympiad programme'}),
     us: () => ({name: 'U.S. National Chemistry Olympiad (USNCO)', org: 'the American Chemical Society (ACS)', rights: 'the American Chemical Society', aff: 'the American Chemical Society'}),
     ca: () => ({name: 'Canadian Chemistry Contest / Canadian Chemistry Olympiad', org: 'the Chemical Institute of Canada (CIC)', rights: 'the Chemical Institute of Canada', aff: 'the Chemical Institute of Canada'}),
+    au: () => ({name: 'Australian Science Olympiad Exam (ASOE)', part: 'Chemistry', org: 'Australian Science Innovations (ASI)', rights: 'Australian Science Innovations', aff: 'Australian Science Innovations'}),
     nsec: () => ({name: 'National Standard Examination in Chemistry (NSEC)', org: 'the Indian Association of Physics Teachers (IAPT)', rights: 'the Indian Association of Physics Teachers (IAPT)', aff: 'the Indian Association of Physics Teachers'}),
     gr: () => ({name: 'Panhellenic Student Chemistry Competition', org: 'the Association of Greek Chemists (EEX)', rights: 'the Association of Greek Chemists (EEX)', aff: 'the Association of Greek Chemists'}),
     grpan: () => ({name: 'Greek Panhellenic Examinations', part: 'Chemistry', org: 'the Central Examinations Committee of the Greek Ministry of Education', rights: 'the Greek Ministry of Education', aff: 'the Greek Ministry of Education'}),
