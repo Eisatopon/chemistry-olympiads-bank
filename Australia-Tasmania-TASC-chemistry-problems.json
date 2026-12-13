@@ -1,0 +1,1015 @@
+{
+ "competition": "Tasmanian Assessment, Standards and Certification (TASC) — Chemistry CHM415115 external examination (Tasmania, Australia)",
+ "years": [
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Part 1",
+     "title": "Vanadium ion redox and the aluminium-air cell",
+     "problem": "Question 1 (Part 1).\n\na) Acidified $\\ce{VO2+(aq)}$ ions form vanadium(II) ions: $\\ce{V^2+(aq)}$ when they react with zinc metal, forming zinc ions.\n\ni. Use half equations to represent the oxidation and the reduction reactions occurring, identifying the oxidiser as part of your answer.\n\nOxidation half equation:\n\nReduction half equation:\n\nOxidiser:\n\nii. Use oxidation numbers to verify that $\\ce{VO2+(aq)}$ is the strongest oxidiser of the following vanadium-containing ions: $\\ce{VO2+(aq)}$, $\\ce{VOCl2(s)}$ and $\\ce{V^2+(aq)}$.\n\nb) Aluminium–air cells using aqueous electrolytes are one type of battery being investigated for powering vehicles.\n\ni. Explain, in terms of electron structure, why aluminium is a reducer.\n\nii. Use the information provided below to write the overall net cell equation for the aluminium–oxygen cell.\n\n$$\\ce{O2(g) + 2H2O(l) + 4e- -> 4OH-(aq)} \\qquad E^0 = +0.40\\ \\mathrm{V}$$\n\n$$\\ce{Al(OH)4- + 3e- -> Al(s) + 4OH-(aq)} \\qquad E^0 = -2.31\\ \\mathrm{V}$$"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Part 1",
+     "title": "Copper concentration cell",
+     "problem": "Question 2 (Part 1).\n\nA student set up the electrochemical cell at $25\\,^\\circ\\mathrm{C}$ as shown below:\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-2-fig1.png\n\nThe student recorded the $\\textbf{initial voltage}$ of the cell as $\\textbf{+0.16 V}$ at $25\\,^\\circ\\mathrm{C}$.\n\nWhen the voltmeter was replaced with a light bulb, $\\textbf{the solution in half-cell P became darker blue around the copper strip.}$\n\na) Write a half-equation to represent the reaction occurring in half-cell P and state the polarity of the electrode in this half-cell.\n\nHalf-equation:\n\nPolarity of electrode:\n\nb) Calculate the reduction potential of the half-cell P.\n\nc) State why the electrode in half-cell P does not have an electrode potential of $+0.34\\ \\mathrm{V}$.\n\nd) Over time the EMF of the cell dropped to $0\\ \\mathrm{V}$. Give a reason for this observation.\n\ne) Which $\\textbf{two (2)}$ of the following aqueous solutions are unsuitable to use when making the salt bridge for this cell? Justify your answer.\n\n• sodium chloride, $\\ce{NaCl(aq)}$\n\n• barium chloride, $\\ce{BaCl2(aq)}$\n\n• ethanol, $\\ce{C2H5OH(aq)}$\n\nSolution 1:\n\nReason:\n\nSolution 2:\n\nReason:\n\nf) Explain the effect, if any, on the electrochemical cell if the copper electrode in half-cell P is replaced with a silver electrode."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Part 1",
+     "title": "Standard reduction potentials and relative strength of reducers",
+     "problem": "Question 3 (Part 1).\n\nRefer to the Standard Reduction Potentials table (on page 8 of the Information Sheet) to help you answer the following questions.\n\na) Only one pair of the chemicals listed below can exist together in an aqueous solution. Identify the pair of chemicals, explaining your choice.\n\nEither $\\ce{Sn^2+(aq)}$ and $\\ce{Br-(aq)}$\n\nOr $\\ce{Sn^2+(aq)}$ and $\\ce{Fe^3+(aq)}$\n\nb) Three different metals labelled A, B and C undergo a series of experiments to determine their relative strength as reducers.\n\nThese are not the correct symbols for the metals, but use them when answering the questions.\n\nAll solutions have a concentration of $1\\ \\mathrm{mol\\,L^{-1}}$.\n\nExperiment 1\n\n• When metal C is placed in a solution containing $\\ce{B+(aq)}$ ions, $\\ce{C^2+(aq)}$ ions and metal B are produced.\n\nExperiment 2\n\n• When an electrochemical cell is made using a strip of metal A placed in $\\ce{A(NO3)2(aq)}$ and a strip of C placed in $\\ce{C(NO3)2(aq)}$, metal A is the anode.\n\nExperiment 3\n\n• When metal C is placed in a solution of hydrochloric acid, hydrogen gas is given off, but no reaction is observed when metal B is placed in the hydrochloric acid solution.\n\ni. Write an equation to represent the reaction occurring in Experiment 1.\n\nii. Use chemical shorthand notation to represent the electrochemical cell made in Experiment 2.\n\niii. Use the information from the three experiments, and the format of the Standard Reduction Potentials table (on page 8 of the Information Sheet), to write the reduction half equation for each of the metal ions in their appropriate position. Use the reduction half equation for hydrogen ions as a reference:\n\n$$\\ce{2H+(aq) + 2e- <=> H2(g)}$$\n\n[You do not have to indicate how the results from the experiment support your answer, but their inclusion may assist when answering the question.]"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Part 1",
+     "title": "Corrosion of iron nails and galvanised steel",
+     "problem": "Question 4 (Part 1).\n\na) In the 18th century the wooden hull of a ship was covered with a layer of copper plates to help prevent deterioration of the wood. The copper plates were attached with iron nails. A few years later the copper had become detached from the hull in many places because the iron nails had been heavily corroded.\n\ni. Explain this observation, including appropriate half equations in your answer.\n\nCloser inspection revealed that some nails, which were less corroded, had a mixture of brown paper, hair and wool trapped between the nail head and the copper plates.\n\nii. Explain this observation.\n\nb) “Pitting corrosion” can occur in a galvanised water tank when a small hole initially forms. Corrosion grows from this spot.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-4-fig1.png\n\ni. Label the diagram with the anode area, cathode area, electron flow and the cation flow.\n\nii. Explain why the hole grows bigger. You do not need to include equations in your answer."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Part 1",
+     "title": "Electrolytic production of zinc and aluminium",
+     "problem": "Question 5 (Part 1).\n\nAluminium and zinc are commonly used metals. Electrolysis is used to produce both of these metals in Tasmania.\n\na) Explain, writing chemical equations to support your answer, why zinc metal can be produced by the electrolysis of aqueous zinc sulfate, $\\ce{ZnSO4(aq)}$, yet aluminium metal must be produced from molten aluminium oxide.\n\nb) Only one of the electrodes used in the electrolysis process to produce zinc is made of aluminium. State which electrode is made of aluminium, explaining your choice."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Part 2",
+     "title": "Incorrect statements about pH and catalysts",
+     "problem": "Question 6 (Part 2).\n\nThe following three statements are found on internet sites. In terms of chemistry these statements are not correct.\n\na) Statement: The pH scale extends from 0 to 14.\n\nHydrochloric acid solution, $\\ce{HCl(aq)}$ ($M_\\mathrm{r} = 36.46$), with a concentration of $320\\ \\mathrm{g\\,L^{-1}}$, is available at a local hardware shop. By determining the pH of this solution, show that the statement is incorrect.\n\nb) Statement: The pH of pure water is 7.0.\n\nWhat additional information needs to be included to make this statement correct?\n\nc) Statement: UV light acts as a catalyst to speed up the decomposition of hydrogen peroxide into water and oxygen.\n\nJustify that this statement is incorrect, referring to what is meant by a ‘catalyst’ in your answer."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Part 2",
+     "title": "Methanol synthesis: equilibrium and reaction rate",
+     "problem": "Question 7 (Part 2).\n\nMethanol can be produced industrially by the reaction of carbon monoxide gas and hydrogen gas:\n\n$$\\ce{CO(g) + 2H2(g) <=> CH3OH(g)} \\qquad \\Delta H = -91\\ \\mathrm{kJ\\,mol^{-1}}$$\n\na) This reaction is a compromise between the two naturally occurring forces, towards minimum enthalpy and maximum entropy. Identify the direction favoured in each case by circling the correct answer:\n\nMinimum enthalpy favours: forward reaction    back reaction\n\nMaximum entropy favours: forward reaction    back reaction\n\nb) Use Le Chatelier’s Principle to explain the advantage of using a higher pressure on the equilibrium yield of methanol.\n\nThe graph below shows the distribution of molecular energies of a mixture of carbon monoxide and hydrogen at $250\\,^\\circ\\mathrm{C}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-7-fig1.png\n\nc) If the temperature is increased there is an increase in the rate of reaction.\n\ni. Sketch a curve on the graph above to show how the distribution of molecular energies changes when the temperature increases.\n\nii. With reference to the graph on page 4, explain how a small increase in temperature causes a large increase in the rate of reaction.\n\nd) By considering the yield of methanol and rate of reaction, explain why there has to be a compromise on the temperature of the reaction used in the production of methanol."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Part 2",
+     "title": "Ammonia synthesis: energy profile, bond energies and equilibrium",
+     "problem": "Question 8 (Part 2).\n\nConsider the following catalysed reaction, with an $\\textbf{experimental}$ $\\Delta H$:\n\n$$\\ce{N2(g) + 3H2(g) <=> 2NH3(g)} \\qquad \\Delta H = -92\\ \\mathrm{kJ}$$\n\na) The activation energy for the forward reaction is $50\\ \\mathrm{kJ\\,mol^{-1}}$. Complete a labelled potential energy diagram for the reaction between nitrogen and hydrogen.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-8-fig1.png\n\nb) Define the bond energy of nitrogen, $\\ce{N2(g)}$.\n\nc) Use data from the following table to determine the $\\textbf{theoretical}$ $\\Delta H$ for the production of ammonia.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Bond} & \\ce{H-H} & \\ce{N-H} & \\ce{N#N} \\\\ \\hline \\text{Average energy }(\\mathrm{kJ\\,mol^{-1}}) & 436 & 391 & 941 \\\\ \\hline \\end{array}$$\n\nAmmonia is soluble in water. The following equilibrium is established in a sealed bottle:\n\n$$\\ce{NH3(g) + H2O(l) <=> NH4+(aq) + OH-(aq)}$$\n\nd) Which of the reactants, either $\\ce{NH3(g)}$ $\\textbf{or}$ $\\ce{H2O(l)}$, is a Brønsted-Lowry acid? Justify your answer.\n\ne) The contents of the bottle are in dynamic equilibrium, but when the lid is removed, there is the distinctive smell of ammonia. Explain, in terms of equilibrium, what is occurring when the lid is on and when it is removed."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Part 2",
+     "title": "Permanganate–oxalate reaction rates and manganese(II)",
+     "problem": "Question 9 (Part 2).\n\nIdentical quantities of potassium permanganate, colourless sodium oxalate and sulfuric acid solutions are added to separate flasks, labelled A and B. Manganese(II) chloride $\\ce{MnCl2(aq)}$ is also added to flask A.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-9-fig1.png\n\nThe following overall chemical reaction occurs in each flask:\n\n$$\\ce{2MnO4-(aq) + 5C2O4^2-(aq) + 16H+(aq) -> 2Mn^2+(aq) + 10CO2(g) + 8H2O(l)}$$\n\na) Name $\\textbf{two (2)}$ properties of the reactants and/or products that would enable the rate of the reaction to be determined.\n\nThe concentration of the permanganate ion, $[\\ce{MnO4-(aq)}]$, is measured in each flask as the reaction proceeds and the results graphed. The temperature of each flask is the same.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-9-fig2.png\n\nb) Determine the rate of reaction in Flask A at 50 seconds.\n\nc) State the role of the manganese(II) ion, $\\ce{Mn^2+(aq)}$.\n\nd) Explain the shape of the graph representing the reaction in flask B."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Part 2",
+     "title": "Hypochlorous acid and chlorine water equilibria",
+     "problem": "Question 10 (Part 2).\n\nHydrogen and chlorine, often with oxygen, form acids such as hydrochloric acid and hypochlorous acid. Consider a solution of hypochlorous acid:\n\n$$\\ce{HClO(aq) <=> H+(aq) + ClO-(aq)} \\qquad K_\\mathrm{a} = 3\\times10^{-8}$$\n\na) Define $K_\\mathrm{a}$ for hypochlorous acid and use it to state which of the components of the equilibrium mixture of hypochlorous acid has the greatest concentration.\n\nb) The $K_\\mathrm{a}$ value for hydrochloric acid is not usually given in data tables. Account for this fact.\n\nAqueous chlorine reacts with water to form an equilibrium mixture containing hydrochloric acid and hypochlorous acid solutions.\n\nc) Write a chemical equation to represent this equilibrium mixture.\n\nd) Household bleach is an equilibrium mixture containing $\\ce{Cl2(aq)}$, $\\ce{HClO(aq)}$ and $\\ce{ClO-(aq)}$, as well as other ions. The ratio of these three chemical species in the equilibrium mixture is pH dependent.\n\nBy considering the position of the equilibrium when the pH is below 2, predict which of the three chemical species is most abundant. Explain."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Part 3",
+     "title": "Preparation and properties of organic compounds",
+     "problem": "Question 11 (Part 3).\n\nThis question relates to the preparation and properties of some organic compounds.\n\na) Propan-1-ol can be used to prepare propan-1-amine.\n\ni. Using structural formulae for any organic compounds, write a chemical equation to represent this reaction.\n\nii. Both of these organic compounds are very soluble in water. Explain how the presence of the functional groups contributes to this property.\n\nb) Pure ethanal is best made by converting ethanol to ethanal using a copper catalyst rather than using acidified potassium dichromate. Explain.\n\nc) Lactic acid can form a polymer called polylactic acid under suitable conditions.\n\nThe structure of lactic acid is:\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-11-fig1.png\n\nName the type of polymer formed, justifying your choice.\n\n[You are not required to draw the structure of the polymer when answering this question.]\n\nType of polymer:\n\nJustification:"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Part 3",
+     "title": "Identifying compounds X, Y and Z from reactions and an IR spectrum",
+     "problem": "Question 12 (Part 3).\n\nUse the following information to $\\textbf{name}$ the compounds X, Y and Z.\n\n• Compound X has the molecular formula $\\ce{C3H7I}$.\n\n• When heated with a solution of potassium hydroxide, compound Y, with molecular formula $\\ce{C3H8O}$, is formed.\n\n• Reacting compound Y with a suitable oxidiser yields compound Z.\n\n• The IR spectrum of compound Z is given below:\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-12-fig1.png\n\nCompound X:\n\nCompound Y:\n\nCompound Z:"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Part 3",
+     "title": "Structure and polymerisation of styrene",
+     "problem": "Question 13 (Part 3).\n\nThe structure of styrene, $\\ce{C6H5CHCH2}$, can be represented in either of the following ways:\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-13-fig1.png\n\na) By considering the type of carbon to carbon bonds in styrene, explain why $\\textbf{Structure I}$ is the preferred presentation of styrene.\n\nb) Styrene forms a polymer, polystyrene. Draw the structure showing how at least $\\textbf{two (2)}$ monomers form the polymer."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Part 3",
+     "title": "Reactions of a bromoalcohol and related compounds",
+     "problem": "Question 14 (Part 3).\n\nConsider the following:\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-14-fig1.png\n\na) Name compound $\\textbf{A}$.\n\nb) Complete the structural chemical equation to represent the reaction between compound $\\textbf{A}$ and sodium.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-14-fig2.png\n\nc) Name the functional group(s) present in compound $\\textbf{C}$.\n\nd) Compound $\\textbf{A}$ can be dehydrated using concentrated sulfuric acid.\n\ni. Draw the structure of the substance formed.\n\nii. Draw the structure of an isomer of $\\textbf{A}$ that cannot be oxidised by acidified potassium permanganate."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Part 3",
+     "title": "Nitrogen versus air in tyres: gas laws and molecular size",
+     "problem": "Question 15 (Part 3).\n\nNitrogen gas instead of air is used to inflate tyres of an aircraft. Some car companies now offer car owners the option of filling their tyres with nitrogen rather than air, claiming that the tyres have a lower increase in pressure when the tyres heat.\n\na) Explain:\n\ni. How a gas exerts pressure on the walls of a tyre.\n\nii. Why the pressure of the tyre increases as the tyre heats.\n\nb) The tyres of a car experience a $40\\,^\\circ\\mathrm{C}$ increase in temperature on a journey. If dry air is used to inflate a tyre instead of nitrogen, is the increase in pressure the same when the temperature increases? Explain.\n\nc) If a tyre has a volume of $8.5\\ \\mathrm{L}$, how many of these car tyres can be inflated to a pressure of $220\\ \\mathrm{kPa}$ from one $50\\ \\mathrm{L}$ gas cylinder of nitrogen, initially at a pressure of $18\\,000\\ \\mathrm{kPa}$? Assume the temperature remains constant.\n\nOne reason given for using nitrogen rather than air to inflate a tyre is that oxygen in the air can escape through the tyre wall more easily than nitrogen because its molecules are smaller than those of nitrogen.\n\nd) Explain why oxygen molecules are smaller than nitrogen molecules even though the oxygen molecules have a higher molecular mass."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Part 3",
+     "title": "Neon: electron configuration, isoelectronic ions and emission spectra",
+     "problem": "Question 16 (Part 3).\n\na) Write the electron configuration for a neon atom in the ground state using sub-shells.\n\nb) Deduce the formula of the compound that contains $2+$ ions and $3-$ ions that are isoelectronic with neon.\n\nc) An element, such as neon, is able to be identified by its unique emission spectrum. State what is occurring within an atom when an emission spectrum is produced."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Part 3",
+     "title": "Ionisation energies and properties of aluminium",
+     "problem": "Question 17 (Part 3).\n\na) Write an equation to represent the first ionisation of aluminium.\n\nb) The graph below shows the $1^\\mathrm{st}$, $2^\\mathrm{nd}$ and $4^\\mathrm{th}$ ionisation energies for aluminium. Represent the approximate value of the $3^\\mathrm{rd}$ ionisation energy for aluminium on the graph.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-17-fig1.png\n\nc) Aluminium exists as an unstable $1+$ cation (eg $\\ce{AlCl}$), the $2+$ cation is not listed in common references, and the $3+$ cation is the one normally found in compounds (eg $\\ce{AlCl3}$).\n\nExplain these facts, using subshell electron configurations to support your answer.\n\nd) Explain why aluminium is the least reactive of the period 3 metals and chlorine is the most electronegative.\n\nAluminium:\n\nChlorine:"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Part 4",
+     "title": "Titration of hydrochloric acid with sodium carbonate",
+     "problem": "Question 18 (Part 4).\n\nThe concentration of an hydrochloric acid solution was determined by titration techniques. The following reaction occurs:\n\n$$\\ce{2HCl(aq) + Na2CO3(aq) -> 2NaCl(aq) + H2O(l) + CO2(g)}$$\n\n• $25.0\\ \\mathrm{mL}$ of hydrochloric acid solution was placed in a conical flask\n\n• $23.35\\ \\mathrm{mL}$ of a sodium carbonate solution of concentration $0.0729\\ \\mathrm{mol\\,L^{-1}}$ was required for neutralisation.\n\na) Calculate the concentration of the hydrochloric acid used in the titration.\n\nb) This sodium carbonate solution was made by dissolving a known mass of sodium carbonate-10-water, $\\ce{Na2CO3.10H2O}$, in water to make up $250.0\\ \\mathrm{mL}$ of solution. Calculate the mass of solid used."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Part 4",
+     "title": "Heat of combustion of ethanol",
+     "problem": "Question 19 (Part 4).\n\nThe chemical reaction for the complete combustion of ethanol is given below:\n\n$$\\ce{C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)} \\qquad \\Delta H = -1367\\ \\mathrm{kJ}$$\n\na) Calculate the theoretical amount of heat released when $20.0\\ \\mathrm{mL}$ of ethanol ($M_\\mathrm{r} = 46.07$) is burned to produce carbon dioxide and water. The density of ethanol is $0.789\\ \\mathrm{g\\,mL^{-1}}$.\n\nb) A year 12 student determined the experimental heat of combustion, $\\Delta H$, of ethanol using a spirit burner, as shown in the diagram opposite.\n\nThe following measurements were recorded:\n\n• Volume of water heated = $200.0\\ \\mathrm{mL}$\n\n• Mass of ethanol burned = $1.75\\ \\mathrm{g}$\n\n• Initial temperature of water = $20.2\\,^\\circ\\mathrm{C}$\n\n• Final temperature of water = $73.5\\,^\\circ\\mathrm{C}$\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2021-19-fig1.png\n\nUse these values to calculate the $\\textbf{experimental}$ heat of reaction.\n\nThe following information has been repeated for your convenience.\n\nThe chemical reaction for the complete combustion of ethanol is given below:\n\n$$\\ce{C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)} \\qquad \\Delta H = -1367\\ \\mathrm{kJ}$$\n\nc) Use the following extra information:\n\n$$\\ce{CO(g) + 1/2O2(g) -> CO2(g)} \\qquad \\Delta H = -283\\ \\mathrm{kJ}$$\n\nto find the heat reaction of the $\\textbf{incomplete}$ combustion of ethanol represented below:\n\n$$\\ce{C2H5OH(l) + 2O2(g) -> 2CO(g) + 3H2O(l)}$$"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Part 4",
+     "title": "Permanganate titration of hydrogen peroxide",
+     "problem": "Question 20 (Part 4).\n\nIn some research the amount of hydrogen peroxide, $\\mathrm{H_2 0_2}$, in a solution is routinely analysed by titrating with acidified potassium permanganate solution. The balanced equation for this reaction indicates that 5 moles of the hydrogen peroxide reacts with 2 moles of the permanganate ion.\n\na) Show that $1.00\\ \\mathrm{mL}$ of an acidified $0.020\\ \\mathrm{mol\\,L^{-1}}$ potassium permanganate solution reacts completely with $1.7\\ \\mathrm{mg}$ of hydrogen peroxide.\n\nThe hydrogen peroxide content in disinfectant is analysed using this technique.\n\n• The weight of the disinfectant is $0.334\\ \\mathrm{g}$.\n\n• The endpoint of the titration is $5.34\\ \\mathrm{mL}$ when a $0.020\\ \\mathrm{mol\\,L^{-1}}$ acidified potassium permanganate solution is used.\n\nb) Determine the percentage by mass of hydrogen peroxide in the disinfectant. Give your answer to the correct number of significant figures."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Part 4",
+     "title": "pH after sodium in water and limiting reagent for magnesium and acid",
+     "problem": "Question 21 (Part 4).\n\na) When $1.08 \\times 10^{-2}\\ \\mathrm{mol}$ of sodium is placed in $500\\ \\mathrm{mL}$ of water the following reaction occurs:\n\n$$\\ce{2Na(s) + 2H2O(l) -> 2NaOH(aq) + H2(g)}$$\n\nCalculate the pH of the resulting solution at $25\\,^\\circ\\mathrm{C}$, assuming a negligible loss of water.\n\nb) Magnesium ribbon reacts with hydrochloric acid according to the following equation:\n\n$$\\ce{Mg(s) + 2H+(aq) -> Mg^2+(aq) + H2(g)}$$\n\n$0.635\\ \\mathrm{g}$ of magnesium is added to $50.0\\ \\mathrm{mL}$ of hydrochloric acid solution of concentration $0.980\\ \\mathrm{mol\\,L^{-1}}$.\n\ni. Show that magnesium is in excess.\n\nii. Calculate the concentration of the cation(s) in solution after the reaction is complete."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Part 4",
+     "title": "Equilibrium calculations: ethanoic acid and a gaseous system",
+     "problem": "Question 22 (Part 4).\n\na) Ethanoic acid is a weak acid:\n\n$$\\ce{CH3COOH(aq) <=> CH3COO-(aq) + H+(aq)} \\qquad K_\\mathrm{a} = 1.76\\times10^{-5}$$\n\nAn ethanoic acid solution contains the following concentrations:\n\n$[\\ce{CH3COO-(aq)}] = 1.2\\times10^{-3}\\ \\mathrm{mol\\,L^{-1}}$\n\n$[\\ce{H+(aq)}] = 8.3\\times10^{-6}\\ \\mathrm{mol\\,L^{-1}}$\n\n$[\\ce{CH3COOH(aq)}] = 1.5\\times10^{-3}\\ \\mathrm{mol\\,L^{-1}}$\n\nShow that this solution is not at equilibrium.\n\nb) Consider the following equilibrium reaction:\n\n$$\\ce{E(g) + 2F(g) <=> 2G(g)}$$\n\ni. $2.0\\ \\mathrm{mol}$ of gas E was heated with $1.0\\ \\mathrm{mol}$ of gas F in a sealed container. When equilibrium was established there was $0.8\\ \\mathrm{mol}$ of gas G present. Calculate the amount, $\\textbf{in moles}$, of E and F in this equilibrium mixture.\n\nii. At another temperature an equilibrium mixture of the gases in a $1.50\\ \\mathrm{L}$ sealed container has $2.50\\ \\mathrm{mol}$ of gas E, $1.20\\ \\mathrm{mol}$ of gas F and $0.85\\ \\mathrm{mol}$ of gas G.\n\nCalculate the value of the equilibrium constant, $K_\\mathrm{c}$, at this temperature."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Part 4",
+     "title": "Gas volume from potassium chlorate and oxygen in a zinc–air battery",
+     "problem": "Question 23 (Part 4).\n\nThese questions involve the production of gases in chemical reactions.\n\na) Oxygen gas is produced when a sample of potassium chlorate, $\\ce{KClO3}$, is heated:\n\n$$\\ce{2KClO3(s) -> 2KCl(s) + 3O2(g)}$$\n\n$50.2\\ \\mathrm{mL}$ of gas is collected at $20.0\\,^\\circ\\mathrm{C}$ and $98.2\\ \\mathrm{kPa}$. Calculate the mass of potassium chlorate used, assuming the reaction goes to completion. ($M_\\mathrm{r}(\\ce{KClO3}) = 122.5$)\n\nb) In a zinc–air battery the following half-equation represents the cathode reaction:\n\n$$\\ce{O2(g) + 2H2O(l) + 4e- -> 4OH-(aq)}$$\n\nThe article about the zinc–air battery on the Wikipedia website claims that the oxygen in 1 litre of air is required for one ampere-hour of capacity used.\n\nVerify the accuracy of the claim, given the following information:\n\n• Air contains $21\\%$ oxygen by volume.\n\n• $1$ ampere-hour is equivalent to $3600\\ \\mathrm{C}$.\n\n• Assume standard laboratory conditions."
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Section A",
+     "title": "Galvanic cell with iron and copper half-cells",
+     "problem": "Question 1 (Section A).\n\nAn electrochemical cell is constructed using:\n\n• a half-cell with a platinum rod in a solution containing $1.00\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{FeCl2(aq)}$ and $1.00\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{FeCl3(aq)}$\n\n• a half cell with a copper rod in $1.00\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{CuCl2(aq)}$\n\n• connecting wires, a voltmeter and a sodium nitrate salt bridge.\n\na) Complete the diagram below, showing:\n\n• the anode and the cathode and their polarities\n\n• the ions present in each half-cell\n\n• the direction of electron flow\n\n• the direction of ion flow through the salt bridge\n\n• the placement of the voltmeter.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-1-fig1.png\n\nb) Write the anode, cathode and overall equations that describe this electrochemical cell.\n\nAnode equation:\n\nCathode equation:\n\nOverall equation:\n\nc) Calculate the maximum voltage expected on the voltmeter as the cell operates.\n\nd) Explain what will happen to the cell if the $\\ce{Fe^2+, Fe^3+}\\,|\\,\\mathrm{Pt}$ half-cell is replaced with an $\\ce{Fe^2+}\\,|\\,\\mathrm{Fe}$ half-cell."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Section A",
+     "title": "Disproportionation of chlorate",
+     "problem": "Question 2 (Section A).\n\nIn some reactions, one species can be both oxidised and reduced. These reactions are called “disproportionation reactions”. When melted (molten), potassium chlorate $\\ce{KClO3}$ undergoes a disproportionation reaction in which the chlorate ion ($\\ce{ClO3-}$) produces both the perchlorate ion ($\\ce{ClO4-}$) and the chloride ion.\n\na) Complete the table below to show the oxidation state of chlorine in the species shown.\n\n$$\\begin{array}{|l|c|}\\hline \\text{Species} & \\text{Oxidation state of chlorine} \\\\ \\hline \\text{Chlorate ion, }\\ce{ClO3-} & \\\\ \\hline \\text{Perchlorate ion, }\\ce{ClO4-} & \\\\ \\hline \\end{array}$$\n\nb)\n\ni. Write the redox half-equation for the reaction of chlorate ions to give chloride ions.\n\nii. Identify this reaction as oxidation or reduction.\n\nc) Write the redox half-equation for the reaction of chlorate ions to give perchlorate ions.\n\nd) Write a balanced net ionic equation for the disproportionation of the chlorate ion.\n\ne) Explain how this reaction can occur even though the species involved are not aqueous."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Section A",
+     "title": "Electrolytic and galvanic cells, extraction of aluminium",
+     "problem": "Question 3 (Section A).\n\nThe discovery of electricity revolutionised chemistry because it allowed reactive metals such as aluminium to be extracted from their salts.\n\na) Identify the key difference between electrolytic cells and galvanic cells in terms of energy.\n\nb) Every year, a huge amount of energy is used to melt an aluminium salt so that electrolysis of $\\ce{Al^3+(l)}$ can occur. Explain why aluminium cannot be obtained by electrolysing a solution of $\\ce{Al^3+(aq)}$. Include relevant half-equation(s).\n\nc) Identify a salt which would give the same products regardless of whether electrolysis were carried out on its molten salt or aqueous solution using inert electrodes. Explain your answer."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Section A",
+     "title": "Electrolysis of sodium chloride",
+     "problem": "Question 4 (Section A).\n\nSodium chloride solution is an extremely abundant resource (think: seawater!). Apart from a supply of solid $\\ce{NaCl}$, concentrated $\\ce{NaCl(aq)}$ (known as “brine”) is used to produce over 50 million tonnes of sodium hydroxide annually.\n\na) Complete the following table about the electrolysis of sodium chloride using inert electrodes.\n\n$$\\begin{array}{|l|c|c|}\\hline \\text{Substance electrolysed} & \\text{Anode product(s)} & \\text{Cathode product(s)} \\\\ \\hline \\text{Molten }\\ce{NaCl} & & \\\\ \\hline \\text{Dilute aqueous }\\ce{NaCl} & & \\\\ \\hline \\end{array}$$\n\nb) Write the anode and cathode half-equations for the electrolysis of concentrated $\\ce{NaCl(aq)}$ (using inert electrodes). Use these to write the net ionic equation and balanced chemical equation for the reaction.\n\nAnode half-equation:\n\nCathode half-equation:\n\nNet ionic equation:\n\nBalanced chemical equation:"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Section A",
+     "title": "Electroplating and corrosion of iron",
+     "problem": "Question 5 (Section A).\n\nAn important application of electrolysis is electroplating. For example, an iron object could be coated with zinc by electroplating, to help prevent corrosion.\n\na) What is the term used for an iron object covered with a layer of zinc?\n\nb) In the space below, draw a labelled diagram to show how an iron object could be electroplated with zinc. Include relevant half-equations.\n\nc) An iron nail was used to attach a sign to a wooden fence post (the sign has since fallen off). Explain how the nail corrodes over time. Include relevant half-equation(s) in your response.\n\nd) Explain how the zinc coating protects the iron object from corrosion, even if the zinc coating is damaged. Equations are not required."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Section B",
+     "title": "Equilibrium of nitrosyl chloride decomposition",
+     "problem": "Question 6 (Section B).\n\nConsider the equilibrium reaction\n\n$$\\ce{2NOCl(g) <=> 2NO(g) + Cl2(g)}$$\n\na) Write the equilibrium constant expression for this reaction.\n\nb) Predict which reaction (forward or reverse) favours maximum entropy. Explain your answer.\n\nc) Predict whether the forward reaction is exothermic or endothermic. Explain your answer."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Section B",
+     "title": "Haber-Bosch process and equilibrium",
+     "problem": "Question 7 (Section B).\n\nAmmonia is a very important industrial and agricultural chemical; about 176 million tonnes of it are produced annually. The majority is produced by the Haber-Bosch process, which can be summarised by the following equation:\n\n$$\\ce{3H2(g) + N2(g) <=> 2NH3(g)} \\qquad \\Delta H = -92\\ \\mathrm{kJ\\,mol^{-1}}$$\n\na) Explain the effect of increased temperature on:\n\ni. the rate of reaction.\n\nii. the yield of ammonia.\n\nb) Identify how these two (2) effects are taken into account in an industrial process, such as this one.\n\nc) The graph below shows an equilibrium mixture of nitrogen, hydrogen and ammonia.\n\n• At time “A” there is a rapid addition of nitrogen gas.\n\n• A new equilibrium is established by time “B”.\n\nShow this on the graph below, continuing your lines until time “C”.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-7-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Section B",
+     "title": "Enthalpy of combustion of butan-1-ol",
+     "problem": "Question 8 (Section B).\n\nA class was given the task of determining the enthalpy of combustion of butan-1-ol:\n\n$$\\ce{C4H9OH(l) + 6O2(g) -> 4CO2(g) + 5H2O(l)} \\qquad \\Delta H = ???$$\n\nHalf of the students chose to use calorimetry, and they set up the equipment as shown. These students collected the following data:\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-8-fig1.png\n\nMass of water used: $100.0\\ \\mathrm{g}$\n\nInitial temperature of water: $25.0\\,^\\circ\\mathrm{C}$\n\nFinal temperature of water: $31.5\\,^\\circ\\mathrm{C}$\n\nMass of butan-1-ol burned: $0.152\\ \\mathrm{g}$\n\n$M$ (butan-1-ol): $74.12\\ \\mathrm{g\\,mol^{-1}}$\n\na) Calculate the heat of combustion of butan-1-ol using these students’ results. Express your answer in $\\mathrm{kJ\\,mol^{-1}}$.\n\nb) The other half of the students chose to use bond energies to calculate the enthalpy of combustion. They found the following average bond energy values in a chemistry textbook.\n\n$$\\begin{array}{|c|c||c|c|}\\hline \\text{Bond type} & \\text{Bond energy (kJ)} & \\text{Bond type} & \\text{Bond energy (kJ)} \\\\ \\hline \\ce{C-H} & 413 & \\ce{C=O} & 745 \\\\ \\hline \\ce{C-C} & 347 & \\ce{O-H} & 467 \\\\ \\hline \\ce{C=C} & 614 & \\ce{O=O} & 495 \\\\ \\hline \\ce{C-O} & 358 & \\ce{O-O} & 146 \\\\ \\hline \\end{array}$$\n\nUse bond energies to calculate the enthalpy of combustion of butan-1-ol.\n\nc) Identify one (1) limitation of each method.\n\nCalorimetry method:\n\nUsing bond energies:"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Section B",
+     "title": "Contact process: energy profile and catalysis",
+     "problem": "Question 9 (Section B).\n\nMore sulfuric acid is produced industrially worldwide every year than any other chemical. The reaction of sulfur dioxide gas with oxygen gas to produce sulfur trioxide gas is the key step in the process. The reaction is very slow without a catalyst and $\\textbf{releases 99 kJ of energy per mole of }\\mathbf{SO_2}\\textbf{ consumed.}$\n\na) Write a balanced chemical equation for this reaction, including the $\\Delta H$ term.\n\nb) Use the axes below to draw an energy profile diagram for the uncatalysed conversion of $\\ce{SO2}$ to $\\ce{SO3}$.\n\nLabel your diagram with the following:\n\n• specific reactants and products\n\n• enthalpy change ($\\Delta H$)\n\n• activation energy ($E_\\mathrm{A}$)\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-9-fig1.png\n\nc) Industrially, a vanadium-based catalyst is used to increase the rate of this reaction. Use a dashed line (- - - -) on the diagram to show how the energy profile diagram changes with the addition of a catalyst.\n\nd) Does $\\Delta H$ change with the addition of a catalyst? Explain.\n\ne) Outline how a catalyst changes the rate of a chemical reaction."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Section B",
+     "title": "Rate of reaction of calcium carbonate with ethanoic acid",
+     "problem": "Question 10 (Section B).\n\nIn an investigation into rate of reaction, a group of students reacted solid calcium carbonate with $0.1\\ \\mathrm{mol\\,L^{-1}}$ ethanoic acid (acetic acid). They collected the gas as it was produced in a graduated gas syringe.\n\nIn the first part of their investigation they reacted large pieces of $\\ce{CaCO3}$ with excess $0.1\\ \\mathrm{mol\\,L^{-1}}$ ethanoic acid at $\\textbf{25}\\,\\textbf{^\\circ\\mathrm{C}}$.\n\nThe results of this part of their experiment are shown in the graph below.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-10-fig1.png\n\na) At what time was the limiting reagent completely consumed?\n\nb) Calculate the rate of gas formation over the first 5 seconds of the experiment.\n\nc) The students could not find a catalyst for this reaction in the chemical literature. Suggest one (1) other method that the students could use to increase the rate of reaction at $25\\,^\\circ\\mathrm{C}$. Explain using Collision Theory.\n\nMethod:\n\nExplanation:\n\nd) Draw a line on the graph on page 10 to show the effect of the change you have identified above.\n\ne) Two (2) students predicted the pH of the ethanoic acid before the reaction. Student A predicted it would be 1, whereas student B predicted it would be closer to 3. Which student is correct? Justify your answer by suggesting reasons for both predictions. Precise calculations are not necessary."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Section C",
+     "title": "Electron configurations and ionic radii",
+     "problem": "Question 11 (Section C).\n\nAtoms can exist in the ground state or they can become excited by the absorption of energy.\n\na) An excited atom has the electron configuration $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^4\\,4s^1$. Write the ground state electron configuration of this atom.\n\nb) Another atom, in the ground state, has the electron configuration $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,3d^{10}\\,4s^1$.\n\ni. Identify the element.\n\nii. What is the electron configuration of the $2+$ ion of this element?\n\nc) Arrange the ions $\\ce{Ca^2+}$, $\\ce{S^2-}$, $\\ce{Cl-}$ and $\\ce{K+}$ in order of increasing ionic radius, explaining your choice."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Section C",
+     "title": "Gas laws and diving tank",
+     "problem": "Question 12 (Section C).\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-12-fig1.png\n\nA $12.2\\ \\mathrm{L}$ tank of air, which divers use to breathe underwater, has a pressure of $210\\ \\mathrm{atm}$ at $30.0\\,^\\circ\\mathrm{C}$.\n\na) Calculate the volume that this air would occupy if it were released from the tank at $1.0\\ \\mathrm{atm}$.\n\nb) In the water, the tank and the air in it cool to $16.0\\,^\\circ\\mathrm{C}$. Calculate the pressure inside the full tank at $16.0\\,^\\circ\\mathrm{C}$.\n\nc) Air contains 21% oxygen gas by volume. Breathing oxygen at a partial pressure greater than $1.6\\ \\mathrm{atm}$ can cause convulsions and death due to oxygen toxicity.\n\nA diver at a depth of $45\\ \\mathrm{m}$ breathes air at a pressure of $5.5\\ \\mathrm{atm}$. Would they be at risk of oxygen toxicity? Explain.\n\nd) A particular gas has the $P$ vs $PV$ relationship shown below. Is this gas an ideal gas? Explain.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-12-fig2.png"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Section C",
+     "title": "Periodic trends in Period 3 and Group I",
+     "problem": "Question 13 (Section C).\n\nThe table below shows first ionisation energy (1st IE, $\\mathrm{kJ\\,mol^{-1}}$) and atomic radius (pm) for elements in Period 3, sodium to chlorine. One picometre (pm) is $10^{-12}\\ \\mathrm{m}$.\n\n$$\\begin{array}{|l|c|c|c|c|c|c|c|}\\hline & \\text{Na} & \\text{Mg} & \\text{Al} & \\text{Si} & \\text{P} & \\text{S} & \\text{Cl} \\\\ \\hline \\text{1st IE } (\\mathrm{kJ\\,mol^{-1}}) & 490 & 730 & 580 & 780 & 1060 & 1000 & 1250 \\\\ \\hline \\text{Atomic radius (pm)} & 190 & 145 & 118 & 111 & 98 & 88 & 79 \\\\ \\hline \\end{array}$$\n\na) Explain the trend in atomic radius moving across Period 3, from sodium to chlorine.\n\nb) Define the term: first ionisation energy.\n\nc) Explain why the first ionisation energy of aluminium is less than that of magnesium.\n\nd) Explain the trend in first ionisation energy moving down Group I."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Section C",
+     "title": "Naming and formulae of organic compounds",
+     "problem": "Question 14 (Section C).\n\nComplete the following tables about $\\textbf{two (2)}$ organic compounds.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-14-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Section C",
+     "title": "Isomers of C4H8 and their reactions",
+     "problem": "Question 15 (Section C).\n\nTwo isomers of $\\ce{C4H8}$ (Isomer A and Isomer B) react as follows.\n\n$$\\begin{array}{|l|l|}\\hline \\textbf{Isomer A – reactions} & \\textbf{Product(s) and notes} \\\\ \\hline \\ce{Br2}\\text{ added} & \\text{Immediate decolouration} \\\\ \\hline \\ce{H2O(g)}\\text{ added (with }\\ce{H+}\\text{ catalyst)} & \\text{Two products form. When these are reacted with }\\ce{Cr2O7^2-}/\\ce{H+}\\text{, one produces an aldehyde and the other a ketone.} \\\\ \\hline \\end{array}$$\n\n$$\\begin{array}{|l|l|}\\hline \\textbf{Isomer B – reactions} & \\textbf{Product(s) and notes} \\\\ \\hline \\ce{Br2}\\text{ added} & \\text{Immediate decolouration} \\\\ \\hline \\ce{H2O(g)}\\text{ added (with }\\ce{H+}\\text{ catalyst)} & \\text{One product forms - Compound C. Compound C reacts with }\\ce{Cr2O7^2-}/\\ce{H+}\\text{ to produce Compound D.} \\\\ \\hline \\end{array}$$\n\na) What information about isomers A and B is provided by the reaction with $\\ce{Br2}$?\n\nb) What additional information about isomers A and B is provided by the results of the reaction with steam?\n\nc) Draw and name Isomer A and Compound D.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Isomer A} & \\text{Compound D} \\\\ \\hline \\text{Structural formula:}\\ \\ & \\text{Structural formula:}\\ \\ \\\\ & \\\\ & \\\\ \\hline \\text{Name:} & \\text{Name:} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Section C",
+     "title": "Esters: preparation, IR spectra and boiling points",
+     "problem": "Question 16 (Section C).\n\nEsters are extremely important chemicals in the food, flavouring and perfume industries.\n\na) Ethyl ethanoate can be prepared by heating ethanol and ethanoic acid (with a catalyst) in an equilibrium reaction. $\\textbf{After the reaction, unreacted ethanoic acid (and the catalyst) is removed from the product mixture by reacting with sodium carbonate solution}$.\n\nUsing molecular formulas, write a balanced chemical equation for the reaction between sodium carbonate and ethanoic acid.\n\nb) Ethyl ethanoate was prepared as outlined above, and the product mixture was separated into its components. As expected, it was found to contain two (2) organic compounds. The IR spectrum of each of these is shown below.\n\nIdentify the compound that produces each spectrum, giving one (1) reason for each choice.\n\ni. Spectrum A\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-16-fig1.png\n\nii. Spectrum B\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-16-fig2.png\n\nc) Using structural formulas for all organic compounds, write a chemical equation to show the preparation of a different ester, propyl methanoate.\n\nAlkanes and alcohols with the same number of carbon atoms have very different boiling points, as shown in the table below.\n\n$$\\begin{array}{|l|c|}\\hline \\text{Compound} & \\text{Boiling point } (^\\circ\\mathrm{C}) \\\\ \\hline \\text{Ethane} & -89 \\\\ \\hline \\text{Ethanol} & 78 \\\\ \\hline \\end{array}$$\n\nd) Explain why ethane and ethanol have such different boiling points."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Section C",
+     "title": "Addition polymers and polylactic acid",
+     "problem": "Question 17 (Section C).\n\nThe compound shown below can be used in an $\\textbf{addition polymerisation}$ reaction.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-17-fig1.png\n\na) Draw a segment of the addition polymer produced, showing $\\textbf{three (3)}$ monomer units.\n\nAnother important polymer (because it is biodegradable) is known as polylactic acid, or PLA. PLA is made from the monomer lactic acid, and a segment of PLA is shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-17-fig2.png\n\nb) Deduce the $\\textbf{structure and systematic name}$ of the monomer, lactic acid."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Section D",
+     "title": "Enthalpy of formation of benzene by Hess's law",
+     "problem": "Question 18 (Section D).\n\nThe equation for the formation of benzene from its elements is shown below (Equation 1). It is not possible to measure the enthalpy change for this reaction because hydrogen and carbon will not react to make benzene.\n\n$$\\text{Equation 1: }\\ce{3H2(g) + 6C(s) -> C6H6(l)}$$\n\nThe enthalpy of formation of benzene (Equation 1 above) can be calculated using Hess’s Law and the combustion reactions shown below.\n\na) Use the combustion reactions shown below, and their enthalpy changes, to calculate $\\Delta H$ for Equation 1 above.\n\n$$\\begin{array}{ll} \\text{Equation 2: }\\ce{C6H6(l) + 15/2 O2(g) -> 6CO2(g) + 3H2O(l)} & \\Delta H = -3267\\ \\mathrm{kJ\\,mol^{-1}} \\\\ \\text{Equation 3: }\\ce{H2(g) + 1/2 O2(g) -> H2O(l)} & \\Delta H = -286\\ \\mathrm{kJ\\,mol^{-1}} \\\\ \\text{Equation 4: }\\ce{C(s) + O2(g) -> CO2(g)} & \\Delta H = -394\\ \\mathrm{kJ\\,mol^{-1}} \\end{array}$$\n\nb) How much energy would be released if $39.00\\ \\mathrm{g}$ of benzene ($M = 78.11\\ \\mathrm{g\\,mol^{-1}}$) were completely combusted?"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Section D",
+     "title": "Analysis of iron: empirical formula and permanganate titration",
+     "problem": "Question 19 (Section D).\n\nA team of chemists with different areas of interest collaborated in the analysis of iron in their local environment.\n\nA geochemist analysed a sample of “hydrated iron carbonate” to determine the empirical formula of the mineral, including the degree of hydration.\n\nThe geochemist took a sample of mass $100.0\\ \\mathrm{g}$ and found that the sample contained:\n\n• 24.94% Fe\n\n• 5.36% C\n\n• 5.40 % H\n\n• 64.30% O\n\na) Use the information above to calculate the empirical formula (including degree of hydration) of the hydrated iron carbonate.\n\nb) An analytical chemist measured the concentration of $\\ce{Fe^2+}$ in an underground river. The chemist took a $10.0\\ \\mathrm{mL}$ sample of the river water, and analysed it as follows:\n\n• the $10.0\\ \\mathrm{mL}$ of river water was diluted to $100.0\\ \\mathrm{mL}$.\n\n• three $20.00\\ \\mathrm{mL}$ samples of the diluted river water were titrated with $0.01053\\ \\mathrm{mol\\,L^{-1}}$ acidified potassium permanganate solution.\n\nThe analysis was based on the following chemical reaction:\n\n$$\\ce{MnO4-(aq) + 5Fe^2+(aq) + 8H+(aq) -> 5Fe^3+(aq) + Mn^2+(aq) + 4H2O(l)}$$\n\nSome of the titration data is shown in the table below.\n\n$$\\begin{array}{|l|c|c|c|}\\hline & \\text{Titration 1} & \\text{Titration 2} & \\text{Titration 3} \\\\ \\hline \\text{Titre }\\ce{MnO4-}\\ (\\mathrm{mL}) & 24.44 & 24.40 & 24.42 \\\\ \\hline \\end{array}$$\n\ni. Show that the average number of moles of $\\ce{MnO4-}$ delivered from the burette was about $2.6\\times10^{-4}$ moles.\n\nii. Calculate the concentration of iron(II) ions in the original water sample in $\\mathrm{mol\\,L^{-1}}$ to the correct number of significant figures."
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Section D",
+     "title": "Precipitation of silver sulfate",
+     "problem": "Question 20 (Section D).\n\nIn order to produce a sample of silver sulfate, a laboratory technician added $25.0\\ \\mathrm{mL}$ of $0.255\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{H2SO4}$ to $50.0\\ \\mathrm{mL}$ of a $3.26\\ \\mathrm{g}/100\\ \\mathrm{mL}$ solution of silver nitrate.\n\nUseful information:\n\n$M(\\ce{AgNO3}) = 169.9\\ \\mathrm{g\\,mol^{-1}}$\n\n$M(\\ce{Ag2SO4}) = 311.9\\ \\mathrm{g\\,mol^{-1}}$\n\na) Show that the concentration of the silver nitrate solution was approximately $0.2\\ \\mathrm{mol\\,L^{-1}}$.\n\nb) Show that approximately $6\\times10^{-3}$ moles of sulfuric acid were added.\n\nc) Calculate the mass of silver sulfate that would be produced in this reaction:\n\n$$\\ce{2AgNO3(aq) + H2SO4(aq) -> Ag2SO4(s) + 2HNO3(aq)}$$\n\nd) Calculate the mass of sodium hydroxide needed to neutralise the remaining solution."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Section D",
+     "title": "Equilibrium constant for dissociation of A",
+     "problem": "Question 21 (Section D).\n\nCompound A dissociates as shown below:\n\n$$\\ce{3A(g) <=> 2B(g) + C(g)}$$\n\na) At a particular temperature, a closed $2.0\\ \\mathrm{L}$ container initially contains $1.2$ moles of A. At equilibrium $0.75$ moles of A remain. Determine the value of the equilibrium constant at the temperature used.\n\nb) When a similar mixture of the three gases is analysed (at the same temperature), the following concentrations (in $\\mathrm{mol\\,L^{-1}}$) are determined:\n\n$[\\mathrm{A}] = 0.600$\n\n$[\\mathrm{B}] = 0.126$\n\n$[\\mathrm{C}] = 0.153$\n\nIs this mixture at equilibrium? Justify your answer with a calculation and if the mixture is not at equilibrium, predict whether the forward or reverse reaction is favoured."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Section D",
+     "title": "Electrolysis of copper and gold solutions in series",
+     "problem": "Question 22 (Section D).\n\nTwo (2) electrolytic cells were connected in series, with a current of $1.55\\ \\mathrm{A}$ flowing through each cell. The first cell contained a solution of copper(II) ions, and the second contained a solution of gold(III) ions (as nitrates in both cases).\n\na) Calculate the time the current was flowing if $1.87\\ \\mathrm{g}$ of copper was deposited in the first cell.\n\nb) Calculate the mass of gold produced in the second cell."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Section D",
+     "title": "Carbon dioxide cylinder of a soda water maker",
+     "problem": "Question 23 (Section D).\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2022-23-fig1.png\n\nSoda water (carbonated water) can be made by forcing carbon dioxide gas to dissolve in a bottle of water (visible on the left of the photo).\n\nThe carbon dioxide cylinder shown on the right of the photo has a capacity of $0.605\\ \\mathrm{L}$, and when full contains $400.0\\ \\mathrm{g}$ of $\\ce{CO2}$ gas.\n\na) Show that there are approximately nine (9) moles of $\\ce{CO2}$ in the cylinder.\n\nb) Calculate the pressure (in $\\mathrm{kPa}$) inside a full carbon dioxide cylinder at $25\\,^\\circ\\mathrm{C}$.\n\nc) Calculate the number of $\\ce{CO2}$ molecules inside the full cylinder."
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Section D",
+     "title": "Mixing barium hydroxide and hydrochloric acid",
+     "problem": "Question 24 (Section D).\n\nA laboratory technician mixes two (2) solutions. They add $25.00\\ \\mathrm{mL}$ of $1.225\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{Ba(OH)2(aq)}$ to $35.00\\ \\mathrm{mL}$ of $1.086\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{HCl}$. When these solutions were mixed the reaction that occurred was:\n\n$$\\ce{Ba(OH)2(aq) + 2HCl(aq) -> BaCl2(aq) + 2H2O(l)}$$\n\na) Show that approximately $0.04$ mol of $\\ce{HCl}$ were added.\n\nb) Show that approximately $0.03$ mol of $\\ce{Ba(OH)2}$ were added.\n\nc) Show that there were approximately $0.01$ mol of $\\ce{Ba(OH)2}$ in excess when the solutions were mixed.\n\nd) Calculate the pH of the final solution."
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Section A",
+     "title": "Oxidation states of vanadium and redox equations",
+     "problem": "Question 1 (Section A).\n\nVanadium is an element which can exist in a range of oxidation states.\n\na) Identify the oxidation number of vanadium in the following ions and compounds.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Compound} & \\text{Oxidation number of vanadium} \\\\ \\hline \\ce{V^3+} & \\\\ \\hline \\ce{VO2+} & \\\\ \\hline \\ce{V2O4} & \\\\ \\hline \\ce{NH4VO3} & \\\\ \\hline \\end{array}$$\n\nTable 1\n\nb) In which of these vanadium ions and compounds is vanadium the strongest reducing agent? Justify your choice.\n\nc) With reference to the oxidation state of vanadium, explain whether vanadium is oxidised or reduced in the following reaction.\n\n$$\\ce{2V2O4(s) + O2(g) -> 2V2O5(s)}$$\n\nd) Vanadium ions, $\\ce{V^3+}$, react with nitric acid, $\\ce{NO3-}$, in acidic solution to form aqueous vanadyl ions, $\\ce{VO^2+}$, and nitric oxide gas, NO.\n\nDetermine the balanced redox reaction using the half-equation method."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Section A",
+     "title": "Copper-chromium electrochemical cell",
+     "problem": "Question 2 (Section A).\n\nA student constructed an electrochemical cell using a copper electrode in a solution of $\\ce{Cu^2+}$ ions and a chromium electrode in a solution of $\\ce{Cr^3+}$ ions as shown in Figure 1.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-2-fig1.png\n\nFigure 1: Diagram of an electrochemical cell, showing a copper electrode and chromium electrode in solutions.\n\na) Label Figure 1 to show:\n\ni. The location of the anode and cathode\n\nii. The polarity of the electrodes\n\niii. The direction of the electron flow.\n\nb) With reference to the relevant half-equations, describe what would be observed at the anode and cathode as the cell operates.\n\nc) Determine the initial emf of the cell before the current starts flowing.\n\nd) Identify a chemical which would be suitable to use in the salt bridge.\n\ne) The chromium half-cell was replaced with a half-cell containing an aqueous solution of $\\ce{Fe^3+}$ and $\\ce{Fe^2+}$ and an inert platinum electrode. Explain how this would change the operation of the cell."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Section A",
+     "title": "Spontaneous reactions of metals with metal ion solutions",
+     "problem": "Question 3 (Section A).\n\nA solid piece of nickel was placed in three (3) different beakers containing $1\\ \\mathrm{mol\\,L^{-1}}$ solutions of tin(II) nitrate, iron(III) nitrate and zinc nitrate and the beakers were observed to determine if a spontaneous reaction occurred.\n\nThis was repeated with solid pieces of copper and lead placed into new beakers of the same aqueous solutions.\n\na) Complete Table 2 to indicate whether a spontaneous reaction should occur for each of these combinations.\n\n$$\\begin{array}{|l|c|c|c|}\\hline & \\text{Aqueous solutions} & & \\\\ \\hline \\text{Solid metal} & \\text{Tin(II) nitrate} & \\text{Iron(III) nitrate} & \\text{Zinc nitrate} \\\\ \\hline \\text{Nickel} & & & \\\\ \\hline \\text{Copper} & & & \\\\ \\hline \\text{Lead} & & & \\\\ \\hline \\end{array}$$\n\nTable 2\n\nb) A piece of solid zinc was placed in a beaker of $1\\ \\mathrm{mol\\,L^{-1}}$ iron(III) nitrate. Describe and explain what would be observed in the beaker $\\textbf{over time}$."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Section A",
+     "title": "Corrosion of steel boats",
+     "problem": "Question 4 (Section A).\n\nAfter a storm, three (3) identical steel boats were washed up in three (3) different locations:\n\n• Boat A was on a freshwater beach, at the water line.\n\n• Boat B was on a saltwater beach, at the water line.\n\n• Boat C was 100 m underwater in a freshwater lake.\n\na) Assuming in all three (3) cases the steel hull of the boat has been exposed:\n\ni. List the boats in order of their predicted rate of corrosion, from fastest to slowest.\n\nii. Explain your reasoning.\n\nb) Figure 2 below shows a section of Boat B on the water line of the saltwater beach. Annotate this diagram to show where the most severe corrosion would occur, including the anode and cathode regions and the flow of electrons and ions.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-4-fig1.png\n\nFigure 2: Diagram of a section of Boat B on the water line of the saltwater beach.\n\nc) On closer inspection, one of the boats had zinc attached to the hull. Explain how this would affect the corrosion of the boat."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Section A",
+     "title": "Electrolysis of sodium chloride solution",
+     "problem": "Question 5 (Section A).\n\nA $\\textbf{concentrated}$ sodium chloride solution was electrolysed using inert electrodes as indicated in Figure 3 and produced two (2) gases, X and Y.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-5-fig1.png\n\nFigure 3: Diagram of an electrolysed concentrated sodium chloride solution, highlighting gases X and Y.\n\na) On Figure 3 label the anode and cathode in the electrolytic cell.\n\nb) Hence identify gases X and Y and provide the half-equations which produce these gases.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Gas} & \\text{Identity} & \\text{Half-equation} \\\\ \\hline \\text{X} & & \\\\ \\hline \\text{Y} & & \\\\ \\hline \\end{array}$$\n\nTable 3\n\nc) The electrolysis was repeated with a sodium chloride solution with a concentration of $0.5\\ \\mathrm{mol\\,L^{-1}}$. Would this change the electrolysis products? Justify your answer with reference to relevant half-equations.\n\nd) The inert electrodes were then replaced with copper electrodes. What would be initially observed at the cathode and anode? Justify your answer with reference to relevant half-equations."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Section B",
+     "title": "Rate of reaction of magnesium with hydrochloric acid",
+     "problem": "Question 6 (Section B).\n\nTwo (2) experiments were carried out using excess hydrochloric acid and magnesium. A graph of the volume of hydrogen produced over time for both experiments is shown in Figure 4.\n\nReaction 1 used $2\\ \\mathrm{g}$ of magnesium powder and $0.5\\ \\mathrm{mol\\,L^{-1}}$ hydrochloric acid.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-6-fig1.png\n\nFigure 4: Graph of the volume of hydrogen produced in two (2) experiments.\n\na) Use collision theory to explain the change in reaction rate over time for Reaction 1.\n\nb) Outline some specific reactant conditions and quantities which could result in the line shown by Reaction 2. Justify your answer with reference to Reaction 1."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Section B",
+     "title": "Ammonia oxidation: energy diagram, bond energies and catalysts",
+     "problem": "Question 7 (Section B).\n\nAmmonia can react with oxygen to form nitrogen monoxide and steam in the following reaction:\n\n$$\\ce{4NH3(g) + 5O2(g) -> 4NO(g) + 6H2O(g)} \\qquad \\Delta H = -904\\ \\mathrm{kJ}$$\n\na) Draw a labelled potential energy diagram for this reaction on the axes provided.\n\nClearly label:\n\n• Specific reactants and products\n\n• Heat of reaction, $\\Delta H$\n\n• Activation energy, $E_\\mathrm{a}$\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-7-fig1.png\n\nFigure 5: Graph for drawing answer to Question 7 a).\n\nb) Use the following data for bond energies to determine the bond energy for the nitrogen $-$ oxygen bonds in NO.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Bond} & \\text{Bond Energy}\\ (\\mathrm{kJ\\,mol^{-1}}) \\\\ \\hline \\ce{O-H} & 464 \\\\ \\hline \\ce{N-H} & 389 \\\\ \\hline \\ce{O=O} & 498 \\\\ \\hline \\end{array}$$\n\nTable 4\n\nc) This reaction usually takes place in the presence of a suitable catalyst such as platinum or rhodium.\n\ni. A distribution curve for the uncatalysed reaction at a specific temperature is shown in Figure 6. Annotate this to show the effect of the addition of a catalyst.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-7-fig2.png\n\nFigure 6: Distribution curve for annotation to answer Question 7 c).\n\nii. Using your diagram and collision theory, explain how a catalyst speeds up a reaction."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Section B",
+     "title": "Enthalpy of dissolution of calcium chloride and potassium hydroxide",
+     "problem": "Question 8 (Section B).\n\nCalcium chloride dissolves in water in the following reaction:\n\n$$\\text{Reaction 1:}\\qquad \\ce{CaCl2(s) -> Ca^2+(aq) + 2Cl-(aq)} \\qquad \\Delta H = +82.8\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nPotassium hydroxide dissolves in water in the following reaction:\n\n$$\\text{Reaction 2:}\\qquad \\ce{KOH(s) -> K+(aq) + OH-(aq)} \\qquad \\Delta H = -56.6\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nOne (1) mole of each of the reactants was added to separate beakers containing the same volume of water.\n\na) Qualitatively compare the temperature changes of the water in the two (2) beakers.\n\nb) Explain the differences in temperature between the two (2) beakers in terms of $\\textbf{enthalpy}$ and $\\textbf{bond strength}$ of the reactants and products."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Section B",
+     "title": "Carbonic acid, ocean acidity and acid dissociation",
+     "problem": "Question 9 (Section B).\n\nCarbon dioxide dissolves into water to form carbonic acid in accordance with the following equilibrium reaction:\n\n$$\\ce{CO2(g) + H2O(l) <=> H2CO3(aq)}$$\n\na) Based on this, explain why increased carbon dioxide concentrations in the atmosphere are increasing the acidity of the ocean.\n\nb) This reaction is endothermic. Using this information, how do rising sea temperatures affect the acidity of the oceans? Justify your answer.\n\nCarbonic acid is a weak acid which dissociates in two (2) steps in accordance with the following reactions:\n\n$$\\text{Step 1:}\\qquad \\ce{H2CO3(aq) <=> HCO3-(aq) + H+(aq)} \\qquad K_\\mathrm{a} = 2.5\\times10^{-4}\\ \\mathrm{mol\\,L^{-1}}\\ \\text{at}\\ 25\\ ^\\circ\\mathrm{C}$$\n\n$$\\text{Step 2:}\\qquad \\ce{HCO3-(aq) <=> CO3^2-(aq) + H+(aq)} \\qquad K_\\mathrm{a} = 5.61\\times10^{-11}\\ \\mathrm{mol\\,L^{-1}}\\ \\text{at}\\ 25\\ ^\\circ\\mathrm{C}$$\n\nc) Which is a stronger acid, $\\ce{H2CO3}$ or $\\ce{HCO3-}$? Justify your choice.\n\nd) From the two (2) reactions shown above, which chemical species acts as both a Brønsted-Lowry acid and a Brønsted-Lowry base? Justify your choice."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Section B",
+     "title": "Equilibrium of nitrogen monoxide, oxygen and nitrogen dioxide",
+     "problem": "Question 10 (Section B).\n\nGaseous nitrogen monoxide, oxygen and nitrogen dioxide are mixed in a vessel. The system is allowed to come to equilibrium in accordance with the following reaction:\n\n$$\\ce{2NO(g) + O2(g) <=> 2NO2(g)} \\qquad \\Delta H = -114\\ \\mathrm{kJ}$$\n\na) With reference to the driving forces in chemical reactions, explain why this is an equilibrium reaction.\n\nb) Write the equilibrium constant expression for this reaction.\n\nc) Each of the following changes are made to the vessel. How would each of the changes affect the initial reaction quotient, the equilibrium constant and the amount of NO in the vessel as equilibrium is re-established? Summarise this in Table 5 provided.\n\n$$\\begin{array}{|l|c|c|c|}\\hline \\text{Change} & \\text{Effect on the initial reaction quotient } (Q) & \\text{Effect on equilibrium constant } (K_\\mathrm{c}) & \\text{Effect on amount of NO} \\\\ \\hline \\text{Increase in temperature} & & & \\\\ \\hline \\text{Removal of } \\ce{NO2} & & & \\\\ \\hline \\end{array}$$\n\nTable 5\n\nd) The vessel temperature and pressure can each be increased or decreased. What conditions of temperature and pressure will lead to the highest yield of nitrogen dioxide gas? Explain."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Section C",
+     "title": "Organic structures and electron configurations",
+     "problem": "Question 11 (Section C).\n\na) Complete Table 6 for the organic molecules provided.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-11-fig1.png\n\nTable 6\n\nb) Complete Table 7 to identify the elements and ions or provide their electron configuration.\n\n$$\\begin{array}{|c|c|c|c|}\\hline & \\text{Element} & \\text{Ion} & \\text{Electron configuration} \\\\ \\hline \\text{A} & & & 1s^22s^22p^63s^23p^4 \\\\ \\hline \\text{B} & \\ce{Co} & & \\\\ \\hline \\text{C} & & \\ce{Ni^2+} & \\\\ \\hline \\end{array}$$\n\nTable 7"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Section C",
+     "title": "Successive ionisation energies and ionic radii",
+     "problem": "Question 12 (Section C).\n\na) Figure 7 provided shows the successive ionisation energies for unknown element X in Period 3.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-12-fig1.png\n\nFigure 7: Graph of ionisation energies.\n\ni. Write an equation for the first ionisation energy of element X.\n\nii. Identify element X and explain your reasoning.\n\nb) Compare the ionic radii of the most common ion of oxygen with the most common ion of magnesium. Explain the differences in size.\n\nIon with the larger radii:\n\nExplanation:"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Section C",
+     "title": "Water bottle: gas pressure and the polymer PET",
+     "problem": "Question 13 (Section C).\n\nA student has a water bottle with a pop top lid as shown in Figure 8.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-13-fig1.png\n\nFigure 8: Illustration of a water bottle.\n\na) The student half fills the bottle with carbonated water and closes the lid, pushing the pop top down. As time passes, carbon dioxide gas is released from the carbonated water into the bottle. With reference to kinetic theory, explain why this causes the lid to pop up.\n\nb) The water bottle is made of the polymer PET, polyethylene terephthalate. A repeat unit of the polymer is shown in Figure 9 below.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-13-fig2.png\n\nFigure 9: Diagram of a repeat unit of polymer PET (polyethylene terephthalate).\n\ni. Is this an addition or condensation polymer?\n\nii. Draw the reactants used in the polymerisation process to create this polymer."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Section C",
+     "title": "Ideal gas behaviour at low temperature",
+     "problem": "Question 14 (Section C).\n\nA student has a vessel containing a fixed amount of carbon dioxide.\n\nThe vessel is cooled to a low temperature and the student makes a prediction on the volume and pressure at this temperature using the ideal gas law.\n\na) Identify $\\textbf{two (2)}$ key characteristics of ideal gases.\n\nb) How will its true volume and pressure compare with the student’s predictions? Explain."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Section C",
+     "title": "Reactions of butanoic acid and butan-1-ol with sodium",
+     "problem": "Question 15 (Section C).\n\nButanoic acid and butan-1-ol react with sodium.\n\na) Identify the products of these two (2) reactions.\n\nButanoic acid:\n\nButan-1-ol:\n\nOne of the products of these two (2) reactions is a gas. A student planned to place the same mass of sodium into excess butanoic acid and butan-1-ol in two (2) separate conical flasks and collect the gas produced using a balloon.\n\nb) The student made the following prediction:\n\n“The balloon will inflate more for the reaction between butanoic acid and sodium than for the reaction between butan-1-ol and sodium due to the presence of more hydrogen atoms on the butanoic acid molecule.”\n\nEvaluate this prediction."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Section C",
+     "title": "Alcohols in hand sanitiser: classification, oxidation and IR spectrum",
+     "problem": "Question 16 (Section C).\n\nHand santisers use alcohols to kill bacteria. Two (2) alcohols which can be used in hand sanitisers are ethanol and propan-2-ol.\n\na) Identify each of these alcohols as a primary, secondary or tertiary alcohol.\n\nEthanol:\n\nPropan-2-ol:\n\nb) In hand sanitisers, these alcohols are combined with water.\n\ni. Identify which alcohol is the most soluble in water.\n\nii. Explain the differences in their solubility.\n\nc) A student had a sample of ethanol and a sample of propan-2-ol in two (2) unlabelled containers.\n\nIn order to separate them from one another, the student reacted each of them with acidified potassium permanganate.\n\ni. Draw and name the organic products of each reaction in the spaces provided.\n\n$$\\begin{array}{|l|c|c|}\\hline \\text{Reactant} & \\text{Ethanol} & \\text{Propan-2-ol} \\\\ \\hline \\text{Diagram of organic product} & & \\\\ \\hline \\text{Name of organic product} & & \\\\ \\hline \\end{array}$$\n\nTable 8\n\nThe student then analysed one (1) of the two (2) organic products using infrared spectroscopy and obtained the following graph.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2023-16-fig1.png\n\nFigure 10: Graph of infrared light transmittance per wavenumbers ($\\mathrm{cm^{-1}}$).\n\nii. Identify which of the two (2) products produced this spectrum. Explain your reasoning with reference to the spectrum provided.\n\nd) One of the chemicals which are considered a contaminant in hand sanitiser is benzene. Provide a diagram of benzene and explain its structure."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Section D",
+     "title": "Electrolysis of chromium(III) nitrate",
+     "problem": "Question 17 (Section D).\n\nHow many grams of chromium can be obtained from the electrolysis of $\\ce{Cr(NO3)3}$ if $10.0\\ \\mathrm{A}$ of current is passed through the cell for $12.0$ hours?"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Section D",
+     "title": "Gas amount and volume change",
+     "problem": "Question 18 (Section D).\n\nA gas is contained in a flexible container at a pressure of $740\\ \\mathrm{mmHg}$ and temperature of $303\\ \\mathrm{K}$. The gas has a volume of $2.50\\ \\mathrm{L}$.\n\na) How many moles of gas are in the container?\n\nb) The temperature changes to $12.0\\,^\\circ\\mathrm{C}$ and the pressure changes to $1.20\\ \\mathrm{atm}$. What is the new volume of the gas?"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Section D",
+     "title": "Identification of a metal from its hydroxide",
+     "problem": "Question 19 (Section D).\n\nMetal X exists as a metal hydroxide $\\ce{XOH}$.\n\nIn order to determine the identity of metal X, a $6.00\\ \\mathrm{g}$ sample of the metal hydroxide was dissolved in water and mixed with excess zinc nitrate, $\\ce{Zn(NO3)2}$. The precipitate was carefully collected using vacuum filtration and then measured to have a dry mass of $5.31\\ \\mathrm{g}$.\n\nIdentify metal X.\n\nUseful information: $M\\ (\\ce{Zn(OH)2}) = 99.396\\ \\mathrm{g\\,mol\\,L^{-1}}$"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Section D",
+     "title": "Ammonia production: yield and equilibrium constant",
+     "problem": "Question 20 (Section D).\n\nA manufacturer produced $58.0\\ \\mathrm{kg}$ of ammonia by reacting $63.0\\ \\mathrm{kg}$ of nitrogen with $15.0\\ \\mathrm{kg}$ hydrogen. The equation for this reaction is:\n\n$$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$$\n\nUseful information:\n\n$M\\ (\\ce{H2}) = 2.016\\ \\mathrm{g\\,mol\\,L^{-1}}$\n\n$M\\ (\\ce{N2}) = 28.02\\ \\mathrm{g\\,mol\\,L^{-1}}$\n\n$M\\ (\\ce{NH3}) = 17.034\\ \\mathrm{g\\,mol\\,L^{-1}}$\n\na) Show that the maximum possible yield of ammonia, if the reaction went to completion, is approximately $77.0\\ \\mathrm{kg}$.\n\nb) Determine the percentage yield of ammonia in this reaction.\n\nc) The reason this did not reach completion is that this is really an equilibrium reaction, expressed more accurately as:\n\n$$\\ce{N2(g) + 3H2(g) <=> 2NH3(g)}$$\n\nIn order to determine $K_\\mathrm{c}$ for this reaction, $63.0\\ \\mathrm{g}$ of nitrogen and $15.0\\ \\mathrm{g}$ of hydrogen were placed in a $100\\ \\mathrm{L}$ vessel at a constant temperature. At equilibrium, $58.0\\ \\mathrm{g}$ of ammonia was present. Determine the equilibrium constant for this reaction at this temperature."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Section D",
+     "title": "Combustion of propanol: Hess's law, calorimetry and gas volume",
+     "problem": "Question 21 (Section D).\n\nPropanol can be combusted in accordance with the following equation:\n\n$$\\ce{C3H8O(l) + 9/2 O2(g) -> 3CO2(g) + 4H2O(g)} \\qquad \\Delta H = ?$$\n\na) Using the following equations, show that the heat of combustion of propanol is approximately $-1850\\ \\mathrm{kJ\\,mol^{-1}}$.\n\n$$\\begin{array}{ll} \\ce{C(s) + O2(g) -> CO2(g)} & \\Delta H = -393.5\\ \\mathrm{kJ\\,mol^{-1}} \\\\ \\ce{3C(s) + 4H2(g) + 1/2 O2(g) -> C3H8O(l)} & \\Delta H = -303.0\\ \\mathrm{kJ\\,mol^{-1}} \\\\ \\ce{H2(g) + 1/2 O2(g) -> H2O(g)} & \\Delta H = -241.8\\ \\mathrm{kJ\\,mol^{-1}} \\end{array}$$\n\nb) A sample of propanol was burned to heat a $250.0\\ \\mathrm{mL}$ beaker of water. The propanol was weighed before and after burning and it was measured that $1.41\\ \\mathrm{g}$ of propanol was burned.\n\nUseful information: $M\\ (\\ce{C3H8O}) = 60.09\\ \\mathrm{g\\,mol\\,L^{-1}}$\n\ni. Given that the water started at $20.0\\,^\\circ\\mathrm{C}$, calculate the expected final temperature of the water.\n\nii. What volume of carbon dioxide was produced in the reaction if it took place at SLC?"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Section D",
+     "title": "pH of a strong acid-base mixture and of benzoic acid",
+     "problem": "Question 22 (Section D).\n\na) $20.0\\ \\mathrm{mL}$ of a $0.20\\ \\mathrm{mol\\,L^{-1}}$ solution of $\\ce{HCl}$ was mixed with $10\\ \\mathrm{mL}$ of $0.50\\ \\mathrm{mol\\,L^{-1}}$ sodium hydroxide. Calculate the pH of the resultant solution.\n\nBenzoic acid, $\\ce{C6H5COOH}$, is a weak acid with a $K_\\mathrm{a}$ of $6.46\\times10^{-5}$.\n\nb) Calculate the pH of a solution of benzoic acid which has an initial concentration of $1.40\\ \\mathrm{mol\\,L^{-1}}$. Clearly state any assumptions made in your working."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Section D",
+     "title": "Iodometric titration of copper(II)",
+     "problem": "Question 23 (Section D).\n\nA $100.0\\ \\mathrm{mL}$ sample of copper(II) sulfate solution has an unknown concentration.\n\nTo find the concentration of $\\ce{Cu^2+(aq)}$ in this solution, $25.0\\ \\mathrm{mL}$ of the solution is pipetted into a conical flask and mixed with excess potassium iodide, producing iodine and copper(I) iodide in accordance with the following reaction:\n\n$$\\ce{2Cu^2+(aq) + 4I-(aq) -> 2CuI(s) + I2(aq)}$$\n\nNote that the copper(I) iodide produced is insoluble, at the concentrations used here, and is able to be removed through filtration.\n\nThe iodine formed is then titrated with a $0.0500\\ \\mathrm{mol\\,L^{-1}}$ sodium thiosulfate $\\ce{Na2S2O3}$ solution in the following reaction:\n\n$$\\ce{I2(aq) + 2S2O3^2-(aq) -> 2I-(aq) + S4O6^2-(aq)}$$\n\n$40.0\\ \\mathrm{mL}$ of sodium thiosulfate is used for this titration.\n\nWhat was the concentration of $\\ce{Cu^2+}$ in the original copper(II) sulfate solution?"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Section A",
+     "title": "Oxidation states of manganese species",
+     "problem": "Question 1 (Section A).\n\nManganese is a transition metal that can take a range of oxidation states.\n\na) Find the oxidation state of manganese in each of the following:\n\ni. $\\ce{MnO4-}$\n\nii. $\\ce{Ba(MnO3)2}$\n\niii. $\\ce{MnO2(s)}$\n\nb) Which of the above would you expect to be the strongest oxidiser? Explain."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Section A",
+     "title": "Oxidation of manganese dioxide by periodate",
+     "problem": "Question 2 (Section A).\n\nIn the presence of periodate ions, $\\ce{IO4-(aq)}$, manganese dioxide, $\\ce{MnO2(s)}$ can be oxidised to form permanganate ions, $\\ce{MnO4-(aq)}$.\n\nThe half-equation for the reduction of periodate is:\n\n$$\\ce{IO4-(aq) + 2H+(aq) + 2e- -> IO3-(aq) + H2O(l)}\\qquad E^0 = 1.60\\ \\mathrm{V}$$\n\na) Write a half-equation for the oxidation of $\\ce{MnO2(s)}$ to form $\\ce{MnO4-(aq)}$.\n\nb) Write the $\\textbf{net}$ ionic equation for the reaction of acidified periodate ions with manganese dioxide.\n\nc) Explain why, if you were doing this reaction in the laboratory, it would be unwise to use hydrochloric acid to acidify the periodate ions."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Section A",
+     "title": "Salt bridges and the lead acid cell",
+     "problem": "Question 3 (Section A).\n\na) Explain $\\textbf{two (2)}$ major aspects of how a salt bridge helps most electrochemical cells to function.\n\nb) Many cars use lead acid batteries comprised of 6 cells. Each cell contains lead electrodes immersed in sulfuric acid solution. The anode is made of lead metal but the cathode is made of lead metal coated with lead(IV) oxide, $\\ce{PbO2(s)}$. Each cell produces a voltage of $2.25\\ \\mathrm{V}$ when fully charged.\n\nDuring discharge, the reactions are:\n\nAnode: $$\\ce{Pb(s) + HSO4-(aq) -> PbSO4(s) + H+(aq) + 2e-}$$\n\nCathode: $$\\ce{PbO2(s) + HSO4-(aq) + 3H+(aq) + 2e- -> PbSO4(s) + 2H2O(l)}$$\n\ni. How is it that the lead acid battery can operate without a salt bridge?\n\nii. The cathode reaction has an $E^0$ value of $1.69\\ \\mathrm{V}$. Calculate the $E$ value (voltage under non-standard conditions) for the anode reaction.\n\nc) Use the space below to construct a diagram of a single lead acid cell during discharge.\n\nOn your diagram:\n\ni. label the anode and cathode\n\nii. indicate the direction of the flow of electrons, anions and cations."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Section A",
+     "title": "Electrolysis of zinc, magnesium and molten magnesium chloride",
+     "problem": "Question 4 (Section A).\n\nZinc can be produced by the electrolysis of an acidified solution of concentrated zinc sulfate using an inert anode and an aluminium cathode.\n\na) Sketch a diagram of the electrolytic cell clearly labeling the anode and cathode and showing the polarity of each electrode.\n\nb)\n\ni. Write half-equations for the reactions that take place at each electrode.\n\nii. What voltage would be required to carry out the electrolysis under standard conditions?\n\nc) A student tried to produce magnesium metal by electrolysing an acidied solution of concentrated magnesium sulfate using an inert anode and an aluminium cathode. Write half-equations for the reactions that would take place at each electrode.\n\nd) Figure 1 below is a diagram of the electrolysis of molten magnesium chloride, $\\ce{MgCl2(l)}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2024-4-fig1.png\n\nFigure source: Image adapted from: https://www.researchgate.net/figure/Cell-for-hydrous-magnesium-chloride-electrolysis-schematic_fig8_290889991\n\nFigure 1: A diagram of the electrolysis of molten magnesium chloride $\\ce{MgCl2(l)}$.\n\ne) Write half-equations for the reactions that take place at each electrode.\n\nf) What difference would it make to the initial products of electrolysis of molten magnesium chloride, $\\ce{MgCl2(l)}$ if the anodes were made of steel (essentially $\\ce{Fe(s)}$) and the cathode was made of graphite, $\\ce{C(s)}$? Write half-equations to illustrate your answer."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Section A",
+     "title": "Corrosion of metals and its prevention",
+     "problem": "Question 5 (Section A).\n\na) Describe $\\textbf{two (2)}$ factors that contribute to the corrosion of metallic iron.\n\nb) Explain how painting a metal surface will reduce its rate of corrosion.\n\nc) In some circumstances, painting is not practical. List $\\textbf{two (2)}$ alternatives to painting the metal that can protect it from corrosion.\n\nd) Plumbers are taught to avoid joining different metals when joining pipes together. What is the underlying reason for this?\n\ne) Hot water cylinders contain a metre-long magnesium rod screwed into the top of the steel unit.\n\ni. What is the purpose of the magnesium rod?\n\nii. Write half-equations for the reactions that takes place on the surface of the steel and on the surface of the magnesium."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Section B",
+     "title": "Energy released in the hydrolysis of ATP",
+     "problem": "Question 6 (Section B).\n\nFigure 2 shows the structures of adenosine triphosphate, ATP, and adenosine diphosphate, ADP.\n\nThe reaction $\\ce{ATP(aq) + H2O(l) -> PO4^3-(aq) + ADP(aq)}$ is exothermic.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2024-6-fig1.png\n\nFigure source: Image adapted from: Wikimedia Commons, file “ATP-ADP” (upload.wikimedia.org)\n\nFigure 2: Structures of adenosine triphosphate, ATP, and adenosine diphosphate, ADP.\n\na) A biology student claims that $\\textbf{breaking}$ the bond in ATP releases energy. Comment on the truth of this claim.\n\nb) Compare the strength of the bonds in ATP and $\\ce{H2O}$ with the strength of the bonds in ADP and $\\ce{PO4^3-}$. Explain your answer."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Section B",
+     "title": "Combustion of propane: bond energies and enthalpy",
+     "problem": "Question 7 (Section B).\n\nMost portable barbecues use propane gas as a source of heat energy.\n\nThe equation for the combustion of propane is:\n\n$$\\ce{C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(g)}$$\n\na) Which chemical bonds are broken and which chemical bonds are formed during the combustion of propane?\n\nb) Draw a labelled energy diagram for the chemical reaction using the axes provided.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2024-7-fig1.png\n\nFigure 3: Axes provided for your answer to Question 7 b).\n\nc) Explain the shape of your diagram.\n\nd) Select suitable bond energies from the table provided to find the heat of combustion when propane gas is burnt in pure oxygen to produce carbon dioxide and steam.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Bond} & \\text{Bond Energy } (\\mathrm{kJ\\,mol^{-1}}) & \\text{Bond} & \\text{Bond Energy } (\\mathrm{kJ\\,mol^{-1}}) \\\\ \\hline \\text{H-H} & 436 & \\text{H-O} & 464 \\\\ \\hline \\text{C-C} & 348 & \\text{H-C} & 413 \\\\ \\hline \\text{O-O} & 145 & \\text{C=C} & 614 \\\\ \\hline \\text{C-O} & 360 & \\text{C=C} & 839 \\\\ \\hline \\text{O=O} & 498 & \\text{C=O} & 803 \\\\ \\hline \\end{array}$$\n\nTable 1\n\nSource: http://www.science.uwaterloo.ca/~cchieh/cact/c120/bondel.html\n\ne) The heat of combustion for propane gas to produce carbon dioxide and liquid water reported in the literature for:\n\n$$\\ce{C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(l)}\\qquad \\Delta H = -2220\\ \\mathrm{kJ\\,mol^{-1}}.$$\n\nWhy is this value so different from the one you calculated?"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Section B",
+     "title": "Rate of reaction of calcium carbonate with hydrochloric acid",
+     "problem": "Question 8 (Section B).\n\nWhen a crystal of calcium carbonate reacts with an excess of $2.0\\ \\mathrm{mol\\,L^{-1}}$ hydrochloric acid, a solution of calcium chloride and the gas carbon dioxide are produced.\n\n$$\\ce{CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)}$$\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2024-8-fig1.png\n\nFigure source: Image source: http://www.4college.co.uk/a/ep/rates.php\n\nFigure 4: Graph showing the volume of pure carbon dioxide gas produced from the reaction.\n\na) Explain the significance of the gradient of the graph and why it changes over time\n\nb) At the temperature of the reaction, the molar volume of the gas is $24.0\\ \\mathrm{L\\,mol^{-1}}$.\n\nHint: Your answers should be in units of $\\mathrm{mol\\,s^{-1}}$.\n\ni. Find the average rate of the reaction for the first 200 s.\n\nii. Find the instantaneous rate of the reaction at 200 s.\n\niii. Find the instantaneous rate of the reaction at 1000 s.\n\nc) i. Using Figure 4 on page 6, sketch a graph of the volume of $\\ce{CO2(g)}$ versus time if the same mass of $\\ce{CaCO3(s)}$ was reacted with an excess of $4.0\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{HCl(aq)}$.\n\nii. Explain any differences with the previous graph.\n\nd) Describe $\\textbf{two (2)}$ other methods by which the rate of the reaction between calcium carbonate and hydrochloric acid could be changed and explain the underlying reasons for the changes."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Section B",
+     "title": "Driving forces and conditions for two reactions",
+     "problem": "Question 9 (Section B).\n\na) The driving forces for all chemical reactions are a tendency to minimise enthalpy and to maximise randomness. Identify the major driving force(s) for each of the following reactions.\n\ni. $\\ce{NH4Cl(s) -> NH3(g) + HCl(g)}\\qquad \\Delta H = 176\\ \\mathrm{kJ\\,mol^{-1}}$\n\nii. $\\ce{2NO2(g) -> N2O4(g)}\\qquad \\Delta H = -57.2\\ \\mathrm{kJ\\,mol^{-1}}$\n\nb) What conditions of temperature and/or pressure would be required to make sure the reactions took place as written in a closed system?\n\ni.\n\nii."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Section B",
+     "title": "Equilibrium of calcium carbonate decomposition",
+     "problem": "Question 10 (Section B).\n\na) Write the equilibrium constant expression, K, for the reaction:\n\n$$\\ce{CaCO3(s) <=> CaO(s) + CO2(g)}\\qquad \\Delta H > 0$$\n\nb) Consider the effect of each of the imposed changes on the position of each of the following systems at equilibrium and explain your answer.\n\ni. Additional $\\ce{CO2(g)}$ is added to $\\ce{CaCO3(s) <=> CaO(s) + CO2(g)}\\qquad \\Delta H > 0$\n\nii. Additional $\\ce{CaCO3(s)}$ is added to $\\ce{CaCO3(s) <=> CaO(s) + CO2(g)}\\qquad \\Delta H > 0$\n\niii. Adding a catalyst to $\\ce{CaCO3(s) <=> CaO(s) + CO2(g)}$, $\\qquad \\Delta H > 0$\n\niv. Increasing the total pressure by adding an inert gas to: $\\ce{CaCO3(s) <=> CaO(s) + CO2(g)}\\qquad \\Delta H > 0$\n\nv. Increasing the temperature of the system $\\ce{CaCO3(s) <=> CaO(s) + CO2(g)}\\qquad \\Delta H > 0$"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Section C",
+     "title": "Ideal gases and the pressure-temperature relationship",
+     "problem": "Question 11 (Section C).\n\na) What are the properties of an ideal gas?\n\nb) Using the axes provided (Figure 5) sketch a graph of the relationship between pressure and absolute temperature for $1.00\\ \\mathrm{mol}$ of an ideal gas with a constant volume of $22.4\\ \\mathrm{L}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2024-11-fig1.png\n\nFigure 5: Axes to sketch answer to Question 11 b).\n\nc) Use the kinetic theory of gases to explain the relationship shown in item b) between pressure and absolute temperature for a fixed amount of an ideal gas at constant volume."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Section C",
+     "title": "Names, structures and functional groups of organic molecules",
+     "problem": "Question 12 (Section C).\n\nComplete Table 2 for the organic molecules shown. The first row has been completed as an example.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2024-12-fig1.png\n\nTable 2"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Section C",
+     "title": "Alkanes, chloroalkanes and their reactions",
+     "problem": "Question 13 (Section C).\n\nTable 3 shows the boiling points of the first four alkanes and their corresponding chloroalkanes.\n\n$$\\begin{array}{|l|r|l|r|}\\hline \\text{Alkane} & \\text{b.p.}(^\\circ\\mathrm{C}) & \\text{Alkyl halide} & \\text{b.p.}(^\\circ\\mathrm{C}) \\\\ \\hline \\ce{CH4} & -162 & \\ce{CH3Cl} & -24 \\\\ \\hline \\ce{C2H6} & -88.5 & \\ce{C2H5Cl} & 12.5 \\\\ \\hline \\ce{C3H8} & -42 & \\ce{C3H7Cl} & 46.7 \\\\ \\hline \\ce{C4H10} & 0 & \\ce{C4H9Cl} & 78.5 \\\\ \\hline \\end{array}$$\n\nTable 3\n\na) Explain why alkyl halides have higher boiling points than the alkanes from which they are synthesised.\n\nb)\n\ni. Write an equation for the synthesis of chloropropane from propene gas if just one molecule of chlorine gas is involved.\n\nii. Identify the main $\\textbf{two (2)}$ isomers of chloropropane that would be produced.\n\nc) Each of the isomers of chloropropane were reacted with hot sodium hydroxide solution.\n\ni. Write a $\\textbf{structural}$ equation for the reaction that would take place for $\\textbf{one (1)}$ of the isomers.\n\nii. Draw the structural formula for the organic product of the other isomer.\n\niii. Name each of the organic products from the reaction with sodium hydroxide.\n\nd) The alcohols from item c) were treated with a solution of acidified potassium permanganate.\n\ni. Name and draw the structure of each organic product.\n\nii. Compare one (1) physical property of the organic products from the redox reactions and explain the difference between them."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Section C",
+     "title": "Structures and infra-red spectrum of a compound CH2O",
+     "problem": "Question 14 (Section C).\n\nAn organic compound has the empirical formula, $\\ce{CH2O}$.\n\na) Draw structures for $\\textbf{two (2)}$ possible compounds with this empirical formula.\n\nb) Based on the infra-red spectrum shown in Figure 6, identify the unknown compound. Explain your reasoning.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2024-14-fig1.png\n\nFigure source: Image source: https://webbook.nist.gov/cgi/cbook.cgi?ID=C64197&Type=IR-SPEC&Index=1#IR-SPEC\n\nFigure 6: Infra-red spectrum of unknown compound."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Section C",
+     "title": "Evidence for electron shells and sub-shells",
+     "problem": "Question 15 (Section C).\n\na) Explain how the variation of successive ionisation energies for elements give evidence for the existence of shells of electrons.\n\nb) Explain how the electronic spectra of elements (emission or absorption) support the existence of shells and sub-shells of electrons."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Section C",
+     "title": "Isoelectronic ions",
+     "problem": "Question 16 (Section C).\n\nThe ions: $\\ce{P^3-}$, $\\ce{S^2-}$, $\\ce{Cl-}$, $\\ce{K+}$, $\\ce{Ca^2+}$, $\\ce{Sc^3+}$ are isoelectronic.\n\na) Write the ground state electron configuration for $\\ce{P^3-}$ using sub-shells.\n\nb) Arrange the ions from smallest to largest ionic radius and explain your reasoning.\n\nc) Which of the ions above would require the most energy to remove an electron? Explain your reasoning."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Section D",
+     "title": "Empirical formula from percentage composition",
+     "problem": "Question 17 (Section D).\n\nGravimetric analysis of a liquid showed the composition to be $39.98\\%$ C, $6.71\\%$ H and $53.29\\%$ O by mass.\n\nFind the empirical formula of the liquid."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Section D",
+     "title": "Concentration of cholecalciferol in the stomach",
+     "problem": "Question 18 (Section D).\n\nVitamin D tablets contain cholecalciferol, an unsaturated alcohol with a molecular formula of $\\ce{C27H44O}$ and molar mass of $384.648\\ \\mathrm{g\\,mol^{-1}}$. Each tablet contains $25\\ \\mu\\mathrm{g}$ of $\\ce{C27H44O}$.\n\nAfter eating breakfast, including one vitamin D tablet which completely dissolved, the volume of liquid in the stomach was $499\\ \\mathrm{mL}$.\n\nCalculate the concentration of cholecalciferol measured in $\\mathrm{mol\\,L^{-1}}$ in the stomach liquid to an appropriate number of significant figures."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Section D",
+     "title": "Carbon dioxide from calcium carbonate and hydrochloric acid",
+     "problem": "Question 19 (Section D).\n\nCalculate the volume of carbon dioxide gas produced at standard laboratory conditions if $20.0\\ \\mathrm{g}$ of $\\ce{CaCO3(s)}$ reacts with $100\\ \\mathrm{mL}$ of $2.00\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{HCl(aq)}$.\n\nThe equation for the reaction is: $\\ce{CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)}$."
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Section D",
+     "title": "Electrolysis of chromium(III) nitrate solution",
+     "problem": "Question 20 (Section D).\n\nA student performed an experiment to electrolyse chromium from a solution of chromium (III) nitrate in nitric acid using inert electrodes.\n\nThe half-equations for the reactions at each electrode were:\n\nCathode: $\\ce{Cr^3+(aq) + 3e- -> Cr(s)}$\n\nAnode: $\\ce{2H2O(l) -> O2(g) + 4H+(aq) + 4e-}$\n\na) Assuming these were the only reactions that took place and a current of $1.00\\ \\mathrm{A}$ flowed for exactly $1.00$ hour:\n\ni. Calculate the mass of chromium produced.\n\nii. Calculate the volume of oxygen gas produced collected over water at $20^\\circ\\mathrm{C}$ if the atmospheric pressure at the time was $101.33\\ \\mathrm{kPa}$. The equilibrium vapour pressure of water is $2.33\\ \\mathrm{kPa}$ at $20^\\circ\\mathrm{C}$.\n\nb) Only $0.640\\ \\mathrm{g}$ of chromium were deposited.\n\ni. What was the efficiency of the process?\n\nii. Suggest a reason for the process being less than 100% efficient."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Section D",
+     "title": "Enthalpy of combustion of ethanol",
+     "problem": "Question 21 (Section D).\n\nA typical $1.00\\ \\mathrm{L}$ bottle of methylated spirits contains $789\\ \\mathrm{g}$ of ethanol $\\ce{C2H5OH(l)}$. The liquid burns in oxygen gas to produce carbon dioxide and steam.\n\n$$\\ce{C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(g)}$$\n\na) Use the data below to calculate the change in enthalpy for this reaction.\n\n$$\\begin{array}{ll} \\ce{2C(s) + 3H2(g) + 1/2 O2(g) -> C2H5OH(l)} & \\Delta H = -275\\ \\mathrm{kJ} \\\\ \\ce{C(s) + O2(g) -> CO2(g)} & \\Delta H = -394\\ \\mathrm{kJ} \\\\ \\ce{H2(g) + 1/2 O2(g) -> H2O(l)} & \\Delta H = -286\\ \\mathrm{kJ} \\\\ \\ce{H2O(l) -> H2O(g)} & \\Delta H = 41\\ \\mathrm{kJ} \\end{array}$$\n\nb) Use your answer in item a) to find the amount of heat energy released if $1.00\\ \\mathrm{L}$ of methylated spirits undergoes complete combustion to produce carbon dioxide and steam. If you were unable to answer item a) assume the value $\\Delta H = -1200\\ \\mathrm{kJ\\,mol^{-1}}$.\n\n$\\textbf{Hint}$: You may assume that methylated spirits is pure ethanol."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Section D",
+     "title": "pH and dissociation of hypochlorous acid",
+     "problem": "Question 22 (Section D).\n\nIn swimming pools, hypochlorous acid, $\\ce{HOCl(aq)}$ is a weak acid used to kill bacteria.\n\n$$\\ce{HOCl(aq) <=> H+(aq) + OCl-(aq)}\\qquad K_a = 3.5\\times10^{-8}.$$\n\na) Calculate the pH of $0.100\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{HOCl(aq)}$ correct to two decimal places. Identify any assumptions that you have made.\n\nb) Calculate the percentage of the acid which dissociated.\n\nc) If the $0.100\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{HOCl(aq)}$ was diluted further, would the percentage of dissociation increase or decrease? Explain your answer."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Section D",
+     "title": "Iodometric analysis of a hospital disinfectant",
+     "problem": "Question 23 (Section D).\n\nA hospital-grade disinfectant claims to contain $3.00\\%$ $\\ce{NaOH}$ by mass and $5.25\\%$ $\\ce{NaOCl}$ by mass. The density of the mixture is $1.080\\ \\mathrm{g/mL}$.\n\na) Ignoring the effect of $\\ce{NaOCl}$, show using appropriate calculations that the pH of the solution would be close to 14.\n\nA quality control chemist checked the content of $\\ce{NaOCl}$ by using $50.00\\ \\mathrm{mL}$ of undiluted disinfectant to oxidise iodide ions, $\\ce{I-(aq)}$, which were in excess to iodine, $\\ce{I2(aq)}$.\n\n$$\\ce{OCl-(aq) + 2H+(aq) + 2I-(aq)} - \\ce{->} \\ce{Cl-(aq) + H2O(l) + I2(aq)}$$\n\nThe resulting mixture was diluted to $1000.0\\ \\mathrm{mL}$ in a volumetric flask. Four $25.00\\ \\mathrm{mL}$ samples of the iodine solution were titrated using a standard solution of $0.05000\\ \\mathrm{mol\\,L^{-1}}$ sodium thiosulfate, $\\ce{Na2S2O3(aq)}$. The average volume of $\\ce{Na2S2O3(aq)}$ required was $38.48\\ \\mathrm{mL}$.\n\nThe equation for the reaction is: $\\ce{2S2O3^2-(aq) + I2(aq) -> S4O6^2-(aq) + 2I-(aq)}$\n\nb) Calculate the amount of iodine in each $25.00\\ \\mathrm{mL}$ sample.\n\nc) Show that the total amount of iodine produced is about $1.9\\times10^{-2}\\ \\mathrm{mol}$.\n\nd) Given that the amounts of $\\ce{OCl-(aq)}$ and $\\ce{I2(aq)}$ were equal, calculate the mass of $\\ce{NaOCl}$ in the original $50.00\\ \\mathrm{mL}$ sample.\n\ne) Based on the density of the bleach equalling $1.080\\ \\mathrm{g/mL}$ calculate the percentage by mass of $\\ce{NaOCl}$ in the product."
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Section A",
+     "title": "Redox reactions of permanganate, zinc and iron(III)",
+     "problem": "Question 1 (Section A).\n\na) Acidified potassium permanganate ($\\ce{H+/KMnO4}$) readily reacts with sodium sulfite ($\\ce{Na2SO3}$) forming manganese(II) ions and sulfate ions in a redox reaction. Ignoring spectator ions:\n\ni. Write the reduction half equation.\n\nii. Write the oxidation half equation.\n\niii. Combine the two half equations to form a balanced net ionic equation.\n\nb) Explain why a redox reaction will occur when zinc granules are added to a $1.0\\ \\mathrm{mol\\,L^{-1}}$ solution of copper sulfate. Provide balanced half equations and state an observation noted during the reaction.\n\nc) $1.0\\ \\mathrm{mol\\,L^{-1}}$ solutions of iron(III)chloride and tin(II)chloride are mixed. Explain if a redox reaction will occur. If so provide relevant half equations."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Section A",
+     "title": "Oxidation states of titanium species",
+     "problem": "Question 2 (Section A).\n\nTitanium is a strong, lightweight metal that is used in various metal alloys. Its most stable oxide, titanium dioxide, is the white pigment in paint.\n\na) Determine the oxidation state of titanium in the following substances:\n\ni. Titanium metal, $\\ce{Ti(s)}$\n\nii. Titanium tetrachloride, $\\ce{TiCl4}$\n\niii. Lithium hexafluorotitanate, $\\ce{Li2TiF6}$\n\niv. Titanium hydride, $\\ce{TiH2}$\n\nTitanium tetrachloride can be used to synthesise titanium hydride by reacting with magnesium hydride, as outlined in the equation below:\n\n$$\\ce{TiCl4 + 2MgH2 -> TiH2 + 2MgCl2 + H2}$$\n\nb) Explain why $\\ce{TiCl4}$ is acting as an oxidising agent in this reaction."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Section A",
+     "title": "Lithium-ion cell",
+     "problem": "Question 3 (Section A).\n\nLithium-ion batteries power many objects including mobile phones, buildings and cars. The chemistry of the lithium-ion battery is relatively simple. There are several basic types available.\n\nThe original and most common type, lithium metal oxide cell, is constructed with lithium metal absorbed in graphite ($\\ce{Li + C6}$) and lithium ions absorbed in cobalt oxide ($\\ce{Li+ + CoO2}$).\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-3-fig1.png\n\nFigure 1\n\nThe redox equations within the electrochemical cell are:\n\n$$\\ce{Li + C6 -> C6 + Li+ + e-}$$\n\n$$\\ce{Li+ + CoO2 + e- -> LiCoO2}$$\n\na) Label Figure 1 to show:\n\ni. The anode and cathode\n\nii. The polarity of the electrodes\n\niii. The direction of electron movement.\n\nb) Write an overall balanced equation for the reaction occurring in the lithium metal oxide cell.\n\nc) The two half cells are separated by a porous polymer membrane. Outline the purpose of the polymer membrane.\n\nd) If the emf of the lithium metal oxide cell is $3.6\\ \\mathrm{V}$, calculate the $E^\\circ$ value for the half equation:\n\n$$\\ce{Li+ + CoO2 + e- -> LiCoO2}$$"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Section A",
+     "title": "Electrolysis of sodium chloride solution",
+     "problem": "Question 4 (Section A).\n\nAn electrolytic cell consists of platinum electrodes immersed in a beaker containing $1.0\\ \\mathrm{L}$ of a $1.0\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{NaCl}$ solution.\n\na) On Figure 2 below:\n\ni. Circle the electrodes as either cathode or anode.\n\nii. Write the relevant half equations at the cathode and anode.\n\niii. State what would be observed at the cathode and anode.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-4-fig1.png\n\nFigure 2\n\nb) A student decided to dissolve $1$ mole of ferrous chloride ($\\ce{FeCl2}$) into the $1.0\\ \\mathrm{L}$ $\\ce{NaCl}$ solution. Explain what effect this would have on the products formed at the two electrodes."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Section A",
+     "title": "Electrolysis of zinc sulfate solution",
+     "problem": "Question 5 (Section A).\n\nAn aqueous zinc sulfate solution was electrolysed using inert electrodes for $1.00$ hour at a current of $50.5$ amps. The cathode reaction is:\n\n$$\\ce{Zn^2+(aq) + 2e- -> Zn(s)}$$\n\na) Show that $61.6\\ \\mathrm{g}$ of zinc will theoretically form during electrolysis.\n\nb) Competing reactions in the electrolysis process reduced the yield of zinc to $83.0\\%$ of the theoretical amount. Calculate the time taken for the full $61.6\\ \\mathrm{g}$ of zinc to be produced using the $50.5$ amps current given a yield of $83.0\\%$.\n\nc) The yield reduction was due to the formation of a gas at the cathode. Explain the causes for this gas production."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Section A",
+     "title": "Corrosion of steel power poles",
+     "problem": "Question 6 (Section A).\n\nA steel power pole was removed from a construction site.\n\nAs shown in Figure 3, the pole appeared to be in excellent condition above the ground, but when the soil was removed from its base, significant rusting of the pole and degradation of the concrete base could be seen.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-6-fig1.png\n\nFigure 3\n\na) By considering redox reactions and electron-ion movement, explain why the steel pole rusted below ground level, but there was no rust above ground. A diagram may assist your explanation.\n\nb) The concrete surrounding the base of the pole showed significant cracking and degradation. Explain why this occurred.\n\nA new steel pole was installed close by. In an attempt to prevent corrosion, a tin post was placed in the ground near the pole and connected to it with a wire. See Figure 4.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-6-fig2.png\n\nFigure 4\n\nc) Explain why this method of corrosion prevention will fail and potentially lead to accelerated corrosion of the steel pole.\n\nd) Suggest an alternative method of corrosion protection for the pole."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Section B",
+     "title": "Carbon dioxide, ocean acidity and calcium carbonate",
+     "problem": "Question 7 (Section B).\n\nIncreased concentration of carbon dioxide in the Earth’s atmosphere is expected to affect ocean acidity and calcium carbonate availability.\n\nThis complex equilibrium is explained in four interlinked equilibrium equations displayed in Table 1.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Equation 1} & \\ce{CO2(aq) + H2O(l) <=> H2CO3(aq)} \\\\ \\hline \\text{Equation 2} & \\ce{H2CO3(aq) <=> H+(aq) + HCO3-(aq)} \\\\ \\hline \\text{Equation 3} & \\ce{HCO3-(aq) <=> H+(aq) + CO3^2-(aq)} \\\\ \\hline \\text{Equation 4} & \\ce{CaCO3(s) + H+(aq) <=> HCO3-(aq) + Ca^2+(aq)} \\\\ \\hline \\end{array}$$\n\nTable 1\n\na) With reference to equilibrium principles and Equations 1–3 in Table 1, explain why increased atmospheric concentrations of carbon dioxide gas will decrease ocean pH.\n\nb) By including Equation 4 from Table 1, explain the effect of increased atmospheric carbon dioxide levels on calcium carbonate present in shellfish and plankton."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Section B",
+     "title": "Preparation of methyl salicylate",
+     "problem": "Question 8 (Section B).\n\nMethyl salicylate, or wintergreen, is prepared by warming salicylic acid and methanol in the presence of a catalyst. The reaction can be represented by the following equation:\n\n$$\\ce{C6H4(OH)COOH(l) + CH3OH(l) <=> C6H4(OH)COOCH3(l) + H2O(l)} \\quad ; \\Delta H = -5.6\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nLabels printed under the equation: salicyclic acid (under $\\ce{C6H4(OH)COOH}$) and methyl salicylate (under $\\ce{C6H4(OH)COOCH3}$).\n\na) On the axes in Figure 5, sketch a potential energy curve of the reaction between salicylic acid and methanol. Clearly label:\n\n• Specific reactants and products\n\n• $\\Delta H$ of the reaction\n\n• Activation Energy.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-8-fig1.png\n\nFigure 5\n\nb) In terms of reaction kinetics (not equilibrium), explain the most advantageous conditions for the preparation of methyl salicylate.\n\nc) In terms of reaction equilibrium (not kinetics), outline and justify the most advantageous conditions for the preparation of methyl salicylate."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Section B",
+     "title": "Cobalt(II) chloride equilibrium",
+     "problem": "Question 9 (Section B).\n\nA reaction to display factors that affect equilibrium is the cobalt(II)chloride in HCl equilibrium reaction.\n\n$$\\underset{\\text{Blue}}{\\ce{CoCl4^2-(aq)}} + \\ce{6H2O(l)} \\rightleftharpoons \\underset{\\text{Pink}}{\\ce{Co(H2O)6^2+(aq)}} + \\ce{4Cl-(aq)} \\quad ; \\Delta H = -\\text{ve}$$\n\nWhen the equilibrium is moved to the left the solution is blue. When moved to the right it is pink.\n\na) Write an expression for the equilibrium constant for this reaction.\n\nb) When the solution was first prepared it was pink. After remaining on the laboratory bench for some time the solution remained pink. In this situation compare the rate of the forward reaction to the rate of the reverse reaction.\n\nc) When a small amount of concentrated HCl was added to the solution, the solution turned blue. The temperature remained constant.\n\ni. Explain why the equilibrium shifted to the left.\n\nii. State the effect on the value of the equilibrium constant when the HCl is added.\n\nd) State the effect on the colour of the solution when the concentration of the mixture is reduced by adding a small quantity of water.\n\ne) Explain the effect on the colour of the solution when a few drops of $\\ce{AgNO3}$ solution are added."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Section B",
+     "title": "Combustion of wood in a bomb calorimeter",
+     "problem": "Question 10 (Section B).\n\nBushfires in Tasmania can be catastrophic to native habitats. The fires this year in the west of Tasmania were started by lightning strikes.\n\na) Explain why wood will not burn without a spark, but burns rapidly once started.\n\nFigure 6 shows the setup of a large bomb calorimeter used to measure the energy released from burning wood.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-10-fig1.png\n\nFigure 6\n\nInitially the calorimeter needed to be calibrated. To do this a current of $11.0\\ \\mathrm{A}$ at $55.0\\ \\mathrm{V}$ was passed through the calibration circuit for $5.00$ minutes. The temperature increased by $17.0\\ ^\\circ\\mathrm{C}$.\n\nb) Show that the calibration factor of the calorimeter is about $11\\ \\mathrm{kJ\\,K^{-1}}$.\n\nc) A $3.10\\ \\mathrm{g}$ wood sample was placed in the calorimeter and pressurised with excess pure oxygen. When ignited, the calorimeter temperature rose by $12.5\\ ^\\circ\\mathrm{C}$. Calculate the heat of combustion of wood.\n\nIf a $\\ce{CO2}$ probe is connected to the bomb calorimeter, the rate of wood combustion can be investigated.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-10-fig2.png\n\nFigure 7\n\nAfter one experiment, graphical data on $\\ce{CO2}$ volume was produced. This is displayed in Figure 8.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-10-fig3.png\n\nFigure 8\n\nd) From Figure 8, calculate the average rate of reaction during the first minute.\n\ne) Explain the effect on the reaction rate if the wood in the calorimeter was broken up into smaller pieces.\n\nf) Sketch a line on Figure 8 that represents burning half the amount of wood that was broken into smaller pieces."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Section B",
+     "title": "Evaporation of water as an equilibrium",
+     "problem": "Question 11 (Section B).\n\nEvaporation of water is an example of an endothermic equilibrium reaction. The equation is displayed below:\n\n$$\\ce{H2O(l) <=> H2O(g)} \\quad ; \\Delta H > 0$$\n\na) The equilibrium expression for this reaction is $K_c = [\\ce{H2O(g)}]$. State why $\\ce{H2O(l)}$ is excluded from the $K_c$ expression.\n\nb) Explain why the value of $K_c$ increases as temperatures increases.\n\nc) The vapour pressure of water is $23.8\\ \\mathrm{mm\\,Hg}$ at SLC. Show that the value of $K_c$ for the water evaporation reaction is $1.28\\times10^{-3}\\ \\mathrm{mol\\,L^{-1}}$, by finding the concentration of water vapour at SLC.\n\nd) One drop of liquid water ($0.050\\ \\mathrm{g}$) is added to an empty dry $2.0\\ \\mathrm{L}$ flask at $25\\ ^\\circ\\mathrm{C}$, sealed and allowed to reach equilibrium. By using the $K_c$ value from part c), calculate the mass of water remaining once equilibrium is reached."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Section C",
+     "title": "Functional groups, benzene and solubility of aspirin",
+     "problem": "Question 12 (Section C).\n\nFigure 9 displays the organic molecule acetylsalicyclic acid, or Aspirin.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-12-fig1.png\n\nFigure 9\n\na) Excluding the benzene ring, name $\\textbf{two (2)}$ other functional groups present in Aspirin.\n\nAspirin’s structure displayed in Figure 9 includes an aromatic or benzene ring that is drawn with alternating single and double bonds (Kekule arrangement).\n\nb) Draw a more acceptable diagram of benzene and explain its structure.\n\ni. Diagram\n\nii. Explanation\n\nc) Aspirin is known to have low solubility in water.\n\ni. Explain this low solubility in terms of intermolecular forces.\n\nii. State if the solubility increases, decreases or stays the same in a less polar solvent such as ethanol."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Section C",
+     "title": "Organic structures, alanine and lactic acid",
+     "problem": "Question 13 (Section C).\n\na) Complete Table 2 for the organic molecules provided.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-13-fig1.png\n\nTable 2\n\nTwo (2) other structures are displayed in Table 3. They are the amino acid alanine, and the hydroxy carboxylic acid lactic acid. Both are found in biological systems.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-13-fig2.png\n\nTable 3\n\nb) Explain why alanine has a relatively high melting point.\n\nc) State the features of alanine’s structure that make it an amino acid.\n\nd) Lactic acid can be polymerised via condensation polymerisation forming a compostable flexible plastic. Draw $\\textbf{three (3)}$ repeat units of the polymer formed."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Section C",
+     "title": "Reactions of propan-1-ol and its spectra",
+     "problem": "Question 14 (Section C).\n\nAlcohols can be used to synthesise a large range of products. Figure 10 is a schematic diagram for some of the reactions using propan-1-ol as the starting point.\n\na) Fill in the missing structures for the organic products $\\textbf{A}$ to $\\textbf{G}$ and formulas for the non-organic products $\\textbf{H}$ and $\\textbf{I}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-14-fig1.png\n\nFigure 10\n\nA student was concerned that her starting material, propan-1-ol, had fermented to propanoic acid. To check its structure, she ran both an infrared and a mass spectrum of her sample of propan-1-ol.\n\nThe two spectra are displayed in Figure 11.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-14-fig2.png\n\nFigure 11\n\nb) Explain what characteristics of both spectra indicate that propan-1-ol is the starting material.\n\ni. Infrared spectrum\n\nii. Mass spectrum"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Section C",
+     "title": "Electron configurations and ionisation energies",
+     "problem": "Question 15 (Section C).\n\na) Write the electron configuration of the following elements or ions displayed in Table 4.\n\n$$\\begin{array}{|l|l|}\\hline \\ce{Al} & \\\\ \\hline \\ce{S^2-} & \\\\ \\hline \\ce{Co} & \\\\ \\hline \\end{array}$$\n\nTable 4\n\nb) Write the equation that represents the reaction occurring during the first ionisation energy of aluminium.\n\nc) The first five successive ionisation energies of aluminium are shown in Table 5. Explain why there is a large increase between the 3rd and 4th ionisation energies.\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline \\text{Ionisation level} & 1^{\\text{st}} & 2^{\\text{nd}} & 3^{\\text{rd}} & 4^{\\text{th}} & 5^{\\text{th}} \\\\ \\hline \\text{Ionisation energy } (\\mathrm{kJ\\,mol^{-1}}) & 577 & 1816 & 2744 & 11580 & 14840 \\\\ \\hline \\end{array}$$\n\nTable 5\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2025-15-fig1.png\n\nFigure 12\n\nAluminium is in period 3 of the periodic table. The first ionisation energy of period 3 elements generally increases from left to right across the periodic table, as shown in Figure 12.\n\nd) Explain this generally increasing trend.\n\ne) Explain why the first ionisation energy of aluminium is lower than the first ionisation energy of magnesium."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Section C",
+     "title": "Kinetic theory and molar volumes of gases",
+     "problem": "Question 16 (Section C).\n\na) Using the kinetic theory of gases, explain why a helium balloon expands when it is heated.\n\nb) Table 6 shows that the molar volume of sulfur dioxide gas at $0.0\\,^\\circ\\mathrm{C}$ and $1.0\\ \\mathrm{atm}$ pressure is lower than that of helium. With reference to ideal gases, explain why sulfur dioxide has a lower molar volume than helium.\n\n$$\\begin{array}{|l|c|}\\hline \\text{Gas} & \\text{Molar Volume at STP} \\\\ \\hline \\ce{He(g)} & 22.4\\ \\mathrm{L} \\\\ \\hline \\ce{SO2(g)} & 21.9\\ \\mathrm{L} \\\\ \\hline \\end{array}$$\n\nTable 6"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Section D",
+     "title": "Borax solution and sodium ion concentration",
+     "problem": "Question 17 (Section D).\n\nBorax ($\\ce{Na2B4O7.10H2O}$) is often used as a household cleaner. In dilute solutions it is a surface cleaner and if mixed correctly with sodium carbonate it can make an effective laundry detergent.\n\nA science student made a $200\\ \\mathrm{mL}$ borax solution by dissolving $47.5\\ \\mathrm{g}$ of borax in distilled water.\n\na) Show that the concentration of borax in the solution is about $0.6\\ \\mathrm{mol\\,L^{-1}}$.\n\nThe student then made an ineffective laundry detergent by mixing:\n\n• $50\\ \\mathrm{mL}$ of the borax solution above\n\n• $120\\ \\mathrm{mL}$ of a $1.5\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{Na2CO3}$ solution.\n\nb) The student believes the detergent was ineffective due to a high concentration of sodium ions ($\\ce{Na+}$). By first calculating the moles of sodium ions in each component, determine the total sodium ion concentration in the final solution."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Section D",
+     "title": "Enthalpy of reaction using Hess's law",
+     "problem": "Question 18 (Section D).\n\nFor the following reaction:\n\n$$\\ce{SO2(g) + 2H2S(g) -> 3S(s) + 2H2O(l)}$$\n\nAnd given the following data:\n\n$$\\begin{array}{ll} 1. & \\ce{S(s) + O2(g) -> SO2(g)} \\qquad \\Delta H = -297\\ \\mathrm{kJ} \\\\ 2. & \\ce{H2(g) + S(s) -> H2S(g)} \\qquad \\Delta H = -20.0\\ \\mathrm{kJ} \\\\ 3. & \\ce{H2(g)} + \\tfrac{1}{2}\\ce{O2(g)} \\ce{-> H2O(l)} \\qquad \\Delta H = -286\\ \\mathrm{kJ} \\end{array}$$\n\na) Show that the enthalpy of reaction ($\\Delta H$) is approximately $-230\\ \\mathrm{kJ}$.\n\nb) Calculate the amount of energy released in forming $40.0\\ \\mathrm{g}$ of $\\ce{S(s)}$."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Section D",
+     "title": "Ammonia and oxygen: limiting reagent and gas pressure",
+     "problem": "Question 19 (Section D).\n\nAmmonia ($\\ce{NH3}$) and oxygen ($\\ce{O2}$) combine to form nitrogen and water by the chemical reaction:\n\n$$\\ce{4NH3(g) + 3O2(g) -> 2N2(g) + 6H2O(g)}$$\n\n$$\\begin{array}{|c|}\\hline \\text{Useful molecular masses} \\\\ \\hline M(\\ce{NH3}) = 17.03\\ \\mathrm{g\\,mol^{-1}} \\\\ M(\\ce{O2}) = 32.00\\ \\mathrm{g\\,mol^{-1}} \\\\ M(\\ce{N2}) = 28.02\\ \\mathrm{g\\,mol^{-1}} \\\\ \\hline \\end{array}$$\n\n$100.0\\ \\mathrm{g}$ of ammonia is reacted with $100.0\\ \\mathrm{g}$ of oxygen.\n\na) Show that about $58\\ \\mathrm{g}$ of nitrogen is produced.\n\nb) Calculate the mass of the excess reactant remaining after the reaction has completed.\n\nc) In this reaction the oxygen gas was not weighed out. Instead, it was collected in a $1.00$ litre pressure vessel. Calculate the pressure in the vessel after the collection of $100.0\\ \\mathrm{g}$ of oxygen gas at $25\\ ^\\circ\\mathrm{C}$."
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Section D",
+     "title": "Permanganate titration of iron",
+     "problem": "Question 20 (Section D).\n\nAnalysis of iron is best achieved by titration against a standardised potassium permanganate ($\\ce{KMnO4}$) solution.\n\nPotassium permanganate ($\\ce{KMnO4}$) needs to be standardised against a primary standard such as sodium oxalate $\\ce{Na2C2O4}$.\n\n$$\\begin{array}{|c|}\\hline \\text{Useful molecular mass} \\\\ \\hline M(\\ce{Fe}) = 55.85\\ \\mathrm{g\\,mol^{-1}} \\\\ \\hline \\end{array}$$\n\na) List two (2) properties of a primary standard such as $\\ce{Na2C2O4}$.\n\nDuring a standardisation, $23.8\\ \\mathrm{mL}$ of a $\\ce{KMnO4}$ solution of unknown concentration reacted with exactly $25.0\\ \\mathrm{mL}$ of the $0.05227\\ \\mathrm{mol\\,L^{-1}}$ acidified $\\ce{Na2C2O4}$ solution. The equation for the standardisation reaction is:\n\n$$\\ce{2MnO4-(aq) + 5C2O4^2-(aq) + 16H+(aq) -> 2Mn^2+(aq) + 10CO2(g) + 4H2O(l)}$$\n\nb) Show that the concentration of the $\\ce{KMnO4}$ solution is about $0.022\\ \\mathrm{mol\\,L^{-1}}$.\n\nThe standardised $\\ce{KMnO4}$ solution is then used to find the amount of iron in a mineral sample. The following reaction is used:\n\n$$\\ce{MnO4-(aq) + 5Fe^2+(aq) + 8H+(aq) -> Mn^2+(aq) + 5Fe^3+(aq) + 8H2O(l)}$$\n\n$3.527\\ \\mathrm{g}$ of the mineral sample is dissolved in acid, filtered, and made up to $1000\\ \\mathrm{mL}$ with distilled water. All the iron is now in the $\\ce{Fe^2+}$ state.\n\n$25.0\\ \\mathrm{mL}$ of this acidified $\\ce{Fe^2+}$ solution is found to titrate with $7.10\\ \\mathrm{mL}$ of the standardised $\\ce{KMnO4}$ solution.\n\nc) Calculate the number of moles of $\\ce{KMnO4}$ titrated.\n\nd) Calculate the concentration of iron in the acidified $\\ce{Fe^2+}$ solution.\n\ne) Calculate the percentage by mass of iron in the mineral sample."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Section D",
+     "title": "Equilibrium constant of the Contact Process",
+     "problem": "Question 21 (Section D).\n\nIndustrial production of sulfur trioxide uses the Contact Process. This involves the following equilibrium reaction:\n\n$$\\ce{2SO2(g) + O2(g) <=> 2SO3(g)}$$\n\na) In one reaction at a certain temperature, $1.3$ moles of $\\ce{O2(g)}$ and $2.1$ moles of $\\ce{SO2(g)}$ were placed in an $8.0\\ \\mathrm{L}$ container and allowed to reach equilibrium. At this point the amount of $\\ce{SO3(g)}$ was $1.2$ moles.\n\nShow that the equilibrium constant $K_c$ for the reaction is about $20\\ \\mathrm{mol^{-1}\\,L}$.\n\nb) When a similar mixture of the three gases at the same temperature is analysed, the following concentrations are determined:\n\n$$\\begin{array}{lcl} [\\ce{O2(g)}] & = & 0.29\\ \\mathrm{mol\\,L^{-1}} \\\\ [\\ce{SO2(g)}] & = & 3.9\\ \\mathrm{mol\\,L^{-1}} \\\\ [\\ce{SO3(g)}] & = & 8.2\\ \\mathrm{mol\\,L^{-1}} \\end{array}$$\n\nBy first calculating the value of the reaction quotient $Q$, determine whether the forward or reverse reaction is favoured."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Section D",
+     "title": "pH after mixing hydrochloric acid and barium hydroxide",
+     "problem": "Question 22 (Section D).\n\nCalculate the final pH of a solution produced by adding $50.00\\ \\mathrm{mL}$ of $0.00987\\ \\mathrm{mol\\,L^{-1}}$ hydrochloric acid ($\\ce{HCl}$) solution to $38.00\\ \\mathrm{mL}$ of $0.0140\\ \\mathrm{mol\\,L^{-1}}$ barium hydroxide ($\\ce{Ba(OH)2}$) solution."
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Section A",
+     "title": "Oxidation states of gallium species",
+     "problem": "Question 1 (Section A).\n\nAustralia is emerging as a key source of the critical metal gallium. The oxides and hydroxides of gallium have particular significance given their potential use in the semiconductor electronics industry.\n\na) Determine the oxidation state of gallium in the following substances:\n\ni. $\\ce{Ga2O}$\n\nii. $\\ce{Ga(OH)3}$\n\niii. $\\ce{Li3Ga}$\n\niv. $\\ce{GaO2-}$\n\nb) Which of the above $\\textbf{four (4)}$ gallium species would be the strongest reducer?\n\nc) Under very basic conditions gallium hydroxide $\\ce{Ga(OH)3}$ can form the mixed metal oxide $\\ce{Na3GaO3}$ as summarised in the chemical equation below:\n\n$$\\ce{Ga(OH)3 + 3NaOH -> Na3GaO3 + 3H2O}$$\n\nWith reference to oxidation states, outline if this reaction is a redox reaction."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Section A",
+     "title": "Hydrogen peroxide redox equations",
+     "problem": "Question 2 (Section A).\n\nHydrogen peroxide is often used as a bleaching agent and antiseptic. It reacts readily with a range of chemicals, some of which are described in the equations below.\n\nUsing the Standard Reduction Potentials table given on page 8 of the Chemistry Information Sheet, complete the formulas for the missing Reactants A and B and Products C and D.\n\na) $$\\ce{H2O2(aq) + H+(aq) +}\\ \\underset{\\text{Reactant A}}{\\underline{\\qquad\\qquad}}\\ \\ce{-> Cl2(g) + H2O(l)}$$\n\nb) $$\\ce{H2O2(aq) + H+(aq) +}\\ \\underset{\\text{Reactant B}}{\\underline{\\qquad\\qquad}}\\ \\ce{-> Mn^2+(aq) + O2(g) + H2O(l)}$$\n\nc) $$\\ce{H2O2(aq) + H+(aq) + Sn^2+(aq) ->}\\ \\underset{\\text{Product C}}{\\underline{\\qquad\\qquad}}\\ +\\ \\underset{\\text{Product D}}{\\underline{\\qquad\\qquad}}$$"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Section A",
+     "title": "Disproportionation of dithionite",
+     "problem": "Question 3 (Section A).\n\nThe chemical sodium dithionite ($\\ce{Na2S2O4}$) can be both oxidised and reduced in the one reaction. In acid conditions the dithionite ion ($\\ce{S2O4^2-(aq)}$) reacts to form thiosulfate ($\\ce{S2O3^2-(aq)}$) and hydrogen sulfite ($\\ce{HSO3-(aq)}$).\n\na) Write the oxidation half-equation for the reaction.\n\nb) Write the reduction half-equation for the reaction.\n\nc) Write the net overall equation for the reaction."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Section A",
+     "title": "Sulfate/sulfite reduction potential",
+     "problem": "Question 4 (Section A).\n\nThe sulfite ion, $\\ce{SO3^2-(aq)}$ is readily oxidised to the more common sulfate ion, $\\ce{SO4^2-(aq)}$ at high pH as shown in the equation:\n\n$$\\ce{SO4^2-(aq) + 2H+(aq) + 2e- <=> SO3^2-(aq) + H2O(l)}$$\n\nA student was tasked with determining the approximate position of this reaction on the Standard Reduction Potentials Table given on page 8 of the Chemistry Information Sheet. To do this they reacted a mixture of $\\ce{SO4^2-(aq)}$, $\\ce{SO3^2-(aq)}$, and $\\ce{H+(aq)}$ with a number of different chemicals under standard conditions. The results from each of the reactions are as follows:\n\n• A solution of iodine, $\\ce{I2}$, was quickly discoloured by the mixture.\n\n• A solution of copper(II) sulfate, $\\ce{CuSO4(aq)}$ was discoloured by the mixture.\n\n• Nickel corroded when placed in the mixture.\n\n• No noticeable reaction occurred when the mixture was combined with chlorides of $\\ce{Sn^2+(aq)}$ and $\\ce{Sn^4+(aq)}$.\n\nBy providing an explanation based on the above observations, suggest an approximate $E^\\circ$ for the $\\ce{SO4^2-(aq)}$ to $\\ce{SO3^2-(aq)}$ reduction reaction in acid conditions."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Section A",
+     "title": "Corrosion of galvanised roofing",
+     "problem": "Question 5 (Section A).\n\nThe roofs of many buildings in Tasmania are made from galvanised (zinc-coated) corrugated iron. This roofing material is known to remain in excellent condition for over 40 years.\n\na) The zinc coating acts as a sacrificial coating. Explain how this prevents corrosion.\n\nAn inspection of a roof of a 20-year-old $\\textbf{seaside}$ shed indicated some areas of corrosion, particularly around the edges of the roof sheets. Figure 1 illustrates edge corrosion.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-5-fig1.png\n\nFigure 1: Image of corrosion on the roof of a seaside shed.\n\nb) Explain how galvanised iron could corrode along the edges of sheets, $\\textbf{and}$ why being close to seawater might increase the rate of corrosion of galvanised iron. (No equations needed.)\n\nA closer inspection of the shed roof noted a corroded patch where a copper wire was attached to the roof. See Figure 2.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-5-fig2.png\n\nFigure 2: Image of corrosion around a copper wire.\n\nThe copper wire appeared in good condition, but the roof section around it was corroded.\n\nc) Explain why the roof corroded at this location and yet the wire was uncorroded.\n\nThe most common roofing material used in Tasmania is COLORBOND® steel. This has a surface of polyester paint.\n\nd) What is the purpose of the polyester paint $\\textbf{and}$ how does it help prevent corrosion?"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Section A",
+     "title": "Hydrogen fuel cell",
+     "problem": "Question 6 (Section A).\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-6-fig1.png\n\nFigure 3: Photo of a Metro Tasmania hydrogen electric bus.\n\nThe new hydrogen electric buses used in Tasmania are powered by an electric motor, with hydrogen gas used as the fuel. The hydrogen produces electricity through an acidic fuel cell. This is an electrochemical cell that combines the $\\textbf{hydrogen}$ fuel with $\\textbf{oxygen}$ forming electrical energy and $\\textbf{water}$. Figure 4 displays the acidic hydrogen fuel cell schematic.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-6-fig2.png\n\nFigure 4: Acidic hydrogen fuel cell schematic.\n\na) Write the oxidation half-equation for the fuel cell shown in Figure 4.\n\nb) Write the reduction half-equation for the fuel cell shown in Figure 4.\n\nc) Write the cell shorthand notation for this electrochemical fuel cell.\n\nd) On Figure 4, label the anode, the cathode and the direction of electrical current.\n\ne) If one (1) hydrogen fuel cell produces a charge of $3.64\\times10^{4}\\ \\mathrm{C}$, what mass of hydrogen will be consumed?"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Section A",
+     "title": "Electrorefining and extraction of iron",
+     "problem": "Question 7 (Section A).\n\nIron metal can contain impurities such as copper and sulfur. One (1) method of removing these impurities from iron is using electrorefining. A typical electrorefining cell is illustrated in Figure 5 with an impure iron electrode on the left, an inert electrode on the right and a liquid iron(II) chloride electrolyte ($\\ce{FeCl2(l)}$).\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-7-fig1.png\n\nFigure 5: Diagram of an electrolytic refining cell.\n\na) On Figure 5, label the anode, cathode, the direction of the electrical current and the direction of movement of both positive and negative ions.\n\nb) Write equations for the reaction occurring at both electrodes when the electricity is turned on.\n\ni. Anode reaction:\n\nii. Cathode reaction:\n\nc) What EMF will be required to start this reaction?\n\nd) Explain why the impurity ‘copper metal’ will not be electrolysed during the electrorefining of iron.\n\ne) What products would form if the liquid iron(II) chloride electrolyte ($\\ce{FeCl2(l)}$) in the electrorefining cell was replaced with dilute sulfuric acid ($\\ce{H2SO4(aq)}$)?\n\nAn alternative method for producing pure iron is to form it directly from the ore ($\\ce{Fe2O3}$). At temperatures over $1500\\,^\\circ\\mathrm{C}$, liquid $\\ce{Fe2O3}$ is electrolysed to form iron and oxygen, as illustrated in Figure 6.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-7-fig2.png\n\nFigure 6: Diagram of a high temperature extraction cell.\n\nf) Write the relevant half-equations that would be occurring at the anode and cathode.\n\ni. Anode:\n\nii. Cathode:\n\ng) Suggest a material that could be used as an inert anode in this high temperature, oxygen rich process.\n\nA recent innovation enables the iron to be extracted at temperatures below $130\\,^\\circ\\mathrm{C}$ by the hydroxide-based electrolytic reduction of finely dispersed iron ore particles ($\\ce{Fe2O3(s)}$).\n\nh) If the oxidation of hydroxide follows that written in the Standard Reduction Potential Table, i.e.\n\n$$\\ce{4OH-(aq) -> O2(g) + 2H2O(l) + 4e-}$$\n\nWrite the reduction half-equation for the reduction of iron ore to iron."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Section B",
+     "title": "Bond energies and enthalpy of dehydrogenation of ethane",
+     "problem": "Question 8 (Section B).\n\nConsider the complete combustion of the gas ethene in excess oxygen.\n\n$$\\ce{C2H4(g) + 3O2(g) -> 2CO2(g) + 2H2O(g)} \\qquad \\Delta H = -1325\\ \\mathrm{kJ\\,mol^{-1}}$$\n\na) The molecule ethene ($\\ce{C2H4}$) contains a carbon-carbon double bond with a bond energy of $614\\ \\mathrm{kJ\\,mol^{-1}}$. Define bond energy.\n\nb) Table 1 lists the theoretical energies for the bonds present in the ethene combustion reaction. Select suitable bond energies from Table 1 to show that $\\Delta H = -1325\\ \\mathrm{kJ\\,mol^{-1}}$.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Bond} & \\text{Bond Energy } (\\mathrm{kJ\\,mol^{-1}}) & \\text{Bond} & \\text{Bond Energy } (\\mathrm{kJ\\,mol^{-1}}) \\\\ \\hline \\text{C=C} & 614 & \\text{C-H} & 406 \\\\ \\hline \\text{C=O} & 799 & \\text{H-O} & 463 \\\\ \\hline \\text{O=O} & 495 & & \\\\ \\hline \\end{array}$$\n\nTable 1\n\nEthene is a primary building block for plastics and it can be produced industrially from ethane found in natural gas through a catalytic dehydrogenation (steam cracking) process.\n\nc) Given the heats of reaction data in Table 2, use Hess’ Law of the additivity of heats of reaction to calculate the enthalpy of the dehydrogenation reaction to produce ethene.\n\n$$\\ce{C2H6(g) -> C2H4(g) + H2(g)}$$\n\n$$\\begin{array}{|l|c|}\\hline \\text{Reaction} & \\Delta H\\ (\\mathrm{kJ\\,mol^{-1}}) \\\\ \\hline \\ce{C2H4(g) + 3O2(g) -> 2CO2(g) + 2H2O(g)} & -1325 \\\\ \\hline \\ce{2H2(g) + O2(g) -> 2H2O(g)} & -484 \\\\ \\hline \\ce{2C2H6(g) + 7O2(g) -> 4CO2(g) + 6H2O(g)} & -2856 \\\\ \\hline \\end{array}$$\n\nTable 2\n\nd) Write the thermochemical equation for the dehydrogenation reaction."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Section B",
+     "title": "Chromate/dichromate equilibrium",
+     "problem": "Question 9 (Section B).\n\nConsider the equilibrium reaction containing yellow chromate ($\\ce{CrO4^2-}$) ions and orange dichromate ($\\ce{Cr2O7^2-}$) ions:\n\n$$2\\,\\underset{\\text{Yellow}}{\\ce{CrO4^2-(aq)}} + 2\\,\\ce{H+(aq)} \\rightleftharpoons \\underset{\\text{Orange}}{\\ce{Cr2O7^2-(aq)}} + \\ce{H2O(l)} \\qquad K_c = 3\\times10^{-14}\\ \\mathrm{mol^{-3}\\,L^{3}}$$\n\nA small quantity of sodium hydroxide is added to a light orange chromate/dichromate solution at equilibrium. The temperature remained constant.\n\na) With the aid of Le Chatelier’s Principle, $\\textbf{explain}$ the colour change that will be observed following the addition of $\\ce{NaOH(aq)}$.\n\nb) What change, if any, will occur to the value of the equilibrium constant?\n\nc) On Figure 7, sketch the change in concentration against the time of the chromate and dichromate ions being added until the system reaches a new equilibrium.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-9-fig1.png\n\nFigure 7: Concentration vs time graph of the $\\ce{CrO4^2-}$/ $\\ce{Cr2O7^2-}$ equilibrium.\n\nThe equilibrium mixture is temperature dependent. When heated, the forward reaction is favoured and the solution turns a darker orange. An energy profile for this reaction is shown in Figure 8, where $\\mathrm{Ea_F}$ and $\\mathrm{Ea_R}$ are the forward and reverse activation energies respectively.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-9-fig2.png\n\nFigure 8: Reaction energy profile for the $\\ce{CrO4^2-}$/ $\\ce{Cr2O7^2-}$ equilibrium.\n\nd) Use the $\\textbf{Collision Theory}$ to explain the change in concentrations of the ions when the solution is heated."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Section B",
+     "title": "pH calculations and phenol red indicator",
+     "problem": "Question 10 (Section B).\n\nCalculate the pH of the following solutions at $25\\,^\\circ\\mathrm{C}$:\n\na) $0.173\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{HCl}$ solution.\n\nb) $0.0482\\ \\mathrm{mol}$ of $\\ce{NaOH}$ made up to $250.0\\ \\mathrm{mL}$ with deionised water.\n\nAn indicator used in some titrations is phenol red ($\\ce{HC19H13O5S}$). Phenol red is itself an acid with a $K_a = 4.0\\times10^{-8}\\ \\mathrm{mol\\,L^{-1}}$, and can be represented in the equilibrium equation:\n\n$$\\underset{\\text{Phenol Red}}{\\ce{HC19H13O5S(aq)}} \\rightleftharpoons \\ce{H+(aq)} + \\ce{C19H13O5S-(aq)} \\quad ;\\quad K_a = 4.0\\times10^{-8}\\ \\mathrm{mol\\,L^{-1}}\\ \\text{at}\\ 25\\,^\\circ\\mathrm{C}$$\n\nc) At equilibrium (and $25\\,^\\circ\\mathrm{C}$), which of the three (3) species (if any) has the highest concentration?\n\nd) At equilibrium, is the rate of the forward reaction faster, slower or the same as the rate of the reverse reaction?\n\ne) During a $\\ce{HCl}$/$\\ce{NaOH}$ titration using phenol red, at the equivalence point the colour changes from yellow to red. At this point the concentration of $\\ce{HC19H13O5S(aq)}$ and $\\ce{C19H13O5S-(aq)}$ are equal. Calculate the pH of the equivalence point."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Section B",
+     "title": "Nitrogen dioxide / dinitrogen tetroxide equilibrium",
+     "problem": "Question 11 (Section B).\n\nConsider the equilibrium reaction between brown nitrogen dioxide ($\\ce{NO2}$) gas and clear dinitrogen tetroxide ($\\ce{N2O4}$) gas.\n\n$$2\\,\\underset{\\text{Brown}}{\\ce{NO2(g)}} \\rightleftharpoons \\underset{\\text{Clear}}{\\ce{N2O4(g)}} \\qquad \\Delta H = -57.2\\ \\mathrm{kJ\\,mol^{-1}}$$\n\na) A sealed vessel of fixed volume contains the gases $\\ce{NO2}$ and $\\ce{N2O4}$ at equilibrium. The gas colour is described as light brown. Explain the impact of the addition of argon, an inert gas, on the colour of the system.\n\nb) In a second sealed vessel of variable volume containing the gases $\\ce{NO2}$ and $\\ce{N2O4}$ at equilibrium, the volume of the sealed vessel is reduced. Explain the impact of reducing the volume on the temperature of the system."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Section B",
+     "title": "Kinetics of concrete setting",
+     "problem": "Question 12 (Section B).\n\nConcrete is made by mixing Portland cement powder, a sand/gravel aggregate and water. The concrete takes around 28 days to cure and achieve its maximum compressive strength, i.e. the reactions have reached completion after 28 days.\n\nA graph of compressive strength versus time at $25\\ ^\\circ\\mathrm{C}$ is illustrated in Figure 9.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-12-fig1.png\n\nFigure 9: Graph of compressive strength vs curing time for concrete.\n\na) If compression strength is used as an indicator of reaction progress, calculate the average reaction rate of concrete setting after 10 days.\n\nb) Explain why the shape of the graph in Figure 9 is steep initially and slowly flattens out to become horizontal.\n\nSimilar charts can be prepared for concrete setting in warmer and cooler climates. Figure 10 displays $\\textbf{three (3)}$ setting curves at $15\\,^\\circ\\mathrm{C}$, $25\\,^\\circ\\mathrm{C}$ and $35\\,^\\circ\\mathrm{C}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-12-fig2.png\n\nFigure 10: Graph of compressive strength vs curing time for concrete.\n\nc) With the aid of an energy distribution curve (Boltzmann distribution curve) explain why a $\\textbf{decreased temperature}$ causes a $\\textbf{more gradual curve}$ and a $\\textbf{longer cure}$ time.\n\nRapid set concrete contains a small amount of calcium chloride. The calcium chloride accelerates the reaction, but is not consumed in the overall reaction process. The full cure occurs in less than ten days, although it initially hardens in about 30 minutes.\n\nd) In terms of reaction kinetics explain how calcium chloride speeds up the reaction."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Section C",
+     "title": "Naming and drawing organic molecules",
+     "problem": "Question 13 (Section C).\n\nComplete Table 3 for the organic molecules provided.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-13-fig1.png\n\nTable 3"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Section C",
+     "title": "Reactions of but-1-ene",
+     "problem": "Question 14 (Section C).\n\nButene is produced by separation from crude oil and is a precursor to a diverse range of products.\n\na) Fill in missing organic $\\textbf{structures}$ for the products A to E in Figure 11.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-14-fig1.png\n\nFigure 11: Reaction schematic."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Section C",
+     "title": "Spectroscopic analysis of glycine",
+     "problem": "Question 15 (Section C).\n\nGlycine ($\\ce{NH2-CH2-COOH}$) is a non-essential amino acid that, as a dietary supplement, can reduce chronic inflammation and improve sleep patterns.\n\nThrough analytical spectroscopic techniques, glycine’s structure and chemical composition has been determined.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-15-fig1.png\n\nFigure 12: Molecular model of glycine ($\\ce{NH2-CH2-COOH}$)\n\na) One (1) spectroscopic analytical technique is X-ray crystallography. What is the purpose of X-ray crystallography in chemistry?\n\nAnother technique is mass spectroscopy. The mass spectrum of glycine is displayed in Figure 13.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-15-fig2.png\n\nFigure 13: Mass spectrum of glycine.\n\nb) From the mass spectrum, identify which peak represents:\n\ni. The molecular ion.\n\nii. The base peak.\n\nc) Identify the structures at peak $m/z = 28$ and $m/z = 30$\n\nAnother spectroscopic analytical technique is infrared spectroscopy. The IR spectrum of glycine is displayed in Figure 14.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-15-fig3.png\n\nFigure 14: IR spectrum of glycine.\n\nd) What $\\textbf{two (2)}$ characteristics of the infrared spectrum are indicative of glycine?"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Section C",
+     "title": "Polyacrylamide",
+     "problem": "Question 16 (Section C).\n\nAcrylamide (prop-2-enamide) can be polymerised into polyacrylamide using an $\\textbf{addition polymerisation}$ process.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-16-fig1.png\n\nFigure 15: Graphic of acrylamide.\n\na) Draw $\\textbf{three (3)}$ repeat units of the polymer formed.\n\nb) Unlike many polymers, polyacrylamide is water soluble and has applications in water treatment plants. Explain why polyacrylamide is water soluble."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Section C",
+     "title": "Ideal and real gases",
+     "problem": "Question 17 (Section C).\n\na) Consider a fixed amount of an ideal gas. Use the kinetic theory of gases to explain why the pressure increases when the gas volume is reduced at constant temperature.\n\nb) Nitrogen is a real gas. It deviates from ideal gas behaviour as pressure is changed. Outline two (2) properties of nitrogen that make it a non-ideal gas and explain why these properties might cause the pressure of nitrogen gas to deviate from that of an ideal gas."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Section C",
+     "title": "Cyclohexanol and phenol",
+     "problem": "Question 18 (Section C).\n\na) Cyclohexanol can react to form cyclohexene. By adding details (in the box above the arrow) to the equation below, identify the reagents or conditions needed to complete this reaction.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-18-fig1.png\n\nb) $\\textbf{Name}$ and $\\textbf{draw}$ the structure of the organic product formed by reacting cyclohexanol with acidified potassium dichromate.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-18-fig2.png\n\nc) $\\textbf{Explain}$ which of the $\\textbf{two (2)}$ chemicals – cyclohexene and cyclohexanol – has the higher boiling point.\n\nd) Cyclohexanol can react with hexanedioic acid. $\\textbf{Sketch}$ the structure of the $\\textbf{products}$ formed from this reaction.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-18-fig3.png\n\nAnother compound with a cyclic structure that resembles cyclohexanol is phenol. Phenol has a hydroxyl group attached to a benzene ring.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-18-fig4.png\n\nFigure 16: Diagram of the structure of phenol.\n\ne) Explain the $\\textbf{structure}$ and $\\textbf{bonding}$ between the carbons in the benzene ring."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Section C",
+     "title": "Atomic structure and Period 3 trends",
+     "problem": "Question 19 (Section C).\n\nThe Bohr model was an important step in the development of modern atomic theory and is still useful for explaining certain features of atomic structure.\n\na) Outline two (2) key features of the Bohr model of the atom.\n\nThe electron configuration of a neutral chlorine atom is:\n\n$$1s^{2}2s^{2}2p^{6}3s^{2}3p^{5}$$\n\nb) In terms of shells, subshells and quantum numbers, explain what $3p^{5}$ means.\n\nc) Write the electron configuration of an excited chlorine ion.\n\nAcross Period 3 of the Periodic Table, the chemical properties of elements change from strongly metallic to non-metallic.\n\nd) Explain why metals get less reactive and non-metals get more reactive, from left to right in Period 3 of the Periodic Table."
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Section D",
+     "title": "Standardisation of HCl and titration of sodium carbonate",
+     "problem": "Question 20 (Section D).\n\n$$\\begin{array}{|c|}\\hline \\text{Useful Information} \\\\ \\hline M(\\ce{Na2B4O7.10H2O}) = 381.4\\ \\mathrm{g\\,mol^{-1}} \\\\ M(\\ce{Na2CO3}) = 106.0\\ \\mathrm{g\\,mol^{-1}} \\\\ \\hline \\end{array}$$\n\nTable 4\n\nHydrochloric acid is not a primary standard. Prior to use in analysis, $\\ce{HCl}$ solutions need to be standardised against a standard such as borax ($\\ce{Na2B4O7.10H2O}$). The reaction equation is:\n\n$$\\ce{B4O7^2-(aq) + 2H+(aq) + 5H2O(l) -> 4H3BO3(aq)}$$\n\n$4.750\\ \\mathrm{g}$ of $\\ce{Na2B4O7.10H2O}$ (borax) was dissolved in deionised water, placed in a $250.0\\ \\mathrm{mL}$ volumetric flask and made up to the mark with deionised water.\n\na) Show that the concentration of the borax solution is about $0.05\\ \\mathrm{mol\\,L^{-1}}$.\n\n$20.00\\ \\mathrm{mL}$ of this borax solution was titrated against a dilute $\\ce{HCl}$ of unknown concentration. The average volume of HCI added was $18.65\\ \\mathrm{mL}$.\n\nb) Show that the concentration of $\\ce{HCl}$ is approximately $0.11\\ \\mathrm{mol\\,L^{-1}}$.\n\nThe sodium carbonate ($\\ce{Na2CO3}$) concentration in water softeners can be determined by titration against the standardised dilute hydrochloric acid.\n\nc) Write the equation for the reaction between $\\ce{HCl}$ and $\\ce{Na2CO3}$.\n\n$25.00\\ \\mathrm{mL}$ of $\\ce{Na2CO3}$ was titrated exactly with $14.85\\ \\mathrm{mL}$ of the standardised $\\ce{HCl}$ solution.\n\nd) Calculate the concentration of $\\ce{Na2CO3}$ solution in both $\\mathrm{mol\\,L^{-1}}$ and $\\mathrm{g\\,L^{-1}}$."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Section D",
+     "title": "Nickel: gravimetric analysis, electroplating and hydrate",
+     "problem": "Question 21 (Section D).\n\n$$\\begin{array}{|c|}\\hline \\text{Useful Information} \\\\ \\hline M(\\ce{Ni}) = 58.69\\ \\mathrm{g\\,mol^{-1}} \\\\ M(\\ce{H2O}) = 18.02\\ \\mathrm{g\\,mol^{-1}} \\\\ M(\\ce{NiSO4}) = 154.8\\ \\mathrm{g\\,mol^{-1}} \\\\ M(\\ce{Ni(HC4H6N2O2)2}) = 288.9\\ \\mathrm{g\\,mol^{-1}} \\\\ \\hline \\end{array}$$\n\nTable 5\n\nAnalysis of the nickel content in an ore is completed using gravimetric analysis, in this case with dimethyl glyoxime (DMG or $\\ce{H2C4H6N2O2}$).\n\ni.e.\n\n$$\\ce{Ni^2+(aq)} + 2\\,\\underset{\\text{DMG}}{\\ce{H2C4H6N2O2(aq)}} \\ce{->} \\underset{\\text{Nickel DMG}}{\\ce{Ni(HC4H6N2O2)2(s)}} + 2\\,\\ce{H+(aq)}$$\n\nIn one (1) sample, $29.25\\ \\mathrm{g}$ of ore was dissolved in acid, then neutralised and an excess DMG solution added to it, forming the solid Nickel DMG complex. The Nickel DMG precipitate formed was filtered, washed and dried to a constant weight of $3.168\\ \\mathrm{g}$.\n\na) Calculate the percentage by weight of nickel in the sample.\n\nNickel is a metal used in electroplating. A token was electroplated with nickel as outlined in Figure 17. A current of $0.460\\ \\mathrm{amp}$ was applied to the cell for $2.00$ minutes.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-21-fig1.png\n\nFigure 17: Diagram of an electroplating cell.\n\nb) Calculate the amount, in moles, of nickel plated on the token.\n\nNickel(II) sulfate in solid form exists as a coloured crystal due to its water of crystallisation. It has the general formula $\\ce{NiSO4.xH2O}$ where $x$ can vary depending on the crystallisation solution temperature.\n\nIn $\\textbf{one (1)}$ such hydrated form, a $5.689\\ \\mathrm{g}$ sample of the hydrated nickel(II) sulfate was reduced to $3.349\\ \\mathrm{g}$ after strong heating to remove the water of crystallisation.\n\nc) Calculate the value of $x$ in the formula $\\ce{NiSO4.xH2O}$."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Section D",
+     "title": "Benzoic acid and sodium benzoate",
+     "problem": "Question 22 (Section D).\n\n$$\\begin{array}{|c|}\\hline \\text{Useful Information} \\\\ \\hline M(\\ce{NaC6H5COO}) = 144.1\\ \\mathrm{g\\,mol^{-1}} \\\\ M(\\ce{Na2CO3}) = 106.0\\ \\mathrm{g\\,mol^{-1}} \\\\ \\hline \\end{array}$$\n\nTable 6\n\nBenzoic acid ($\\ce{C6H5COOH}$) is a weak acid, with $K_a = 6.5\\times10^{-5}\\ \\mathrm{mol\\,L^{-1}}$\n\na) Calculate the pH of an $0.750\\ \\mathrm{mol\\,L^{-1}}$ solution of benzoic acid.\n\nThe preservative sodium benzoate ($\\ce{NaC6H5COO}$) can be prepared by adding $3.00\\ \\mathrm{g}$ of $\\ce{Na2CO3}$ to $50.0\\ \\mathrm{mL}$ of the $0.750\\ \\mathrm{mol\\,L^{-1}}$ benzoic acid solution, according to the equation:\n\n$$\\ce{2C6H5COOH(aq) + Na2CO3(aq) -> 2NaC6H5COO(aq) + 2CO2(g) + H2O(l)}$$\n\nb) After first establishing the limiting reagent, calculate the mass of sodium benzoate formed."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Section D",
+     "title": "Haber process equilibrium constant",
+     "problem": "Question 23 (Section D).\n\nThe Haber process is an industrial method used to manufacture ammonia from nitrogen and hydrogen gases. The exothermic equilibrium reaction is:\n\n$$\\ce{N2(g) + 3H2(g) <=> 2NH3(g)} + \\text{Energy}$$\n\nAt a temperature of $400\\,^\\circ\\mathrm{C}$, nitrogen and hydrogen are introduced into a sealed reaction vessel. After equilibrium is established, the following concentrations are measured:\n\n$$\\begin{array}{|c|c|}\\hline \\text{Gas} & \\text{Concentration at equilibrium } (\\mathrm{mol\\,L^{-1}}) \\\\ \\hline \\ce{N2} & 0.50 \\\\ \\hline \\ce{H2} & 0.85 \\\\ \\hline \\ce{NH3} & 0.70 \\\\ \\hline \\end{array}$$\n\nTable 7\n\na) Write the equilibrium expression, $K_c$ for the Haber process reaction.\n\nb) Calculate the value of the equilibrium constant, $K_c$, at $400\\,^\\circ\\mathrm{C}$.\n\nIf the reaction vessel is heated to $500\\,^\\circ\\mathrm{C}$ the equilibrium concentrations change. Once equilibrium is reestablished at $500\\,^\\circ\\mathrm{C}$ the concentration of $\\ce{NH3}$ was found to be $0.58\\ \\mathrm{mol\\,L^{-1}}$.\n\nc) Calculate the new equilibrium constant at $500\\,^\\circ\\mathrm{C}$."
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Section D",
+     "title": "Multi-step synthesis yield from the Haber process",
+     "problem": "Question 24 (Section D).\n\n$$\\begin{array}{|c|}\\hline \\text{Useful Information} \\\\ \\hline M(\\ce{N2}) = 28.02\\ \\mathrm{g\\,mol^{-1}} \\\\ M(\\ce{NH3}) = 17.03\\ \\mathrm{g\\,mol^{-1}} \\\\ M(\\ce{C7H5N3O6}) = 227.1\\ \\mathrm{g\\,mol^{-1}} \\\\ \\hline \\end{array}$$\n\nTable 8\n\nThe reaction of nitrogen and hydrogen to form ammonia via the Haber process can be combined with other reactions to form organic products such as 2-methyl-1,3,5-trinitrobenzene ($\\ce{C7H5N3O6}$) in a three-step chemical synthesis process. None of these steps are 100% efficient. The steps involved and their efficiencies are:\n\nStep 1 Nitrogen reacts with hydrogen to form ammonia (Haber process).\n\n$$\\ce{N2(g) + 3H2(g) -> 2NH3(g)} \\qquad \\text{Yield} = 20.0\\%$$\n\nStep 2 The ammonia from Step 1 is oxidised to form nitric acid\n\n$$\\ce{NH3(g) + 2O2(g) -> HNO3(aq) + H2O(l)} \\qquad \\text{Yield} = 95.0\\%$$\n\nStep 3 The nitric acid from Step 2 is reacted with methylbenzene ($\\ce{C6H5CH3}$) to form $\\ce{C7H5N3O6}$.\n\n$$\\ce{3HNO3(aq) + C6H5CH3(l) -> C7H5N3O6(s) + 3H2O(l)} \\qquad \\text{Yield} = 80.0\\%$$\n\nStep 1 has a yield of 20%, Step 2 has 95% and Step 3 has 80%. If a chemist begins with $140.1\\ \\mathrm{g}$ of nitrogen gas, with hydrogen, oxygen and methylbenzene present in excess:\n\na) Show that the mass of ammonia produced in Step 1 is about $34\\ \\mathrm{g}$.\n\nb) Calculate the mass of $\\ce{C7H5N3O6}$ produced after Step 3 of the reaction."
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Section D",
+     "title": "Final pressure after reaction of two gases",
+     "problem": "Question 25 (Section D).\n\nTwo (2) gases, X and Y, react together to form a third gas Z according to the equation:\n\n$$2\\,\\mathrm{X(g)} + \\mathrm{Y(g)} \\rightarrow 2\\,\\mathrm{Z(g)}$$\n\n$3.40\\ \\mathrm{L}$ of gas X in one (1) flask, is connected to another flask containing $1.95\\ \\mathrm{L}$ of gas Y. Both gases are at SLC and the $\\textbf{flasks have a fixed volume}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/tasc-2026-25-fig1.png\n\nFigure 18: Diagram of reaction flask apparatus.\n\nWhen the stop tap is opened the two (2) gases react. The temperature after the reaction was noted to be $50.0\\,^\\circ\\mathrm{C}$.\n\nBy first determining the limiting reagent, calculate the final pressure in the joined flask (when the tap is open) once the reaction is completed."
+    }
+   ]
+  }
+ ]
+}
