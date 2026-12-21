@@ -5219,6 +5219,249 @@
      "problem": "Question 16 (Paper 2, Section 3: numerical answer, truncated/rounded off to two decimal places).\n\nA linear octasaccharide (molar mass $= 1024\\,\\mathrm{g\\,mol^{-1}}$) on complete hydrolysis produces three monosaccharides: ribose, 2-deoxyribose and glucose. The amount of 2-deoxyribose formed is $58.26\\,\\%$ (w/w) of the total amount of the monosaccharides produced in the hydrolyzed products. The number of ribose unit(s) present in one molecule of octasaccharide is ______.\n\nUse: Molar mass (in $\\mathrm{g\\,mol^{-1}}$): ribose $= 150$, 2-deoxyribose $= 134$, glucose $= 180$; Atomic mass (in amu): H $= 1$, O $= 16$"
     }
    ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Paper 1",
+     "title": "Work in two-step isothermal compression of an ideal gas",
+     "problem": "Question 1 (Paper 1, Section 1: one option correct).\n\nAn ideal gas ($0.5\\ \\mathrm{mol}$), initially at $2\\ \\mathrm{bar}$ pressure, is compressed at a constant temperature of $600\\ \\mathrm{K}$ in two steps: first, against a constant external pressure of $P$ bar ($2 < P < 8$), and then against constant external pressure of $8\\ \\mathrm{bar}$. At each step, the compression is stopped only when the pressure of the gas becomes equal to the external pressure. The total work done on the gas in these steps is $W$. Considering all possible values of $P$ ($2 < P < 8$) and taking the gas constant as $R$ (in $\\mathrm{J\\,K^{-1}\\,mol^{-1}}$), the minimum value of $|W|$ (in $\\mathrm{J}$) is\n\n(A) $207R$\n(B) $600R$\n(C) $630R$\n(D) $900R$"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Paper 1",
+     "title": "Concentration-time graphs of a reversible first-order reaction",
+     "problem": "Question 2 (Paper 1, Section 1: one option correct).\n\nFor a reversible reaction $\\mathbf{R} \\rightleftharpoons \\mathbf{P}$, at constant temperature, both the forward and the backward reactions are first order elementary reactions with rate constants $k_\\mathrm{f}$ and $k_\\mathrm{b}$, respectively. At time zero, the concentration of $\\mathbf{R}$ is $[\\mathbf{R}]_0$ and the concentration of $\\mathbf{P}$ is zero. At any given time, $[\\mathbf{R}]$ and $[\\mathbf{P}]$ are the concentrations of $\\mathbf{R}$ and $\\mathbf{P}$, respectively. If $k_\\mathrm{b} = 4k_\\mathrm{f}$, the correct graphical representation of the reaction is\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-1-2-fig1.png\n\n[Options (A)–(D) are the graphs shown in the figure.]"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Paper 1",
+     "title": "Order of dipole moments of BF3, NH4+, NF3 and NH3",
+     "problem": "Question 3 (Paper 1, Section 1: one option correct).\n\nThe correct order of dipole moments for the given species is\n\n(A) $\\ce{BF3} = \\ce{NH4+} < \\ce{NF3} < \\ce{NH3}$\n(B) $\\ce{BF3} < \\ce{NH4+} < \\ce{NF3} < \\ce{NH3}$\n(C) $\\ce{NH4+} < \\ce{BF3} < \\ce{NH3} < \\ce{NF3}$\n(D) $\\ce{BF3} < \\ce{NH4+} < \\ce{NH3} < \\ce{NF3}$"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Paper 1",
+     "title": "LiBH4 and BH3 reduction of a cyclobutane keto acid ester",
+     "problem": "Question 4 (Paper 1, Section 1: one option correct).\n\nConsidering $\\ce{LiBH4}$ reduces an ester group to the corresponding alcohol and does not reduce a carboxylic acid group, the correct statement about the major products $\\mathbf{P}$, $\\mathbf{Q}$, $\\mathbf{R}$ and $\\mathbf{S}$ is\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-1-4-fig1.png\n\n(A) $\\mathbf{P}$ & $\\mathbf{Q}$ are identical, and $\\mathbf{R}$ & $\\mathbf{S}$ are diastereomers.\n(B) $\\mathbf{P}$ & $\\mathbf{Q}$ are diastereomers, and $\\mathbf{R}$ & $\\mathbf{S}$ are identical.\n(C) $\\mathbf{P}$ & $\\mathbf{Q}$ are diastereomers, and $\\mathbf{R}$ & $\\mathbf{S}$ are diastereomers.\n(D) $\\mathbf{P}$ & $\\mathbf{Q}$ are identical, and $\\mathbf{R}$ & $\\mathbf{S}$ are identical."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Paper 1",
+     "title": "Orbital energies of hydrogen and lithium atoms",
+     "problem": "Question 5 (Paper 1, Section 2: one or more options correct).\n\nThe $2s$ and the $2p$ orbital energies of hydrogen atom are $E_{2s}(\\mathrm{H})$ and $E_{2p}(\\mathrm{H})$, respectively. The $2s$ and the $2p$ orbital energies of lithium atom are $E_{2s}(\\mathrm{Li})$ and $E_{2p}(\\mathrm{Li})$, respectively. The correct option(s) about the orbital energies is(are)\n\n(A) $E_{2s}(\\mathrm{Li}) < E_{2p}(\\mathrm{Li})$\n(B) $E_{2s}(\\mathrm{H}) = E_{2p}(\\mathrm{H})$\n(C) $E_{2p}(\\mathrm{H}) < E_{2s}(\\mathrm{Li})$\n(D) $E_{2s}(\\mathrm{H}) > E_{2s}(\\mathrm{Li})$"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Paper 1",
+     "title": "Chlorine, its reaction with ammonia and with fluorine",
+     "problem": "Question 6 (Paper 1, Section 2: one or more options correct).\n\nCorrect statement(s) about the compounds $\\mathbf{X}$, $\\mathbf{Y}$ and $\\mathbf{Z}$ is(are)\n\n$\\ce{MnO2}$ + Conc. $\\ce{HCl}$ $\\longrightarrow$ $\\ce{MnCl2}$ + $\\mathbf{X}$ (greenish yellow gas) + $\\ce{H2O}$\n\n$\\ce{NH3}$ + $\\mathbf{X}$ (excess) $\\longrightarrow$ $\\mathbf{Y}$ + $\\ce{HCl}$\n\n$\\mathbf{X}$ (excess) + $\\ce{F2}$ $\\xrightarrow{573\\ \\mathrm{K}}$ $\\mathbf{Z}$\n\n(A) $\\mathbf{X}$ is used for sterilizing drinking water.\n(B) $\\mathbf{Y}$ has a planar structure.\n(C) $\\mathbf{Z}$ is used in the enrichment of $\\ce{^{235}U}$.\n(D) $\\mathbf{Y}$ is a stronger Lewis base than ammonia."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Paper 1",
+     "title": "Reaction of PtF6 with oxygen",
+     "problem": "Question 7 (Paper 1, Section 2: one or more options correct).\n\nReaction of $\\ce{PtF6}$ with oxygen ($\\ce{O2}$) gas results in the formation of an ionic compound, $\\mathbf{X}^+\\mathbf{Y}^-$. Correct statement(s) is(are)\n\n(A) The bond order of $\\mathbf{X}^+$ is $1.5$.\n(B) Valence $d$-orbitals of the metal ion in $\\mathbf{X}^+\\mathbf{Y}^-$ has $5$ electrons.\n(C) $\\ce{PtF6}$ acts as an oxidant in this reaction.\n(D) $\\ce{PtF6}$ acts as a fluorinating agent in this reaction."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Paper 1",
+     "title": "Reaction sequence from sodium butanoate via Kolbe electrolysis",
+     "problem": "Question 8 (Paper 1, Section 2: one or more options correct).\n\nIn the following reaction sequence, $\\mathbf{Q}$, $\\mathbf{R}$, $\\mathbf{S}$ and $\\mathbf{T}$ are the major products.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-1-8-fig1.png\n\nThe correct statement(s) about $\\mathbf{Q}$, $\\mathbf{R}$, $\\mathbf{S}$ and $\\mathbf{T}$ is(are)\n\n(A) $\\mathbf{S}$ on warming with ammoniacal $\\ce{AgNO3}$ results in the formation of silver mirror.\n(B) $\\mathbf{Q}$ on treatment with $\\ce{Cl2}$(excess)/UV gives gammaxane.\n(C) $\\mathbf{T}$ is a heterocyclic compound.\n(D) $\\mathbf{R}$ on acid catalyzed intramolecular cyclization followed by treatment with $\\ce{Zn-Hg/HCl}$ gives 9,10-dihydroxyanthracene."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Paper 1",
+     "title": "He and Ar mixtures in two cylinders",
+     "problem": "Question 9 (Paper 1, Section 3: numerical answer, truncated/rounded off to two decimal places).\n\nTwo cylinders, both fitted with frictionless pistons, are filled with mixtures of $\\ce{He}$ and $\\ce{Ar}$ gases. In the first cylinder, the masses of $\\ce{He}$ and $\\ce{Ar}$ are $m_1$ and $m_2$, respectively. In the second cylinder, the masses of $\\ce{He}$ and $\\ce{Ar}$ are $m_2$ and $m_1$, respectively. The molar mass of $\\ce{Ar}$ is $10$ times the molar mass of $\\ce{He}$. The external pressure applied by the piston on the first cylinder needs to be $5$ times that on the second cylinder so that the volume of the gas mixtures in both the cylinders are equal at the same temperature. Assuming $\\ce{He}$ and $\\ce{Ar}$ behave like ideal gases, the value of $(m_1/m_2)$ is ______."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Paper 1",
+     "title": "Isomers of a square planar complex",
+     "problem": "Question 10 (Paper 1, Section 3: numerical answer, truncated/rounded off to two decimal places).\n\nThe total number of all possible isomers for the square planar complex with formula $\\ce{K[M(NCS)(NO2)(gly)]}$ is ______.\n\n($\\mathrm{M}$ = metal ion and $\\mathrm{gly}$ = $\\ce{NH2CH2COO^-}$)"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Paper 1",
+     "title": "Carbonyl groups in the products of two thermal reactions",
+     "problem": "Question 11 (Paper 1, Section 3: numerical answer, truncated/rounded off to two decimal places).\n\nThe sum of total number of carbonyl groups ( >C=O ) present in the major products $\\mathbf{X}$ and $\\mathbf{Y}$ in the following reactions is ______.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-1-11-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Paper 1",
+     "title": "Collinear carbon atoms in a coupled diyne",
+     "problem": "Question 12 (Paper 1, Section 3: numerical answer, truncated/rounded off to two decimal places).\n\nTreatment of buta-1,3-diyne with $\\ce{NaNH2}$ ($2$ equivalents), followed by reaction with excess of $\\mathit{trans}$-$\\ce{CH3-CH=CH-CH2-Br}$ gives $\\mathbf{X}$ as the major product. The maximum number of carbon atoms that are collinear (in a straight line) in $\\mathbf{X}$ is ______."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Paper 1",
+     "title": "Enthalpy and entropy changes of physical and chemical processes",
+     "problem": "Question 13 (Paper 1, Section 4: matching list sets, one option correct).\n\nList-I contains various physical/chemical processes, and List-II contains combinations of changes in enthalpy ($\\Delta H$) and entropy ($\\Delta S$). Match each entry in List-I to the appropriate entry in List-II, and choose the correct option.\n\n$$\\begin{array}{ll} \\text{List-I} & \\text{List-II} \\\\ \\text{(P) Physisorption} & \\text{(1) } \\Delta H > 0 \\text{ and } \\Delta S > 0 \\\\ \\text{(Q) Diamond} \\longrightarrow \\text{Graphite} & \\text{(2) } \\Delta H < 0 \\text{ and } \\Delta S < 0 \\\\ \\text{(R) Denaturation of protein} & \\text{(3) } \\Delta H < 0 \\text{ and } \\Delta S = 0 \\\\ \\text{(S) Propene} \\longrightarrow \\text{Cyclopropane} & \\text{(4) } \\Delta H > 0 \\text{ and } \\Delta S < 0 \\\\ & \\text{(5) } \\Delta H < 0 \\text{ and } \\Delta S > 0 \\end{array}$$\n\n(A) $\\mathrm{P} \\to 2$; $\\mathrm{Q} \\to 3$; $\\mathrm{R} \\to 5$; $\\mathrm{S} \\to 4$\n(B) $\\mathrm{P} \\to 4$; $\\mathrm{Q} \\to 3$; $\\mathrm{R} \\to 5$; $\\mathrm{S} \\to 1$\n(C) $\\mathrm{P} \\to 2$; $\\mathrm{Q} \\to 5$; $\\mathrm{R} \\to 1$; $\\mathrm{S} \\to 4$\n(D) $\\mathrm{P} \\to 2$; $\\mathrm{Q} \\to 5$; $\\mathrm{R} \\to 1$; $\\mathrm{S} \\to 3$"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Paper 1",
+     "title": "Molecular shapes of selected molecules and ions",
+     "problem": "Question 14 (Paper 1, Section 4: matching list sets, one option correct).\n\nConsider the following species:\n\n$\\ce{SOCl2}$, $\\ce{XeOF4}$, $\\ce{ClF3}$, $\\ce{ClF5}$, $\\ce{XeF5+}$, $\\ce{SO3^2-}$, $\\ce{XeF3+}$, $\\ce{SF4}$\n\nList-I contains different molecular shapes and List-II contains total number of species with the same molecular shapes from the given species. Match each entry in List-I with the appropriate entry in List-II and choose the correct option.\n\n$$\\begin{array}{ll} \\text{List-I} & \\text{List-II} \\\\ \\text{(P) See-saw} & \\text{(1) one} \\\\ \\text{(Q) T-Shaped} & \\text{(2) two} \\\\ \\text{(R) Trigonal Planar} & \\text{(3) three} \\\\ \\text{(S) Square Pyramidal} & \\text{(4) four} \\\\ & \\text{(5) zero} \\end{array}$$\n\n(A) $\\mathrm{P} \\to 1$; $\\mathrm{Q} \\to 2$; $\\mathrm{R} \\to 5$; $\\mathrm{S} \\to 3$\n(B) $\\mathrm{P} \\to 5$; $\\mathrm{Q} \\to 4$; $\\mathrm{R} \\to 2$; $\\mathrm{S} \\to 3$\n(C) $\\mathrm{P} \\to 3$; $\\mathrm{Q} \\to 2$; $\\mathrm{R} \\to 1$; $\\mathrm{S} \\to 4$\n(D) $\\mathrm{P} \\to 1$; $\\mathrm{Q} \\to 3$; $\\mathrm{R} \\to 5$; $\\mathrm{S} \\to 4$"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Paper 1",
+     "title": "Ozonolysis and intramolecular aldol cyclization of bicyclic alkenes",
+     "problem": "Question 15 (Paper 1, Section 4: matching list sets, one option correct).\n\nThe List-II contains products obtained from the reaction of compounds in List-I with $\\ce{O3/Zn-H2O}$ followed by cyclization (via more stable enolate) in the presence of aqueous $\\ce{NaOH}$. Match each entry in List-I with appropriate entry in List-II and choose the correct option.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-1-15-fig1.png\n\n(A) $\\mathrm{P} \\longrightarrow 2$; $\\mathrm{Q} \\longrightarrow 4$; $\\mathrm{R} \\longrightarrow 1$; $\\mathrm{S} \\longrightarrow 3$\n(B) $\\mathrm{P} \\longrightarrow 3$; $\\mathrm{Q} \\longrightarrow 4$; $\\mathrm{R} \\longrightarrow 5$; $\\mathrm{S} \\longrightarrow 2$\n(C) $\\mathrm{P} \\longrightarrow 2$; $\\mathrm{Q} \\longrightarrow 1$; $\\mathrm{R} \\longrightarrow 5$; $\\mathrm{S} \\longrightarrow 3$\n(D) $\\mathrm{P} \\longrightarrow 3$; $\\mathrm{Q} \\longrightarrow 5$; $\\mathrm{R} \\longrightarrow 4$; $\\mathrm{S} \\longrightarrow 2$"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Paper 1",
+     "title": "Reactions of substituted benzaldoximes and ketoximes",
+     "problem": "Question 16 (Paper 1, Section 4: matching list sets, one option correct).\n\nMatch the major products obtained in the reactions given in List-I with the corresponding structures in List-II and choose the correct option.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-1-16-fig1.png\n\n(A) $\\mathrm{P} \\to 2$; $\\mathrm{Q} \\to 1$; $\\mathrm{R} \\to 5$; $\\mathrm{S} \\to 4$\n(B) $\\mathrm{P} \\to 1$; $\\mathrm{Q} \\to 2$; $\\mathrm{R} \\to 4$; $\\mathrm{S} \\to 5$\n(C) $\\mathrm{P} \\to 1$; $\\mathrm{Q} \\to 2$; $\\mathrm{R} \\to 3$; $\\mathrm{S} \\to 4$\n(D) $\\mathrm{P} \\to 2$; $\\mathrm{Q} \\to 1$; $\\mathrm{R} \\to 3$; $\\mathrm{S} \\to 5$"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Paper 2",
+     "title": "Solubility of AgCl from molar conductivity data",
+     "problem": "Question 1 (Paper 2, Section 1: one option correct).\n\nAt $300\\ \\mathrm{K}$, the molar conductivities of the aqueous solutions of three salts at two different concentrations are given below:\n\n$$\\begin{array}{|c|c|c|} \\hline \\text{Salt} & \\begin{array}{c}\\text{Concentration}\\\\ (\\mathrm{M})\\end{array} & \\begin{array}{c}\\text{Molar conductivity}\\\\ (\\mathrm{S\\,cm^2\\,mol^{-1}})\\end{array} \\\\ \\hline \\ce{NaNO3} & 0.01 & 111 \\\\ \\cline{2-3} & 0.04 & 101 \\\\ \\hline \\ce{NaCl} & 0.01 & 117 \\\\ \\cline{2-3} & 0.04 & 107 \\\\ \\hline \\ce{AgNO3} & 0.01 & 125 \\\\ \\cline{2-3} & 0.04 & 116 \\\\ \\hline \\end{array}$$\n\nThe conductivity of a saturated aqueous solution of $\\ce{AgCl}$ is $1.40\\times10^{-6}\\ \\mathrm{S\\,cm^{-1}}$ at $300\\ \\mathrm{K}$. If the solubility of $\\ce{AgCl}$ in water at $300\\ \\mathrm{K}$ is $X\\ \\mathrm{mol\\,L^{-1}}$, then $\\log_{10}(X^{-1})$ is\n\n(Assume that $\\ce{AgCl}$ dissolved in water ionizes completely and that the molar conductivity of saturated $\\ce{AgCl}$ solution is equal to its limiting molar conductivity.)\n\n(A) $3$\n(B) $4$\n(C) $5$\n(D) $6$"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Paper 2",
+     "title": "ONO bond angles of nitrogen oxide species",
+     "problem": "Question 2 (Paper 2, Section 1: one option correct).\n\nThe correct order of ONO bond angle in the given species is\n\n(A) $\\ce{NO2+} < \\ce{NO2} < \\ce{NO3-} < \\ce{NO2-}$\n(B) $\\ce{NO2-} < \\ce{NO3-} < \\ce{NO2} < \\ce{NO2+}$\n(C) $\\ce{NO3-} < \\ce{NO2-} < \\ce{NO2} < \\ce{NO2+}$\n(D) $\\ce{NO2-} < \\ce{NO3-} < \\ce{NO2+} < \\ce{NO2}$"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Paper 2",
+     "title": "Ozonolysis of natural rubber and aldol cyclization",
+     "problem": "Question 3 (Paper 2, Section 1: one option correct).\n\nNatural rubber on complete ozonolysis ($\\ce{O3/Zn-H2O}$) gives compound $\\mathbf{X}$ as the major product. $\\mathbf{X}$ gives positive iodoform and Tollen's tests. $\\mathbf{X}$ on heating with aqueous $\\ce{NaOH}$ gives $\\mathbf{Y}$ as the major product. $\\mathbf{Y}$ is\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-2-3-fig1.png\n\n[Options (A)–(D) are the structures shown in the figure.]"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Paper 2",
+     "title": "Structure of an artificial sweetener from chlorinated sugars",
+     "problem": "Question 4 (Paper 2, Section 1: one option correct).\n\nA known artificial sweetener $\\mathbf{X}$ is composed of 4-chloro-4-deoxy-$\\alpha$-D-galactose and 1,6-dichloro-1,6-dideoxy-$\\beta$-D-fructose joined by a glycosidic linkage. Structure of D-galactose is given below:\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-2-4-fig1.png\n\nThe correct structure of $\\mathbf{X}$ is\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-2-4-fig2.png\n\n[Options (A)–(D) are the structures shown in the figure.]"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Paper 2",
+     "title": "Graphs for a first-order reaction",
+     "problem": "Question 5 (Paper 2, Section 2: one or more options correct).\n\nFor a first-order reaction $\\mathbf{R} \\to \\mathbf{P}$ at a given temperature, $k$ is the rate constant. For this reaction, at the given temperature, the concentrations of $\\mathbf{R}$ and $\\mathbf{P}$ at a time $t$ are $[\\mathbf{R}]$ and $[\\mathbf{P}]$, respectively. The correct graphical representation(s) for this reaction is(are)\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-2-5-fig1.png\n\n[Options (A)–(D) are the graphs shown in the figure.]"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "paper_label": "Paper 2",
+     "title": "Xenon fluorides and their reactions",
+     "problem": "Question 6 (Paper 2, Section 2: one or more options correct).\n\nCorrect statement(s) about the compounds $\\mathbf{P}$, $\\mathbf{Q}$ and $\\mathbf{R}$ is(are)\n\n$\\ce{Xe(g)}$ + $\\ce{F2(g)}$ ($1 : 5$ ratio) $\\xrightarrow{873\\ \\mathrm{K},\\ 7\\ \\mathrm{bar}}$ $\\mathbf{P}$\n\n$\\mathbf{P}$ + $\\ce{O2F2}$ $\\xrightarrow{143\\ \\mathrm{K}}$ $\\mathbf{Q}$ + $\\ce{O2}$\n\n$\\mathbf{Q}$ + $\\ce{H2O}$ $\\xrightarrow{\\text{complete hydrolysis}}$ $\\mathbf{R}$ + $\\ce{HF}$\n\n(A) $\\mathbf{P}$ has two lone pairs of electrons on the central atom.\n(B) $\\mathbf{Q}$ has a perfect octahedral geometry.\n(C) $\\mathbf{Q}$ can act as a fluorinating agent.\n(D) The molecular structure of $\\mathbf{R}$ is trigonal pyramidal."
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "paper_label": "Paper 2",
+     "title": "Periodic properties of elements",
+     "problem": "Question 7 (Paper 2, Section 2: one or more options correct).\n\nThe correct statement(s) regarding the periodic properties of elements is(are)\n\n(A) Second ionization enthalpy of carbon atom is less than that of boron atom.\n(B) Increasing order of ionic radii: $\\ce{Al^3+} < \\ce{Mg^2+} < \\ce{Na+}$\n(C) Under identical conditions, in solid state, the density of potassium metal is more than density of sodium metal.\n(D) The H–H bond is weaker than F–F bond."
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "paper_label": "Paper 2",
+     "title": "Reaction sequences from aniline and cumene",
+     "problem": "Question 8 (Paper 2, Section 2: one or more options correct).\n\nIn the following reaction sequence, $\\mathbf{P}$, $\\mathbf{Q}$, $\\mathbf{S}$ and $\\mathbf{T}$ are the major products.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-2-8-fig1.png\n\nThe correct statement(s) about $\\mathbf{P}$, $\\mathbf{Q}$, $\\mathbf{S}$ and $\\mathbf{T}$ is(are)\n\n(A) $\\mathbf{Q}$ on treatment with ethanol generates an aromatic aldehyde.\n(B) $\\mathbf{S}$ gives positive phthalein dye test.\n(C) $\\mathbf{P}$ is a dinitro compound.\n(D) $\\mathbf{T}$ is a coloured compound."
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "paper_label": "Paper 2",
+     "title": "Statements about sugars",
+     "problem": "Question 9 (Paper 2, Section 2: one or more options correct).\n\nThe correct statement(s) regarding sugars is(are)\n\nGiven: Specific rotations of $\\mathrm{L}$-($-$)-glucose and $\\mathrm{L}$-($+$)-fructose are $-52.5^\\circ$ and $+92.5^\\circ$, respectively.\n\n(A) On treatment with $\\ce{HNO3}$, gluconic acid is oxidized to saccharic acid, whereas glucose is not oxidized to saccharic acid.\n(B) Fructose gives a positive Fehling's test because it isomerises to glucose and another aldohexose in the presence of Fehling's reagent.\n(C) Invert sugar is an equimolar mixture of $\\mathrm{D}$-glucose and $\\mathrm{D}$-fructose formed after hydrolysis of the corresponding disaccharide.\n(D) Specific rotation of invert sugar is $-40^\\circ$."
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "paper_label": "Paper 2",
+     "title": "Absorption wavelengths of hydrogen-like species",
+     "problem": "Question 10 (Paper 2, Section 3: numerical answer, truncated/rounded off to two decimal places).\n\n$\\mathrm{X}^{a+}$ and $\\mathrm{Y}^{b+}$ are hydrogen-like species. The wavelength of light absorbed during the transition between the states with principal quantum numbers $n = 1$ and $n = 2$ of $\\mathrm{X}^{a+}$ is $\\lambda$. The wavelength of light absorbed during the transition between the states with principal quantum numbers $n = 2$ and $n = 4$ of $\\mathrm{Y}^{b+}$ is $9\\lambda$. The lowest possible value of $(a+b)$ is ______."
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "paper_label": "Paper 2",
+     "title": "Freundlich adsorption of acetic acid on charcoal",
+     "problem": "Question 11 (Paper 2, Section 3: numerical answer, truncated/rounded off to two decimal places).\n\nAt a given temperature, $0.45\\ \\mathrm{g}$ of acetic acid in $50\\ \\mathrm{mL}$ of water is shaken with $1.0\\ \\mathrm{g}$ of charcoal and the pH of the resulting solution is $3.0$. Assume, the adsorption of acetic acid from the aqueous solution by charcoal follows Freundlich isotherm,\n\n$$\\frac{x}{m} = kC^{1/n}$$\n\nIf the plot of $\\log_{10}(x/m)$ against $\\log_{10}C$ gives a straight line with slope $1$, the value of $k$ in $\\mathrm{L\\,mol^{-1}}$ is ______.\n\nGiven: The molar mass of acetic acid is $60\\ \\mathrm{g\\,mol^{-1}}$.\nThe acid dissociation constant of acetic acid is $1.0\\times10^{-5}$ at the given temperature.\n$x$ is the mass (in grams) of acetic acid adsorbed.\n$m$ is the mass (in grams) of charcoal.\n$C$ is the equilibrium concentration of acetic acid in the solution after the adsorption is complete.\n$k$ and $n$ are constants for acetic acid–charcoal system at the given temperature."
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "paper_label": "Paper 2",
+     "title": "Elevation of boiling point with partial dissociation",
+     "problem": "Question 12 (Paper 2, Section 3: numerical answer, truncated/rounded off to two decimal places).\n\nIn a solvent $\\mathbf{S}$, a compound $\\mathbf{B}$ is partially dissociated into $\\mathbf{C}$ and $\\mathbf{D}$ as given below:\n\n$$\\mathbf{B} \\rightleftharpoons 2\\mathbf{C} + 2\\mathbf{D}$$\n\n$\\mathbf{B}$, $\\mathbf{C}$ and $\\mathbf{D}$ are non-volatile in nature. The molar mass of $\\mathbf{B}$ is $10$ times the molar mass of $\\mathbf{S}$. The standard boiling point and the standard enthalpy of vaporization of $\\mathbf{S}$ are $400\\ \\mathrm{K}$ and $10R\\ \\mathrm{J\\,mol^{-1}}$, respectively ($R$ is the gas constant in $\\mathrm{J\\,K^{-1}\\,mol^{-1}}$). A solution of $\\mathbf{B}$ in $\\mathbf{S}$ with an initial concentration of $\\mathbf{B}$ as $0.25\\%$ (mass/mass) has a boiling point of $408\\ \\mathrm{K}$ at $1\\ \\mathrm{bar}$ pressure. In this solution, the mole percent of $\\mathbf{B}$ that has been dissociated is ______."
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "paper_label": "Paper 2",
+     "title": "Triangular faces of octahedral cobalt complexes",
+     "problem": "Question 13 (Paper 2, Section 3: numerical answer, truncated/rounded off to two decimal places).\n\nConsider that the coordinating atoms of the ligands in $\\mathit{cis}$-$\\ce{[Co(NH3)4Cl2]Cl}$ and $\\mathit{mer}$-$\\ce{[Co(NH3)3Cl3]}$ octahedral complexes are at the vertices of an octahedron. The sum of total number of the triangular faces in both the complexes having one $\\ce{N}$ atom and two $\\ce{Cl}$ atoms at their corners is ______."
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "paper_label": "Paper 2",
+     "title": "Mass of a biodegradable copolymer from two monomers",
+     "problem": "Question 14 (Paper 2, Section 3: numerical answer, truncated/rounded off to two decimal places).\n\nIn the following reaction sequence, major products $\\mathbf{X}$ and $\\mathbf{Y}$ are acyclic monomers.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-2-14-fig1.png\n\n$500\\ \\mathrm{mol}$ of $\\mathbf{X}$ completely reacts with $500\\ \\mathrm{mol}$ of $\\mathbf{Y}$ to give $1\\ \\mathrm{mol}$ of a single biodegradable acyclic copolymer $\\mathbf{Z}$ as the only product. The amount of $\\mathbf{Z}$ formed in grams is ______.\n\nGiven:\nAtomic mass (in amu): $\\mathrm{H} : 1$, $\\mathrm{C} : 12$, $\\mathrm{N} : 14$, $\\mathrm{O} : 16$, $\\mathrm{Br} : 80$"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "paper_label": "Paper 2",
+     "title": "Molar volume ratio of a volatile liquid in vapour and liquid phases",
+     "problem": "Question 15 (Paper 2, Section 4: numerical answer, truncated/rounded off to two decimal places).\n\nParagraph (common to Questions 15 and 16): Two volatile liquids $\\mathbf{A}$ and $\\mathbf{B}$ form an ideal solution. Consider a $5$ molal solution of $\\mathbf{B}$ in $\\mathbf{A}$ inside a closed container having a total vapour pressure of $100\\ \\mathrm{mm\\,Hg}$ at $300\\ \\mathrm{K}$. The vapour pressure of pure $\\mathbf{A}$ at $300\\ \\mathrm{K}$ is $105\\ \\mathrm{mm\\,Hg}$. Assume that $\\mathbf{A}$ and $\\mathbf{B}$ behave as ideal gases in the vapour phase.\n\nGiven:\nThe gas constant $R = 0.08\\ \\mathrm{L\\,atm\\,K^{-1}\\,mol^{-1}}$\nMolar mass of $\\mathbf{A}$ is $50\\ \\mathrm{g\\,mol^{-1}}$\nMolar mass of $\\mathbf{B}$ is $57\\ \\mathrm{g\\,mol^{-1}}$\nDensity of liquid $\\mathbf{B}$ at $300\\ \\mathrm{K}$ is $0.5\\ \\mathrm{g/mL}$\n$1\\ \\mathrm{atm} = 760\\ \\mathrm{mm\\,Hg}$\n\nAt $300\\ \\mathrm{K}$, the ratio of the molar volume of pure $\\mathbf{B}$ in vapour phase to its molar volume in liquid phase is ______."
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "paper_label": "Paper 2",
+     "title": "Vapour-phase composition over an ideal solution",
+     "problem": "Question 16 (Paper 2, Section 4: numerical answer, truncated/rounded off to two decimal places).\n\nParagraph (common to Questions 15 and 16): Two volatile liquids $\\mathbf{A}$ and $\\mathbf{B}$ form an ideal solution. Consider a $5$ molal solution of $\\mathbf{B}$ in $\\mathbf{A}$ inside a closed container having a total vapour pressure of $100\\ \\mathrm{mm\\,Hg}$ at $300\\ \\mathrm{K}$. The vapour pressure of pure $\\mathbf{A}$ at $300\\ \\mathrm{K}$ is $105\\ \\mathrm{mm\\,Hg}$. Assume that $\\mathbf{A}$ and $\\mathbf{B}$ behave as ideal gases in the vapour phase.\n\nGiven:\nThe gas constant $R = 0.08\\ \\mathrm{L\\,atm\\,K^{-1}\\,mol^{-1}}$\nMolar mass of $\\mathbf{A}$ is $50\\ \\mathrm{g\\,mol^{-1}}$\nMolar mass of $\\mathbf{B}$ is $57\\ \\mathrm{g\\,mol^{-1}}$\nDensity of liquid $\\mathbf{B}$ at $300\\ \\mathrm{K}$ is $0.5\\ \\mathrm{g/mL}$\n$1\\ \\mathrm{atm} = 760\\ \\mathrm{mm\\,Hg}$\n\nThe mole fraction of $\\mathbf{B}$ in vapour phase which is in equilibrium with this solution is ______."
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "paper_label": "Paper 2",
+     "title": "Kjeldahl nitrogen estimation of a synthesized amine",
+     "problem": "Question 17 (Paper 2, Section 4: numerical answer, truncated/rounded off to two decimal places).\n\nParagraph (common to Questions 17 and 18): Consider the following reaction sequence in which $\\mathbf{J}$, $\\mathbf{K}$, $\\mathbf{L}$ and $\\mathbf{M}$ are the major products.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-2-17-fig1.png\n\nGiven:\nAtomic mass (in amu): $\\mathrm{H} : 1$, $\\mathrm{C} : 12$, $\\mathrm{N} : 14$, $\\mathrm{O} : 16$, $\\mathrm{S} : 32$, $\\mathrm{Br} : 80$, $\\mathrm{Ba} : 137$\n\nThe volume of $1\\ \\mathrm{M}$ aqueous $\\ce{H2SO4}$ required to completely neutralize the ammonia evolved from $5.72\\ \\mathrm{g}$ of $\\mathbf{L}$ in Kjeldahl's method of nitrogen estimation is ______ $\\mathrm{mL}$."
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "paper_label": "Paper 2",
+     "title": "Carius sulphur estimation of a synthesized thioether",
+     "problem": "Question 18 (Paper 2, Section 4: numerical answer, truncated/rounded off to two decimal places).\n\nParagraph (common to Questions 17 and 18): Consider the following reaction sequence in which $\\mathbf{J}$, $\\mathbf{K}$, $\\mathbf{L}$ and $\\mathbf{M}$ are the major products.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/jee-2026-2-17-fig1.png\n\nGiven:\nAtomic mass (in amu): $\\mathrm{H} : 1$, $\\mathrm{C} : 12$, $\\mathrm{N} : 14$, $\\mathrm{O} : 16$, $\\mathrm{S} : 32$, $\\mathrm{Br} : 80$, $\\mathrm{Ba} : 137$\n\nIn sulphur estimation by Carius method, the amount of $\\ce{BaSO4}$ formed from $3.79\\ \\mathrm{g}$ of $\\mathbf{M}$ is ______ $\\mathrm{g}$."
+    }
+   ]
   }
  ]
 }
