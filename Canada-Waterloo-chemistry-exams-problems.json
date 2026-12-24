@@ -1,0 +1,2265 @@
+{
+ "competition": "University of Waterloo chemistry exams (Canada): Chem 13 News Exam and Avogadro Exam",
+ "years": [
+  {
+   "year": 2008,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Chem 13 News Exam",
+     "title": "A false statement about group 17",
+     "problem": "Question 1.\n\nWhich of the following statements about the group 17 elements is false?\n\n(A) The ionization energy decreases down the group.\n(B) The group contains both metals and non-metals.\n(C) Electronegativity decreases down the group.\n(D) The melting point increases down the group.\n(E) The most common ion formed by these elements is $\\ce{X^-}$."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Highest melting point among solids",
+     "problem": "Question 2.\n\nWhich of the following has the highest melting point?\n\n(A) $\\ce{I2(s)}$\n(B) $\\ce{C60(s)}$\n(C) $\\ce{NaCl(s)}$\n(D) $\\ce{LiF(s)}$\n(E) $\\ce{Xe(s)}$"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Chem 13 News Exam",
+     "title": "pH of nitrous acid",
+     "problem": "Question 3.\n\nThe acid ionization constant for $\\ce{HNO2}$ is $K_a = 4.5\\times10^{-4}$ at 298 K. What is the pH of $0.100\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{HNO2(aq)}$ at 298 K? (Choose the closest value.)\n\n(A) 1.00\n(B) 2.17\n(C) 1.67\n(D) 3.23\n(E) 6.53"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Salt solution with the highest pH",
+     "problem": "Question 4.\n\nA $0.100\\ \\mathrm{mol\\,L^{-1}}$ solution of which of the following salts has the highest pH at 298 K?\n\nIonization constants (at 298 K)\n\n$$\\begin{array}{ll}\\ce{HIO3} & K_a = 1.7\\times10^{-2}\\\\ \\text{HF} & K_a = 6.3\\times10^{-4}\\\\ \\text{HCN} & K_a = 6.2\\times10^{-10}\\\\ \\ce{NH3} & K_b = 1.8\\times10^{-5}\\\\ \\ce{H2O} & K_w = 1.0\\times10^{-14}\\end{array}$$\n\n(A) $\\ce{NaF}$\n(B) $\\ce{NaIO3}$\n(C) $\\ce{NaCN}$\n(D) $\\ce{NH4F}$\n(E) $\\ce{NH4IO3}$"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Chem 13 News Exam",
+     "title": "pH after adding sodium hydroxide to nitrous acid",
+     "problem": "Question 5.\n\nA solution is prepared by dissolving 4.50 grams of solid NaOH in 1.00 L of $0.100\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{HNO2(aq)}$ at 298 K? What is the pH of this solution? Assume that the final volume is 1.00 L.\n\nIonization constants (at 298 K)\n\n$$\\begin{array}{ll}\\ce{HNO2} & K_a = 4.5\\times10^{-4}\\\\ \\ce{H2O} & K_w = 1.0\\times10^{-14}\\end{array}$$\n\n(A) 7.00\n(B) 1.90\n(C) 2.45\n(D) 12.10\n(E) 13.05"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Effect of dilution on a weak acid",
+     "problem": "Question 6.\n\nIf 1.00 L of $0.100\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{HNO2(aq)}$ is diluted with water to a final volume of 4.00 L, then which of the following statements regarding the new solution is true?\n\n(A) The percent ionization of the acid decreases and the pH remains the same.\n(B) The percent ionization of the acid increases and the pH decreases.\n(C) The percent ionization of the acid increases and the pH increases.\n(D) The percent ionization of the acid decreases and the pH decreases.\n(E) The percent ionization of the acid increases and the pH remains the same."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Equilibrium responding to pressure and temperature",
+     "problem": "Question 7.\n\nWhich of the following equilibria shifts to the left when the external pressure is increased and shifts to the right when the temperature is increased?\n\n(A) $\\ce{N2(g) + O2(g) <=> 2NO(g)}\\quad \\Delta H > 0$\n(B) $\\ce{2H2O(g) <=> O2(g) + 2H2(g)}\\quad \\Delta H < 0$\n(C) $\\ce{PCl3(g) + Cl2(g) <=> PCl5(g)}\\quad \\Delta H > 0$\n(D) $\\ce{N2(g) + 3H2(g) <=> 2NH3(g)}\\quad \\Delta H < 0$\n(E) $\\ce{2CO2(g) <=> 2CO(g) + O2(g)}\\quad \\Delta H > 0$"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Chem 13 News Exam",
+     "title": "The best reducing agent in a potential table",
+     "problem": "Question 8.\n\nUse the table of standard reduction potentials given below to answer questions 8 through 10.\n\n$$\\begin{array}{lr}\\text{Half–Reaction} & E^\\circ\\\\ \\ce{Ag+(aq) + e^- <=> Ag(s)} & +0.80\\ \\mathrm{V}\\\\ \\ce{O2(g) + 2H2O(l) + 4e^- <=> 4OH^-(aq)} & +0.40\\ \\mathrm{V}\\\\ \\ce{Cu^2+(aq) + 2e^- <=> Cu(s)} & +0.34\\ \\mathrm{V}\\\\ \\ce{2H+(aq) + 2e^- <=> H2(g)} & 0.0\\ \\mathrm{V}\\\\ \\ce{Sn^2+(aq) + 2e^- <=> Sn(s)} & -0.14\\ \\mathrm{V}\\\\ \\ce{Ni^2+(aq) + 2e^- <=> Ni(s)} & -0.25\\ \\mathrm{V}\\\\ \\ce{Fe^2+(aq) + 2e^- <=> Fe(s)} & -0.41\\ \\mathrm{V}\\\\ \\ce{Cr^3+(aq) + 3e^- <=> Cr(s)} & -0.74\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & -0.76\\ \\mathrm{V}\\\\ \\ce{2H2O(l) + 2e^- <=> H2(g) + 2OH^-(aq)} & -0.83\\ \\mathrm{V}\\\\ \\ce{Al^3+(aq) + 3e^- <=> Al(s)} & -1.66\\ \\mathrm{V}\\end{array}$$\n\nWhich of the following is the best reducing agent under standard conditions?\n\n(A) $\\ce{Cu(s)}$\n(B) $\\ce{Zn(s)}$\n(C) $\\ce{Al^3+(aq)}$\n(D) $\\ce{Fe^2+(aq)}$\n(E) $\\ce{Ag(s)}$"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Identifying a metal from its reactivity",
+     "problem": "Question 9.\n\nUse the table of standard reduction potentials given below to answer questions 8 through 10.\n\n$$\\begin{array}{lr}\\text{Half–Reaction} & E^\\circ\\\\ \\ce{Ag+(aq) + e^- <=> Ag(s)} & +0.80\\ \\mathrm{V}\\\\ \\ce{O2(g) + 2H2O(l) + 4e^- <=> 4OH^-(aq)} & +0.40\\ \\mathrm{V}\\\\ \\ce{Cu^2+(aq) + 2e^- <=> Cu(s)} & +0.34\\ \\mathrm{V}\\\\ \\ce{2H+(aq) + 2e^- <=> H2(g)} & 0.0\\ \\mathrm{V}\\\\ \\ce{Sn^2+(aq) + 2e^- <=> Sn(s)} & -0.14\\ \\mathrm{V}\\\\ \\ce{Ni^2+(aq) + 2e^- <=> Ni(s)} & -0.25\\ \\mathrm{V}\\\\ \\ce{Fe^2+(aq) + 2e^- <=> Fe(s)} & -0.41\\ \\mathrm{V}\\\\ \\ce{Cr^3+(aq) + 3e^- <=> Cr(s)} & -0.74\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & -0.76\\ \\mathrm{V}\\\\ \\ce{2H2O(l) + 2e^- <=> H2(g) + 2OH^-(aq)} & -0.83\\ \\mathrm{V}\\\\ \\ce{Al^3+(aq) + 3e^- <=> Al(s)} & -1.66\\ \\mathrm{V}\\end{array}$$\n\nThe metal X dissolves in HCl(aq) but does not react in pure water, even its powdered form. It is a better reducing agent than Ni(s). It forms an oxide with the formula $\\ce{X2O3}$. What is X?\n\n(A) silver, Ag\n(B) copper, Cu\n(C) zinc, Zn\n(D) aluminum, Al\n(E) chromium, Cr"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Sacrificial anode for a ship hull",
+     "problem": "Question 10.\n\nUse the table of standard reduction potentials given below to answer questions 8 through 10.\n\n$$\\begin{array}{lr}\\text{Half–Reaction} & E^\\circ\\\\ \\ce{Ag+(aq) + e^- <=> Ag(s)} & +0.80\\ \\mathrm{V}\\\\ \\ce{O2(g) + 2H2O(l) + 4e^- <=> 4OH^-(aq)} & +0.40\\ \\mathrm{V}\\\\ \\ce{Cu^2+(aq) + 2e^- <=> Cu(s)} & +0.34\\ \\mathrm{V}\\\\ \\ce{2H+(aq) + 2e^- <=> H2(g)} & 0.0\\ \\mathrm{V}\\\\ \\ce{Sn^2+(aq) + 2e^- <=> Sn(s)} & -0.14\\ \\mathrm{V}\\\\ \\ce{Ni^2+(aq) + 2e^- <=> Ni(s)} & -0.25\\ \\mathrm{V}\\\\ \\ce{Fe^2+(aq) + 2e^- <=> Fe(s)} & -0.41\\ \\mathrm{V}\\\\ \\ce{Cr^3+(aq) + 3e^- <=> Cr(s)} & -0.74\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & -0.76\\ \\mathrm{V}\\\\ \\ce{2H2O(l) + 2e^- <=> H2(g) + 2OH^-(aq)} & -0.83\\ \\mathrm{V}\\\\ \\ce{Al^3+(aq) + 3e^- <=> Al(s)} & -1.66\\ \\mathrm{V}\\end{array}$$\n\nSacrificial anodes are attached to the hulls of ships to protect the iron (Fe) in the hull from corrosion. Which of the following metals could be used as a sacrificial anode for protecting the iron hull of a ship?\n\n(A) nickel, Ni\n(B) zinc, Zn\n(C) tin, Sn\n(D) copper, Cu\n(E) silver, Ag"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Why dry ice gives no liquid",
+     "problem": "Question 11.\n\nThe phase diagram for carbon dioxide is shown below. The temperature and pressure at the triple point (TP) and the critical point (CP) are shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2008-1-11-fig1.png\n\nWhich of the following accounts for the fact that liquid $\\ce{CO2}$ is not observed when a piece of solid $\\ce{CO2}$ (dry ice) is placed on a lab bench at 25 $^\\circ$C and 1 atm?\n\n(A) The triple point temperature is less than the critical point temperature.\n(B) The critical temperature is greater than 25 $^\\circ$C.\n(C) The triple point temperature is less than 25 $^\\circ$C.\n(D) The critical pressure is greater than 1 atm.\n(E) The triple point pressure is greater than 1 atm."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Empirical formula from combustion data",
+     "problem": "Question 12.\n\nWhen 1.50 grams of a compound containing only carbon, hydrogen, nitrogen and oxygen is burned completely in excess $\\ce{O2}$, 1.72 g $\\ce{CO2}$, 0.585 g NO and 1.23 g $\\ce{H2O}$ are produced. What is the empirical formula for the compound?\n\n(A) $\\ce{C2H7O2N}$\n(B) $\\ce{C2H14O2N}$\n(C) $\\ce{CH7ON}$\n(D) $\\ce{C2H7ON2}$\n(E) $\\ce{CH7O2N}$"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Hybridization of carbon in benzene",
+     "problem": "Question 13.\n\nWhat is the hybridization of the carbon atoms in benzene, $\\ce{C6H6}$?\n\n(A) $sp^2$ and $sp^3$\n(B) $sp^3$ only\n(C) $sp$, $sp^2$ and $sp^3$\n(D) $sp^2$ only\n(E) $sp$ only"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Structural isomers of butene formula",
+     "problem": "Question 14.\n\nHow many structural isomers are there for $\\ce{C4H8}$?\n\n(A) one\n(B) two\n(C) three\n(D) four\n(E) more than four"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Rate constant from initial rates",
+     "problem": "Question 15.\n\nThe reaction below was studied at 40 $^\\circ$C using the method of initial rates. Data are given in the table below.\n\n$$\\ce{S2O8^2-(aq) + 2I^-(aq) -> 2SO4^2-(aq) + I2(s)}$$\n\n$$\\begin{array}{cccc}\\text{run} & [\\ce{S2O8^2-}]\\ (\\text{in}\\ \\mathrm{mol\\,L^{-1}}) & [\\ce{I^-}]\\ (\\text{in}\\ \\mathrm{mol\\,L^{-1}}) & \\text{Initial Rate}\\ (\\text{in}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}})\\\\ 1 & 0.010 & 0.10 & 3.5\\times10^{-4}\\\\ 2 & 0.020 & 0.20 & 1.4\\times10^{-3}\\\\ 3 & 0.020 & 0.40 & 2.8\\times10^{-3}\\end{array}$$\n\nWhat are the correct value and units of the rate constant, $k$?\n\n(A) $0.35\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$\n(B) $3.5\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$\n(C) $0.35\\ \\mathrm{mol^{-1}\\,L\\,s^{-1}}$\n(D) $0.35\\ \\mathrm{mol^{-2}\\,L^2\\,s^{-1}}$\n(E) $1.8\\times10^{2}\\ \\mathrm{mol^{-1}\\,L\\,s^{-1}}$"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Enthalpy of formation of dinitrogen oxide",
+     "problem": "Question 16.\n\nFor the reaction below, $\\Delta H^\\circ = -879.6$ kJ.\n\n$$\\ce{3N2O(g) + 2NH3(g) -> 4N2(g) + 3H2O(g)}$$\n\nGiven that $\\Delta H^\\circ_f = -45.9\\ \\mathrm{kJ\\,mol^{-1}}$ for $\\ce{NH3(g)}$ and $\\Delta H^\\circ_f = -241.8\\ \\mathrm{kJ\\,mol^{-1}}$ for $\\ce{H2O(g)}$, what is $\\Delta H^\\circ_f$ for $\\ce{N2O(g)}$?\n\n(A) $684\\ \\mathrm{kJ\\,mol^{-1}}$\n(B) $-504\\ \\mathrm{kJ\\,mol^{-1}}$\n(C) $-684\\ \\mathrm{kJ\\,mol^{-1}}$\n(D) $82.0\\ \\mathrm{kJ\\,mol^{-1}}$\n(E) The answer cannot be determined with the information provided."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Volume of a connecting tube between gas vessels",
+     "problem": "Question 17.\n\nThe following figure shows the contents and pressures of three vessels of gas which are joined by a connecting tube.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2008-1-17-fig1.png\n\nAfter the valves on the vessels are opened, the final pressure is measured and found to be 0.675 atm. What is the total volume of the connecting tube? All vessels are at a constant temperature of 25 $^\\circ$C.\n\n(A) 0.53 L\n(B) 0.056 L\n(C) 0.094 L\n(D) 0.040 L\n(E) 0.023 L"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Initial pressure in a dissociation equilibrium",
+     "problem": "Question 18.\n\nAt a certain temperature, the equilibrium constant for the reaction below is $K_p = 0.100$.\n\n$$\\ce{P4(g) <=> 2P2(g)}$$\n\nIn an experiment, some $\\ce{P4}$ gas was added to an empty reaction vessel and then the vessel was quickly sealed. The total pressure at equilibrium was 1.00 atm. What was the initial pressure of $\\ce{P4}$ used in this experiment?\n\n(A) 1.00 atm\n(B) 0.730 atm\n(C) 0.752 atm\n(D) 0.865 atm\n(E) 0.667 atm"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Changes that leave the initial rate unaffected",
+     "problem": "Question 19.\n\nIn acidic aqueous solution, zinc metal is oxidized to $\\ce{Zn^2+}$. The net ionic equation for the reaction is given below.\n\n$$\\ce{Zn(s) + 2H+(aq) -> Zn^2+(aq) + H2(g)}$$\n\nIn an experiment, 5.0 grams of Zn(s) were added to 100 mL of $1.0\\ \\mathrm{mol\\,L^{-1}}$ HCl(aq). Which of the following changes to the procedure would not affect the initial rate of the reaction?\n\n(A) warming the HCl solution before adding the zinc\n(B) using zinc powder instead of zinc granules\n(C) using 50 mL of $1.0\\ \\mathrm{mol\\,L^{-1}}$ HCl(aq)\n(D) using 200 mL of $0.50\\ \\mathrm{mol\\,L^{-1}}$ HCl(aq)\n(E) using 100 mL of $1.0\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{H2SO4(aq)}$"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Species with identical electron configurations",
+     "problem": "Question 20.\n\nWhich of the following groups of ions and atoms is comprised of species having exactly the same ground state electron configuration?\n\n(A) $\\ce{Al^3+}$, $\\ce{O^2-}$, $\\ce{Ne}$, $\\ce{Cl^-}$\n(B) $\\ce{Ca}$, $\\ce{Ti^2+}$, $\\ce{Cl^-}$, $\\ce{S^2-}$\n(C) $\\ce{H^-}$, $\\ce{He}$, $\\ce{Li}$, $\\ce{Be^2+}$\n(D) $\\ce{Ne}$, $\\ce{Ar}$, $\\ce{Kr}$, $\\ce{Xe}$\n(E) $\\ce{Ca^2+}$, $\\ce{Ti^4+}$, $\\ce{Cl^-}$, $\\ce{S^2-}$"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Building blocks of proteins",
+     "problem": "Question 21.\n\nProteins are polymers of which kind of acids?\n\n(A) amino acids\n(B) strong acids\n(C) binary acids\n(D) inorganic acids\n(E) lactic acids"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Titration of hydrochloric and hydrocyanic acids",
+     "problem": "Question 22.\n\nIn separate experiments, a 50.0-mL sample of each of the two solutions listed below is titrated with $0.10\\ \\mathrm{mol\\,L^{-1}}$ NaOH(aq).\n\n$$\\begin{array}{l}0.10\\ \\mathrm{mol\\,L^{-1}}\\ \\text{HCl}(aq),\\ \\text{pH} = 1.0\\\\ 0.10\\ \\mathrm{mol\\,L^{-1}}\\ \\text{HCN}(aq),\\ \\text{pH} = 5.1\\end{array}$$\n\nWhich of the following statements is true?\n\n(A) For both titrations, the pH at the equivalence point is 7.00.\n(B) It takes a greater volume of the NaOH solution to reach the equivalence point for the titration of the HCl solution than it does for the titration of the HCN solution.\n(C) For both titrations, the pH at the equivalence point is greater than 7.00.\n(D) HCN is a stronger acid than HCl.\n(E) For both titrations, it takes 50.0 mL of the NaOH solution to reach the equivalence point."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Equilibrium expression for a decomposition",
+     "problem": "Question 23.\n\nAt high temperatures, sodium hydrogen carbonate, $\\ce{NaHCO3}$, decomposes according to the chemical equation given below.\n\n$$\\ce{2NaHCO3(s) <=> Na2CO3(s) + H2O(g) + CO2(g)}$$\n\nWhat is the equilibrium constant expression for this reaction?\n\n(A) $K_c = \\dfrac{[\\ce{H2O}][\\ce{CO2}][\\ce{Na2CO3}]}{[\\ce{NaHCO3}]}$\n(B) $K_c = \\dfrac{[\\ce{H2O}][\\ce{CO2}][\\ce{Na2CO3}]}{[\\ce{NaHCO3}]^2}$\n(C) $K_c = [\\ce{H2O}][\\ce{CO2}]$\n(D) $K_c = \\dfrac{[\\ce{NaHCO3}]^2}{[\\ce{H2O}][\\ce{CO2}][\\ce{Na2CO3}]}$\n(E) $K_c = \\dfrac{1}{[\\ce{H2O}][\\ce{CO2}]}$"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Chem 13 News Exam",
+     "title": "A statement that is always true about solutions",
+     "problem": "Question 24.\n\nWhich of the following statements is always true?\n\n(A) A nonelectrolyte is ionized completely in aqueous solution.\n(B) Most ionic compounds of the Group 1 elements are insoluble.\n(C) A $1\\ \\mathrm{mol\\,L^{-1}}$ solution of $\\ce{NH3(aq)}$ is a better conductor of electric current than a $1\\ \\mathrm{mol\\,L^{-1}}$ solution of HCl(aq).\n(D) A weak acid is partially ionized in aqueous solution.\n(E) $\\ce{Cl^-}$ will precipitate $\\ce{Na+}$ from solution."
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Bond dissociation energy of hydrogen chloride",
+     "problem": "Question 25.\n\nGiven the data below, what is the bond dissociation energy for the H-Cl bond?\n\n$$\\begin{array}{l}\\text{H-H bond dissociation energy} = 432\\ \\mathrm{kJ\\,mol^{-1}}\\\\ \\text{Cl-Cl bond dissociation energy} = 244\\ \\mathrm{kJ\\,mol^{-1}}\\\\ \\Delta H^\\circ_f\\ \\text{for HCl} = -92\\ \\mathrm{kJ\\,mol^{-1}}\\end{array}$$\n\n(A) $430\\ \\mathrm{kJ\\,mol^{-1}}$\n(B) $384\\ \\mathrm{kJ\\,mol^{-1}}$\n(C) $123\\ \\mathrm{kJ\\,mol^{-1}}$\n(D) $92\\ \\mathrm{kJ\\,mol^{-1}}$\n(E) $767\\ \\mathrm{kJ\\,mol^{-1}}$"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Least water-soluble organic compound",
+     "problem": "Question 26.\n\nOf the following organic compounds, which is least soluble in water at 298 K?\n\n(A) methanol, $\\ce{CH3OH}$\n(B) ethanol, $\\ce{CH3CH2OH}$\n(C) dimethyl ether, $\\ce{H3COCH3}$\n(D) ethylene glycol, $\\ce{HOCH2CH2OH}$\n(E) ethanoic acid, $\\ce{CH3COOH}$"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "Chem 13 News Exam",
+     "title": "A segment of a heating curve of water",
+     "problem": "Question 27.\n\nThe temperature-time graph is shown below for heating $\\ce{H2O}$ at a constant rate of $1.00\\ \\mathrm{kJ\\,s^{-1}}$. What does the line segment DE represent?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2008-1-27-fig1.png\n\n(A) warming of ice\n(B) fusion\n(C) warming of liquid\n(D) vaporization\n(E) condensation"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Permanganate needed to oxidize bromide",
+     "problem": "Question 28.\n\nThe unbalanced chemical equation for the oxidation of $\\ce{Br^-}$ by $\\ce{MnO4^-}$ is given below. The reaction occurs in aqueous acidic solution.\n\n$$\\ce{Br^- + MnO4^- -> Br2 + Mn^2+}$$\n\nHow many moles of $\\ce{MnO4^-}$ are required to oxidize exactly 1.0 mol $\\ce{Br^-}$?\n\n(A) 1.0 mol\n(B) 0.2 mol\n(C) 5.0 mol\n(D) 0.1 mol\n(E) 10 mol"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Glassware for measuring a volume accurately",
+     "problem": "Question 29.\n\nWhich of the following is the best choice to measure accurately 22.5 mL of a solution?\n\n(A) a 50 mL buret\n(B) a 50 mL Erlenmeyer flask\n(C) a 50 mL beaker\n(D) a 50 mL graduated cylinder\n(E) a 50 mL volumetric pipet"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Gas from ammonium nitrate and sodium hydroxide",
+     "problem": "Question 30.\n\nSolid $\\ce{NH4NO3}$ is added to a solution of sodium hydroxide, NaOH, and the solution is warmed. Which of the following gases is produced?\n\n(A) nitrogen, $\\ce{N2}$\n(B) oxygen, $\\ce{O2}$\n(C) dinitrogen oxide, $\\ce{N2O}$\n(D) hydrogen, $\\ce{H2}$\n(E) ammonia, $\\ce{NH3}$"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "paper_label": "Chem 13 News Exam",
+     "title": "A non-conducting solution",
+     "problem": "Question 31.\n\nWhich one of the following solutions does not conduct electricity at 25 $^\\circ$C?\n\n(A) $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{CH3CH2OH(aq)}$\n(B) $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{H2SO4(aq)}$\n(C) $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{CH3COOH(aq)}$\n(D) $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{HNO3(aq)}$\n(E) $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{NH3(aq)}$"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Chlorine in the +5 oxidation state",
+     "problem": "Question 32.\n\nIn which of the following compounds is the oxidation state of chlorine equal to +5?\n\n(A) $\\ce{HCl}$\n(B) $\\ce{ClF3}$\n(C) $\\ce{HClO3}$\n(D) $\\ce{PCl5}$\n(E) $\\ce{HClO2}$"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "paper_label": "Chem 13 News Exam",
+     "title": "A species without equivalent resonance structures",
+     "problem": "Question 33.\n\nThe structure of which of the following is not a hybrid of two or more equivalent resonance structures?\n\n(A) $\\ce{CO3^2-}$\n(B) $\\ce{PO4^3-}$\n(C) $\\ce{C6H6}$\n(D) $\\ce{O3}$\n(E) $\\ce{C2H4}$"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Rate law from a proposed mechanism",
+     "problem": "Question 34.\n\nFor the reaction\n\n$$\\ce{2HBr + 1/2O2 -> H2O + Br2},$$\n\nthe following mechanism has been proposed.\n\n$$\\begin{array}{ll}\\ce{HBr + O2 -> HOOBr} & \\text{fast}\\\\ \\ce{HOOBr + HBr -> 2HOBr} & \\text{slow}\\\\ \\ce{HOBr + HBr -> H2O + Br2} & \\text{fast}\\end{array}$$\n\nWhat is the predicted rate law for the overall reaction?\n\n(A) Rate = $k\\,[\\ce{HBr}]^2[\\ce{O2}]$\n(B) Rate = $k\\,[\\ce{HBr}]^2[\\ce{O2}]^{1/2}$\n(C) Rate = $k\\,[\\ce{HBr}][\\ce{O2}]$\n(D) Rate = $k\\,[\\ce{HBr}][\\ce{O2}]^2$\n(E) Rate = $k\\,\\dfrac{[\\ce{H2O}][\\ce{Br2}]}{[\\ce{HBr}]^2[\\ce{O2}]^{1/2}}$"
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Most soluble substance in hexane",
+     "problem": "Question 35.\n\nWhich of the following substances is the most soluble in hexane, $\\ce{C6H14(l)}$?\n\n(A) $\\ce{NaCl}$\n(B) $\\ce{Cl2}$\n(C) $\\ce{CH3Cl}$\n(D) $\\ce{HCl}$\n(E) $\\ce{CaCl2}$"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Nitrogen oxide with a given composition",
+     "problem": "Question 36.\n\nWhich oxide of nitrogen is 36.8% N by mass?\n\n(A) $\\ce{N2O4}$\n(B) $\\ce{NO}$\n(C) $\\ce{N2O3}$\n(D) $\\ce{NO2}$\n(E) $\\ce{N2O}$"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Correct Lewis structures of small molecules",
+     "problem": "Question 37.\n\nA student drew the following Lewis structures for NO, CO, $\\ce{NH3}$ and $\\ce{BH3}$. Which of the following structures is (are) correct?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2008-1-37-fig1.png\n\n(A) (1) only\n(B) (3) and (4)\n(C) (1) and (2)\n(D) (2) and (3)\n(E) (3) only"
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Increasing the ammonia at equilibrium",
+     "problem": "Question 38.\n\nThe reaction $\\ce{N2(g) + 3H2(g) <=> 2NH3(g)}$ is exothermic. The reaction is allowed to reach equilibrium in a closed vessel. Which of the following will lead to an increase in the number of moles of ammonia in the equilibrium mixture?\n\n(1) increasing the temperature\n\n(2) adding a catalyst\n\n(3) increasing the external pressure\n\n(4) adding $\\ce{N2}$ to the reaction vessel\n\n(A) (1) only\n(B) (1) and (2) only\n(C) (2) and (3) only\n(D) (3) and (4) only\n(E) (1), (2) and (4)"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Mass of nickel deposited by electrons",
+     "problem": "Question 39.\n\nWhat is the maximum mass of nickel metal that can be deposited from an aqueous solution of $\\ce{Ni(NO3)2}$ by the passage of three moles of electrons?\n\n(A) 29 g\n(B) 39 g\n(C) 59 g\n(D) 88 g\n(E) 176 g"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Adding a strong acid to ethanoic acid",
+     "problem": "Question 40.\n\nEthanoic acid, $\\ce{CH3COOH}$, is a weak acid in water. What happens when 0.01 moles of HCl are added to a $0.1\\ \\mathrm{mol\\,L^{-1}}$ solution of ethanoic acid?\n\n(A) The pH of the solution increases and the percent ionization of ethanoic acid increases.\n(B) The pH of the solution decreases and the percent ionization of ethanoic acid increases.\n(C) The pH of the solution decreases and the percent ionization of ethanoic acid decreases.\n(D) The pH of the solution increases and the percent ionization of ethanoic acid decreases.\n(E) The weak acid is neutralized by the strong acid and the pH of the solution is 7.00."
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Avogadro Exam",
+     "title": "An element that is not a metal",
+     "problem": "Question 1.\n\nWhich of the following elements is not a metal?\n\n(A) Se\n(B) Sn\n(C) Sr\n(D) Sc\n(E) Cs"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Avogadro Exam",
+     "title": "Testing whether a gas is oxygen",
+     "problem": "Question 2.\n\nA colourless, odourless gas is thought to be oxygen. Which of the following experimental results would support this conclusion?\n\n(A) Burning the gas in air produces only water.\n(B) The gas extinguishes a flame.\n(C) The gas turns a $\\ce{Ca(OH)2}$ solution milky.\n(D) A glowing piece of wood bursts into flames in the gas.\n(E) The gas tarnishes silver."
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Avogadro Exam",
+     "title": "The most massive particle",
+     "problem": "Question 3.\n\nWhich of the following particles is the most massive?\n\n(A) $\\alpha$-particle\n(B) $\\beta$-particle\n(C) electron\n(D) proton\n(E) neutron"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Avogadro Exam",
+     "title": "Diluting sulfuric acid",
+     "problem": "Question 4.\n\nWhat volume of $5.0\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{H2SO4(aq)}$ must be diluted with water to make 1.00 L of $0.45\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{H2SO4(aq)}$?\n\n(A) 0.090 L\n(B) 0.44 L\n(C) 0.090 mL\n(D) 0.045 L\n(E) 2.22 mL"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Avogadro Exam",
+     "title": "Neutrons in an iodine-131 nucleus",
+     "problem": "Question 5.\n\nHow many neutrons are there in the nucleus of ${}^{131}\\mathrm{I}$?\n\n(A) 44\n(B) 53\n(C) 78\n(D) 131\n(E) 184"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "paper_label": "Avogadro Exam",
+     "title": "A group without metals or metalloids",
+     "problem": "Question 6.\n\nWhich group of elements contains no metals or metalloids?\n\n(A) group 13\n(B) group 14\n(C) group 15\n(D) group 16\n(E) group 17"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "paper_label": "Avogadro Exam",
+     "title": "Least likely chloride salt",
+     "problem": "Question 7.\n\nWhich of these chloride salts is least likely to exist?\n\n(A) $\\ce{NaCl}$\n(B) $\\ce{CuCl}$\n(C) $\\ce{CaCl2}$\n(D) $\\ce{FeCl3}$\n(E) $\\ce{MgCl}$"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "paper_label": "Avogadro Exam",
+     "title": "Explaining the line spectrum of hydrogen",
+     "problem": "Question 8.\n\nWhen a sample of atomic hydrogen gas is heated, it emits violet, blue, green and red light. Which of the following statements best explains this observation?\n\n(A) The energy of the electron in a hydrogen atom is restricted to certain values.\n(B) The energy of the electron in a hydrogen atom is not restricted in any way.\n(C) The electron in a hydrogen atom is restricted to one of only four possible circular orbits.\n(D) The distance between the electron and the nucleus in a hydrogen atom is restricted to certain values.\n(E) none of the above"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "paper_label": "Avogadro Exam",
+     "title": "A substance that is not a mixture",
+     "problem": "Question 9.\n\nWhich of the following is not a mixture?\n\n(A) seawater\n(B) table sugar\n(C) brass\n(D) cement\n(E) smoke"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "paper_label": "Avogadro Exam",
+     "title": "Product of iodine-131 decay",
+     "problem": "Question 10.\n\nRadioactive ${}^{131}\\mathrm{I}$ is used to treat thyroid cancer. An incomplete chemical equation for the radioactive decay of ${}^{131}\\mathrm{I}$ is given below.\n\n$${}^{131}\\mathrm{I} \\rightarrow \\boxed{?} + {}^{0}_{-1}\\mathrm{e}$$\n\nWhat is the missing product in the equation above?\n\n(A) ${}^{130}\\mathrm{I}$\n(B) ${}^{129}\\mathrm{I}$\n(C) ${}^{131}\\mathrm{Xe}$\n(D) ${}^{131}\\mathrm{Te}$\n(E) ${}^{131}\\mathrm{I}^{+}$"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "paper_label": "Avogadro Exam",
+     "title": "Most concentrated component among gases in air",
+     "problem": "Question 11.\n\nWhich of the following has the highest concentration in air at STP?\n\n(A) $\\ce{He}$\n(B) $\\ce{H2O}$\n(C) $\\ce{CO2}$\n(D) $\\ce{N2}$\n(E) $\\ce{O2}$"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "paper_label": "Avogadro Exam",
+     "title": "Mass of one mole of pennies",
+     "problem": "Question 12.\n\nThe average mass of a solid copper penny is 2.63 g. What is the mass of one mole of pennies?\n\n(A) $1.58\\times10^{24}\\ \\mathrm{g}$\n(B) $6.02\\times10^{23}\\ \\mathrm{g}$\n(C) $6.36\\times10^{23}\\ \\mathrm{g}$\n(D) 63.6 g\n(E) $1.58\\times10^{23}\\ \\mathrm{g}$"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "paper_label": "Avogadro Exam",
+     "title": "Sum of coefficients for phosphorus chlorination",
+     "problem": "Question 13.\n\nWhat is the sum of the coefficients when the following equation is balanced using the smallest whole number coefficients?\n\n$$\\_\\_\\ \\ce{P4} + \\_\\_\\ \\ce{Cl2} \\rightarrow \\_\\_\\ \\ce{PCl3}$$\n\n(A) 12\n(B) 11\n(C) 6\n(D) 5\n(E) 3"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "paper_label": "Avogadro Exam",
+     "title": "Methane needed to fill a balloon with its combustion gases",
+     "problem": "Question 14.\n\nHow many litres of gaseous methane ($\\ce{CH4}$) must be burned in oxygen to produce enough $\\ce{H2O}$ and $\\ce{CO2}$ to fill a 3.0-L balloon? Assume that $\\ce{H2O}$ and $\\ce{CO2}$ are the only combustion products and that the temperature and pressure remain constant.\n\n(A) 1.0 L\n(B) 1.5 L\n(C) 2.0 L\n(D) 2.5 L\n(E) 3.0 L"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "paper_label": "Avogadro Exam",
+     "title": "Empirical formula of an iron oxide",
+     "problem": "Question 15.\n\nA compound that contains only Fe and O is 69.9% Fe by mass. What is the empirical formula of this compound?\n\n(A) $\\ce{FeO}$\n(B) $\\ce{FeO2}$\n(C) $\\ce{Fe2O3}$\n(D) $\\ce{Fe2O}$\n(E) $\\ce{Fe3O4}$"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "paper_label": "Avogadro Exam",
+     "title": "Concentration of a sodium chloride solution",
+     "problem": "Question 16.\n\nIf 17.0 grams of sodium chloride are dissolved in water to make 0.5 L of solution, then what is the final concentration of the solution? Give your answer with the correct number of significant figures.\n\n(A) $0.6\\ \\mathrm{mol\\,L^{-1}}$\n(B) $0.58\\ \\mathrm{mol\\,L^{-1}}$\n(C) $0.581\\ \\mathrm{mol\\,L^{-1}}$\n(D) $0.3\\ \\mathrm{mol\\,L^{-1}}$\n(E) $0.291\\ \\mathrm{mol\\,L^{-1}}$"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "paper_label": "Avogadro Exam",
+     "title": "Effect of a catalyst",
+     "problem": "Question 17.\n\nWhat is the effect of adding a catalyst to a reaction mixture?\n\n(A) It increases the equilibrium concentrations of the products.\n(B) It decreases the enthalpy change of the reaction.\n(C) It reduces the activation energy of the reaction.\n(D) It increases the value of the equilibrium constant for the reaction.\n(E) It increases the time it takes for the reaction to reach equilibrium."
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "paper_label": "Avogadro Exam",
+     "title": "Valence electrons of an aluminium ion",
+     "problem": "Question 18.\n\nHow many valence electrons are there in one $\\ce{Al^3+}$ ion?\n\n(A) 2\n(B) 4\n(C) 6\n(D) 8\n(E) 10"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "paper_label": "Avogadro Exam",
+     "title": "Helium volume with equal amount of gas",
+     "problem": "Question 19.\n\nWhat volume of He(g) contains the same number of moles of gas as 1.00 L of $\\ce{N2(g)}$ at the same temperature and pressure?\n\n(A) 7.00 L\n(B) 1.00 L\n(C) 0.143 L\n(D) 35.7 mL\n(E) 4.00 L"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "paper_label": "Avogadro Exam",
+     "title": "Bond angle in ammonia",
+     "problem": "Question 20.\n\nWhat is the HNH bond angle in an ammonia ($\\ce{NH3}$) molecule? Choose the closest value.\n\n(A) $90^\\circ$\n(B) $45^\\circ$\n(C) $120^\\circ$\n(D) $109^\\circ$\n(E) $180^\\circ$"
+    },
+    {
+     "day": 2,
+     "number": 21,
+     "paper_label": "Avogadro Exam",
+     "title": "Radiation with the lowest photon energy",
+     "problem": "Question 21.\n\nWhich of the following types of radiation has the lowest energy per photon?\n\n(A) radio waves\n(B) ultraviolet radiation\n(C) infrared radiation\n(D) x-rays\n(E) purple laser light"
+    },
+    {
+     "day": 2,
+     "number": 22,
+     "paper_label": "Avogadro Exam",
+     "title": "Lone pairs in ozone",
+     "problem": "Question 22.\n\nAn incomplete Lewis structure (i.e. electron dot structure) for the $\\ce{O3}$ molecule is given below.\n\n$$\\ce{O-O-O}$$\n\nHow many lone pairs of electrons are there in the completed structure?\n\n(A) two\n(B) four\n(C) five\n(D) six\n(E) eight"
+    },
+    {
+     "day": 2,
+     "number": 23,
+     "paper_label": "Avogadro Exam",
+     "title": "Not a common oxide of nitrogen",
+     "problem": "Question 23.\n\nWhich of the following is not a common oxide of nitrogen?\n\n(A) $\\ce{NO}$\n(B) $\\ce{NO2}$\n(C) $\\ce{N2O4}$\n(D) $\\ce{N2O}$\n(E) $\\ce{NO3}$"
+    },
+    {
+     "day": 2,
+     "number": 24,
+     "paper_label": "Avogadro Exam",
+     "title": "Mixing sulfuric acid and sodium hydroxide",
+     "problem": "Question 24.\n\nIn an experiment, 0.12 L of $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{H2SO4(aq)}$ and 0.20 L of $0.10\\ \\mathrm{mol\\,L^{-1}}$ NaOH(aq) are combined. Which of the following statements is true?\n\n(A) The pH of the resulting solution is less than 7.\n(B) The pH of the resulting solution is greater than 7.\n(C) The pH of the resulting solution is close to 7.\n(D) The pH of the resulting solution is exactly 7.\n(E) None of the statements above are true."
+    },
+    {
+     "day": 2,
+     "number": 25,
+     "paper_label": "Avogadro Exam",
+     "title": "Hydrogen from aluminium and hydrochloric acid",
+     "problem": "Question 25.\n\nSolid aluminum dissolves in hydrochloric acid solution according to the following chemical equation.\n\n$$\\ce{2Al(s) + 6HCl(aq) -> 2AlCl3(aq) + 3H2(g)}$$\n\nHow many moles of $\\ce{H2}$ are produced if 17.5 moles of Al are added to a solution containing 24.8 moles of HCl?\n\n(A) 26.3 mol\n(B) 12.4 mol\n(C) 7.30 mol\n(D) 17.5 mol\n(E) 24.8 mol"
+    },
+    {
+     "day": 2,
+     "number": 26,
+     "paper_label": "Avogadro Exam",
+     "title": "Processes without chemical change",
+     "problem": "Question 26.\n\nWhich of the following choices does not involve a chemical change?\n\n(A) evaporation and neutralization\n(B) neutralization and sublimation\n(C) oxidation and sublimation\n(D) evaporation and sublimation\n(E) neutralization and oxidation"
+    },
+    {
+     "day": 2,
+     "number": 27,
+     "paper_label": "Avogadro Exam",
+     "title": "Species with a given electron configuration",
+     "problem": "Question 27.\n\nWhich of the following atoms or ions has the electron configuration $1s^2\\,2s^2\\,2p^6\\,3s^1$ in its ground electronic state?\n\n(A) $\\ce{Na^-}$\n(B) $\\ce{Mg+}$\n(C) $\\ce{K}$\n(D) $\\ce{Ca+}$\n(E) $\\ce{Al^3+}$"
+    },
+    {
+     "day": 2,
+     "number": 28,
+     "paper_label": "Avogadro Exam",
+     "title": "Insulating solid that conducts when molten",
+     "problem": "Question 28.\n\nWhich of the following is a brittle solid and an electrical insulator at room temperature, but an excellent electrical conductor in its liquid form?\n\n(A) sulphur\n(B) sodium chloride\n(C) aluminum\n(D) mercury\n(E) carbon"
+    },
+    {
+     "day": 2,
+     "number": 29,
+     "paper_label": "Avogadro Exam",
+     "title": "Salt that gives a basic solution",
+     "problem": "Question 29.\n\nWhich of the following salts produces a basic solution when it is dissolved in water?\n\n(A) $\\ce{KCl}$\n(B) $\\ce{NH4Cl}$\n(C) $\\ce{K2CO3}$\n(D) $\\ce{NaNO3}$\n(E) $\\ce{CuBr2}$"
+    },
+    {
+     "day": 2,
+     "number": 30,
+     "paper_label": "Avogadro Exam",
+     "title": "Process that produces iron from its oxide",
+     "problem": "Question 30.\n\nWhich of the following describes the process that produces Fe(s) from $\\ce{Fe2O3(s)}$?\n\n(A) combustion\n(B) precipitation\n(C) hydrolysis\n(D) reduction\n(E) oxidation"
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "paper_label": "Avogadro Exam",
+     "title": "Worst electrical conductor among solutions",
+     "problem": "Question 31.\n\nWhich one of the following solutions will be the worst electrical conductor at 25 $^\\circ$C?\n\n(A) $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{Na2SO4(aq)}$\n(B) $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{NaCl(aq)}$\n(C) $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{CaSO4(aq)}$\n(D) $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{CH3OH(aq)}$\n(E) $0.10\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{CsCl(aq)}$"
+    },
+    {
+     "day": 2,
+     "number": 32,
+     "paper_label": "Avogadro Exam",
+     "title": "Atom rarely found in biological molecules",
+     "problem": "Question 32.\n\nWhich of the following atoms is not present in large numbers in biological molecules?\n\n(A) C\n(B) F\n(C) O\n(D) N\n(E) H"
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "paper_label": "Avogadro Exam",
+     "title": "Highest oxidation state of chlorine",
+     "problem": "Question 33.\n\nIn which of these compounds is the oxidation state of Cl the highest?\n\n(A) $\\ce{HClO2}$\n(B) $\\ce{ClO2}$\n(C) $\\ce{Cl2O5}$\n(D) $\\ce{Cl2O}$\n(E) $\\ce{HClO4}$"
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "paper_label": "Avogadro Exam",
+     "title": "Gas closest to ideal behaviour",
+     "problem": "Question 34.\n\nWhich of the gases most closely resembles an ideal gas at standard temperature and pressure?\n\n(A) $\\ce{CO2}$\n(B) $\\ce{NH3}$\n(C) $\\ce{HI}$\n(D) $\\ce{H2}$\n(E) $\\ce{H2O}$"
+    },
+    {
+     "day": 2,
+     "number": 35,
+     "paper_label": "Avogadro Exam",
+     "title": "Atoms with an ns2 np2 configuration",
+     "problem": "Question 35.\n\nWhich of the following have ground state electron configurations of the type $ns^2\\,np^2$?\n\n(A) group 2 atoms\n(B) group 4 atoms\n(C) group 6 atoms\n(D) group 14 atoms\n(E) group 16 atoms"
+    },
+    {
+     "day": 2,
+     "number": 36,
+     "paper_label": "Avogadro Exam",
+     "title": "Brønsted-Lowry acids in a proton transfer",
+     "problem": "Question 36.\n\nWhich of the species in the reaction below are Brønsted-Lowry acids?\n\n$$\\ce{HSO4^- + HCO3^- <=> SO4^2- + H2CO3}$$\n\n(A) $\\ce{HSO4^-}$ and $\\ce{HCO3^-}$\n(B) $\\ce{HSO4^-}$ and $\\ce{H2CO3}$\n(C) $\\ce{HCO3^-}$ and $\\ce{SO4^2-}$\n(D) $\\ce{SO4^2-}$ and $\\ce{H2CO3}$\n(E) $\\ce{HSO4^-}$ and $\\ce{SO4^2-}$"
+    },
+    {
+     "day": 2,
+     "number": 37,
+     "paper_label": "Avogadro Exam",
+     "title": "A hydrocarbon that is not an alkane",
+     "problem": "Question 37.\n\nWhich of the following is not an alkane?\n\n(A) $\\ce{C2H4}$\n(B) $\\ce{C3H8}$\n(C) $\\ce{C4H10}$\n(D) $\\ce{C5H12}$\n(E) $\\ce{C6H14}$"
+    },
+    {
+     "day": 2,
+     "number": 38,
+     "paper_label": "Avogadro Exam",
+     "title": "Mixing lithium chloride and ammonium nitrate",
+     "problem": "Question 38.\n\nWhat happens when a solution of lithium chloride (LiCl) and a solution of ammonium nitrate ($\\ce{NH4NO3}$) are mixed?\n\n(A) A precipitate forms.\n(B) A new salt is formed.\n(C) A gas is evolved.\n(D) A metal is formed.\n(E) No reaction occurs."
+    },
+    {
+     "day": 2,
+     "number": 39,
+     "paper_label": "Avogadro Exam",
+     "title": "Distance driven on the energy of a walk",
+     "problem": "Question 39.\n\nAn average person expends approximately 100 kJ to walk 1 km. How far will the average car travel by the time it expends the same amount of energy (i.e. 100 kJ) as a person who walked 1 km? Use the data given below to determine the answer. Choose the closest answer.\n\n$$\\begin{array}{l}\\text{Fuel consumption of an average car},\\ 8\\ \\mathrm{km\\,L^{-1}}\\\\ \\text{Heat of combustion of gasoline},\\ 50\\ \\mathrm{kJ\\,g^{-1}}\\\\ \\text{Density of gasoline},\\ 0.7\\ \\mathrm{g\\,mL^{-1}}\\end{array}$$\n\n(A) 2 km\n(B) 0.2 km\n(C) 0.02 km\n(D) 20 km\n(E) 200 km"
+    },
+    {
+     "day": 2,
+     "number": 40,
+     "paper_label": "Avogadro Exam",
+     "title": "Structural isomers of pentane formula",
+     "problem": "Question 40.\n\nHow many structural isomers are there for $\\ce{C5H12}$?\n\n(A) less than three\n(B) three\n(C) four\n(D) five\n(E) more than five"
+    }
+   ]
+  },
+  {
+   "year": 2009,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Atomic radii across the third period",
+     "problem": "Question 1.\n\nIn the third period of the elements, how do the atomic radii of the elements vary?\n\n(A) The radii increase steadily from Na to Ar.\n(B) The radii increase from Na to Al and decrease from Al to Ar.\n(C) There is no regular pattern.\n(D) The radii decrease from Na to S and increase from S to Ar.\n(E) The radii decrease steadily from Na to Ar."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Highest boiling point among unsaturated compounds",
+     "problem": "Question 2.\n\nWhich of the following compounds has the highest boiling point?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-2-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Acid-base character of the nitrite ion",
+     "problem": "Question 3.\n\nNitrous acid, $\\ce{HNO2}$, is a weak acid in water. Which of the following statements concerning $\\ce{NO2^-}$ is true?\n\n$K_a = 7.2\\times10^{-4}$ at 298 K for $\\ce{HNO2}$.\n\n(A) $\\ce{NO2^-}$ is a weak base.\n(B) $\\ce{NO2^-}$ is a strong base.\n(C) $\\ce{NO2^-}$ is a weak acid.\n(D) $\\ce{NO2^-}$ is a strong acid.\n(E) $\\ce{NO2^-}$ is neither an acid nor a base."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Preparing a formate buffer of given pH",
+     "problem": "Question 4.\n\nHow many moles of NaOH should be added to 1.0 L of $0.10\\ \\mathrm{mol\\,L^{-1}}$ HCOOH(aq) to obtain a solution having a final pH of 4.0 at 298 K? Assume no change in volume. (Choose the closest value.)\n\n$K_a = 1.8\\times10^{-4}$ at 298 K for HCOOH.\n\n(A) 0.018 mol\n(B) 1.8 mol\n(C) 0.26 mol\n(D) 0.064 mol\n(E) 0.0099 mol"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Molecules without hydrogen bonding among themselves",
+     "problem": "Question 5.\n\nWhich of the following molecules do not form hydrogen bonds amongst themselves?\n\n(A) $\\ce{CH3COOH}$\n(B) $\\ce{H2O2}$\n(C) $\\ce{CH3OCH3}$\n(D) $\\ce{HF}$\n(E) $\\ce{CH3CH3OH}$"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Increasing the chlorine at equilibrium",
+     "problem": "Question 6.\n\nThe reaction below reaches equilibrium in a closed reaction vessel.\n\n$$\\ce{4HCl(aq) + MnO2(s) <=> Cl2(g) + 2H2O(l) + Mn^2+(aq) + 2Cl^-(aq)},\\quad \\Delta H < 0$$\n\nWhich of the following actions increases the mass of $\\ce{Cl2(g)}$ in the equilibrium mixture?\n\n(A) adding some $\\ce{MnO2(s)}$\n(B) increasing the temperature\n(C) adding some $\\ce{MnCl2(s)}$\n(D) decreasing the volume of the reaction vessel\n(E) adding something that precipitates $\\ce{Mn^2+}$"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Standard potential of a zinc-aluminium cell",
+     "problem": "Question 7.\n\nUse the following information and diagram to answer questions 7-10.\n\nA galvanic cell is constructed by placing a strip of zinc into a $1.0\\ \\mathrm{mol\\,L^{-1}}$ solution of zinc nitrate and a strip of aluminum into a $1.0\\ \\mathrm{mol\\,L^{-1}}$ solution of aluminum nitrate. The two metal strips are connected to a voltmeter by wires and a salt bridge connects the solutions. (See the diagram below.) The temperature is 25 $^\\circ$C. The following standard reduction potentials apply:\n\n$$\\begin{array}{ll}\\ce{Al^3+(aq) + 3e^- <=> Al(s)} & E^\\circ = -1.67\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & E^\\circ = -0.76\\ \\mathrm{V}\\end{array}$$\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-7-fig1.png\n\nWhat is $E^\\circ$ for the cell described above?\n\n(A) $0.15\\ \\mathrm{V}$\n(B) $0.91\\ \\mathrm{V}$\n(C) $2.43\\ \\mathrm{V}$\n(D) $3.49\\ \\mathrm{V}$\n(E) $6.53\\ \\mathrm{V}$"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Where reduction occurs in a galvanic cell",
+     "problem": "Question 8.\n\nUse the following information and diagram to answer questions 7-10.\n\nA galvanic cell is constructed by placing a strip of zinc into a $1.0\\ \\mathrm{mol\\,L^{-1}}$ solution of zinc nitrate and a strip of aluminum into a $1.0\\ \\mathrm{mol\\,L^{-1}}$ solution of aluminum nitrate. The two metal strips are connected to a voltmeter by wires and a salt bridge connects the solutions. (See the diagram below.) The temperature is 25 $^\\circ$C. The following standard reduction potentials apply:\n\n$$\\begin{array}{ll}\\ce{Al^3+(aq) + 3e^- <=> Al(s)} & E^\\circ = -1.67\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & E^\\circ = -0.76\\ \\mathrm{V}\\end{array}$$\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-8-fig1.png\n\nIn the cell described above, where does reduction occur?\n\n(A) at the aluminum electrode\n(B) at the zinc electrode\n(C) at the voltmeter\n(D) in the salt bridge\n(E) in the aluminum nitrate solution"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Strongest reducing agent in a zinc-aluminium system",
+     "problem": "Question 9.\n\nUse the following information and diagram to answer questions 7-10.\n\nA galvanic cell is constructed by placing a strip of zinc into a $1.0\\ \\mathrm{mol\\,L^{-1}}$ solution of zinc nitrate and a strip of aluminum into a $1.0\\ \\mathrm{mol\\,L^{-1}}$ solution of aluminum nitrate. The two metal strips are connected to a voltmeter by wires and a salt bridge connects the solutions. (See the diagram below.) The temperature is 25 $^\\circ$C. The following standard reduction potentials apply:\n\n$$\\begin{array}{ll}\\ce{Al^3+(aq) + 3e^- <=> Al(s)} & E^\\circ = -1.67\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & E^\\circ = -0.76\\ \\mathrm{V}\\end{array}$$\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-9-fig1.png\n\nConsidering the standard reduction potentials given in the box on the right, which of the following is the strongest reducing agent under standard conditions?\n\n(A) $\\ce{Al(s)}$\n(B) $\\ce{Al^3+(aq)}$\n(C) $\\ce{Zn(s)}$\n(D) $\\ce{Zn^2+(aq)}$\n(E) impossible to determine"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Cell potential at equilibrium",
+     "problem": "Question 10.\n\nUse the following information and diagram to answer questions 7-10.\n\nA galvanic cell is constructed by placing a strip of zinc into a $1.0\\ \\mathrm{mol\\,L^{-1}}$ solution of zinc nitrate and a strip of aluminum into a $1.0\\ \\mathrm{mol\\,L^{-1}}$ solution of aluminum nitrate. The two metal strips are connected to a voltmeter by wires and a salt bridge connects the solutions. (See the diagram below.) The temperature is 25 $^\\circ$C. The following standard reduction potentials apply:\n\n$$\\begin{array}{ll}\\ce{Al^3+(aq) + 3e^- <=> Al(s)} & E^\\circ = -1.67\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & E^\\circ = -0.76\\ \\mathrm{V}\\end{array}$$\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-10-fig1.png\n\nWhat is $E_{\\mathrm{cell}}$ equal to when the cell described in the box reaches equilibrium at 25 $^\\circ$C?\n\n(A) $-2.43\\ \\mathrm{V}$\n(B) $+5.62\\ \\mathrm{V}$\n(C) $0\\ \\mathrm{V}$\n(D) $1.06\\ \\mathrm{V}$\n(E) none of the above"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Empirical formula of a C, H, O compound",
+     "problem": "Question 11.\n\nA compound is 54.6% C, 36.2% O and 9.2% H by mass. What is the empirical formula of the compound?\n\n(A) $\\ce{CH2O}$\n(B) $\\ce{C2H4O}$\n(C) $\\ce{C3H6O2}$\n(D) $\\ce{C4H4O}$\n(E) $\\ce{C6H6O}$"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Chem 13 News Exam",
+     "title": "pH of very dilute hydrochloric acid",
+     "problem": "Question 12.\n\nWhat is the pH of a $1.25\\times10^{-7}\\ \\mathrm{mol\\,L^{-1}}$ HCl(aq)?\n\n(A) 6.90\n(B) 6.74\n(C) 7.00\n(D) 6.67\n(E) less than 6.67"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Chem 13 News Exam",
+     "title": "A true statement about covalent bonds",
+     "problem": "Question 13.\n\nWhich of the following statements is true?\n\n(A) A single covalent bond consists of a single delocalized electron.\n(B) For a bond formed between a given pair of atoms, the bond dissociation energy increases as the bond order decreases.\n(C) The bond dissociation energy for a C=C bond is twice that of a C−C bond.\n(D) A polar covalent bond results from the transfer of one or more electrons from one atom to another.\n(E) none of the above"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Number of isomers of pentane formula",
+     "problem": "Question 14.\n\nHow many isomers are there for $\\ce{C5H12}$?\n\n(A) one\n(B) two\n(C) three\n(D) four\n(E) more than four"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Temperature effect on rate and equilibrium constants",
+     "problem": "Question 15.\n\nThe enthalpy change for the reaction below is $\\Delta H = -58$ kJ (per mole of $\\ce{N2O4}$ formed).\n\n$$\\ce{2NO2(g) + 2I^-(aq) <=>[k_1][k_{-1}] 2SO4^2-(aq) + I2(s)}$$\n\nIf $k_1$ and $k_{-1}$ are the rate constants for the forward and reverse reactions, respectively, and $K_c$ is the equilibrium constant for the reaction as written, then what effect does increasing the temperature have on the values of $k_1$, $k_{-1}$ and $K_c$?\n\n(A) $k_1$ increases, $k_{-1}$ decreases, $K_c$ increases\n(B) $k_1$ increases, $k_{-1}$ increases, $K_c$ increases\n(C) $k_1$ increases, $k_{-1}$ increases, $K_c$ decreases\n(D) $k_1$ increases, $k_{-1}$ decreases, $K_c$ decreases\n(E) $k_1$ decreases, $k_{-1}$ decreases, $K_c$ decreases"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Enthalpy of combustion of ethanol by Hess's law",
+     "problem": "Question 16.\n\nConsider the thermochemical equations below.\n\n$$\\begin{array}{ll}\\ce{C2H4(g) + 3O2(g) -> 2CO2(g) + 2H2O(l)} & \\Delta H^\\circ = -1411\\ \\mathrm{kJ\\ (per\\ mol\\ C_2H_4)}\\\\ \\ce{2C(s) + 3H2(g) + 1/2O2(g) -> C2H5OH(l)} & \\Delta H^\\circ = -278\\ \\mathrm{kJ\\ (per\\ mol\\ C_2H_5OH)}\\\\ \\ce{C2H4(g) + H2O(l) -> C2H5OH(l)} & \\Delta H^\\circ = -44\\ \\mathrm{kJ\\ (per\\ mol\\ C_2H_4)}\\end{array}$$\n\nWhat is $\\Delta H^\\circ$ for the following reaction? All the answers below are for the combustion of one mole of $\\ce{C2H5OH}$.\n\n$$\\ce{C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)}$$\n\n(A) $-1089\\ \\mathrm{kJ}$\n(B) $632\\ \\mathrm{kJ}$\n(C) $-1455\\ \\mathrm{kJ}$\n(D) $-1733\\ \\mathrm{kJ}$\n(E) $-1367\\ \\mathrm{kJ}$"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Volume of a second gas cylinder",
+     "problem": "Question 17.\n\nA 10.0-L gas cylinder contains neon gas with a measured pressure of 5.50 atm at 298 K. The 10.0-L cylinder is then connected to an empty gas cylinder of unknown volume, and the neon gas expands to fill both cylinders. If the final pressure is found to be 3.76 atm at 298 K, then what is the volume of the second cylinder?\n\n(A) 14.6 L\n(B) 6.52 L\n(C) 10.0 L\n(D) 4.63 L\n(E) 9.26 L"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Mixing ammonium carbonate and potassium bromide",
+     "problem": "Question 18.\n\nWhich of the following correctly describes what happens when aqueous solutions of ammonium carbonate, $\\ce{(NH4)2CO3}$, and potassium bromide, KBr, are mixed?\n\n(A) $\\ce{Br^-}$ neutralizes $\\ce{NH4+}$.\n(B) $\\ce{K2CO3(s)}$ precipitates.\n(C) HBr is formed.\n(D) $\\ce{NH4Br(s)}$ precipitates.\n(E) none of the above"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Species concentrations at the equivalence point",
+     "problem": "Question 19.\n\nUse the information and diagram below to answer questions 19-21.\n\nA 40.0-mL sample of a weak monoprotic acid, HA, is titrated with $0.20\\ \\mathrm{mol\\,L^{-1}}$ NaOH(aq). The titration curve is shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-19-fig1.png\n\nFor the titration described above, which of the following is true at the equivalence point?\n\n(A) $[\\ce{HA}] = [\\ce{Na+}]$\n(B) $[\\ce{A^-}] = [\\ce{HA}]$\n(C) $[\\ce{Na+}] = [\\ce{A^-}]$\n(D) $[\\ce{H+}] = [\\ce{OH^-}]$\n(E) $[\\ce{A^-}] = [\\ce{H+}]$"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Acid concentration from a titration curve",
+     "problem": "Question 20.\n\nUse the information and diagram below to answer questions 19-21.\n\nA 40.0-mL sample of a weak monoprotic acid, HA, is titrated with $0.20\\ \\mathrm{mol\\,L^{-1}}$ NaOH(aq). The titration curve is shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-20-fig1.png\n\nBased on the titration curve above, what was the concentration of the original sample solution (i.e. before the titration started)?\n\n(A) $0.63\\ \\mathrm{mol\\,L^{-1}}$\n(B) $0.15\\ \\mathrm{mol\\,L^{-1}}$\n(C) $0.24\\ \\mathrm{mol\\,L^{-1}}$\n(D) $0.067\\ \\mathrm{mol\\,L^{-1}}$\n(E) $0.20\\ \\mathrm{mol\\,L^{-1}}$"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Ionization constant from a titration curve",
+     "problem": "Question 21.\n\nUse the information and diagram below to answer questions 19-21.\n\nA 40.0-mL sample of a weak monoprotic acid, HA, is titrated with $0.20\\ \\mathrm{mol\\,L^{-1}}$ NaOH(aq). The titration curve is shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-21-fig1.png\n\nBased on the titration curve above, what is the ionization constant ($K_a$) for the acid, HA?\n\n(A) $10^{-12.40}$\n(B) $10^{-8.91}$\n(C) $10^{-4.89}$\n(D) $10^{-2.86}$\n(E) $10^{+2.86}$"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Unpaired electrons in the nickel atom",
+     "problem": "Question 22.\n\nHow many unpaired electrons are there in the nickel (Ni) atom in its ground state electron state?\n\n(A) 5\n(B) 4\n(C) 6\n(D) 2\n(E) 0"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Titrations of a strong and a weak acid compared",
+     "problem": "Question 23.\n\nEqual volumes of $0.1\\ \\mathrm{mol\\,L^{-1}}$ HCl(aq) and $0.1\\ \\mathrm{mol\\,L^{-1}}$ HF(aq) are titrated in separate experiments with $0.1\\ \\mathrm{mol\\,L^{-1}}$ NaOH(aq). Which of the following would be equal for both titrations?\n\n(A) the initial pH (i.e. the pH before any NaOH is added)\n(B) the pH when half the acid has been neutralized (i.e. the pH at the half-neutralization point)\n(C) the pH at the equivalence point\n(D) the volume of NaOH required to reach the equivalence point\n(E) none of the above"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Ammonia left after forming a zinc complex",
+     "problem": "Question 24.\n\nFor the reaction below, $K_c = 7.8\\times10^{8}$. What is the equilibrium concentration of $\\ce{NH3}$ when 1.00 mol each of $\\ce{Zn(NO3)2}$ and $\\ce{NH3}$ are dissolved in water to make 1.0 L of solution?\n\n$$\\ce{Zn^2+(aq) + 4NH3(aq) <=> Zn(NH3)4^2+(aq)}$$\n\n(A) $0\\ \\mathrm{mol\\,L^{-1}}$\n(B) $1.3\\times10^{-9}\\ \\mathrm{mol\\,L^{-1}}$\n(C) $0.75\\ \\mathrm{mol\\,L^{-1}}$\n(D) $0.25\\ \\mathrm{mol\\,L^{-1}}$\n(E) $4.5\\times10^{-3}\\ \\mathrm{mol\\,L^{-1}}$"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Identifying a polar molecule",
+     "problem": "Question 25.\n\nWhich of the following molecules is polar?\n\n(A) $\\ce{CS2}$\n(B) $\\ce{N2O}$\n(C) $\\ce{CCl4}$\n(D) $\\ce{PF5}$\n(E) $\\ce{SO3}$"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Solubility change with temperature and pressure",
+     "problem": "Question 26.\n\nConsider the compounds NaCl, AgCl and $\\ce{CO2}$ in terms of their solubilities in water. Which of these compounds exhibits an increase in solubility if the temperature is lowered and the pressure is increased?\n\n(A) NaCl only\n(B) AgCl only\n(C) $\\ce{CO2}$ only\n(D) NaCl and AgCl\n(E) NaCl, AgCl and $\\ce{CO2}$"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Identifying a metal from electrolysis",
+     "problem": "Question 27.\n\nWhen a $1.00\\ \\mathrm{mol\\,L^{-1}}$ solution of $\\ce{M^2+(aq)}$ is electrolyzed with a current of 2.5 amperes for 0.2 hours, 0.485 g of M(s) are deposited. What is the identity of M? (Note: 1 ampere = $1\\ \\mathrm{C\\,s^{-1}}$)?\n\n(A) Cr\n(B) Rh\n(C) Na\n(D) Mg\n(E) Ag"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Salt formed from iron(III) oxide and hydrochloric acid",
+     "problem": "Question 28.\n\nIron (III) oxide, $\\ce{Fe2O3}$, reacts with hydrochloric acid to produce only water and a salt. What is the formula of the salt?\n\n(A) $\\ce{FeCl3}$\n(B) $\\ce{FeCl2}$\n(C) $\\ce{FeCl}$\n(D) $\\ce{Fe2Cl3}$\n(E) $\\ce{FeCl6}$"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Nitrate needed to oxidize zinc in basic solution",
+     "problem": "Question 29.\n\nThe unbalanced chemical equation for the oxidation of Zn by $\\ce{NO3^-}$ is given below. The reaction occurs in aqueous basic solution.\n\n$$\\ce{Zn + NO3^- -> Zn(OH)4^2- + NH3}$$\n\nHow many moles of $\\ce{NO3^-}$ are required to oxidize exactly one mole of Zn?\n\n(A) 1 mol\n(B) ¼ mol\n(C) 4 mol\n(D) 8 mol\n(E) ⅛ mol"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Accuracy and precision of mass measurements",
+     "problem": "Question 30.\n\nTwo students each made four measurements of the mass of an object. Their results are shown in the table below.\n\n$$\\begin{array}{lcc} & \\text{Student A} & \\text{Student B}\\\\ \\text{Measurements:} & 51.6\\ \\mathrm{g} & 50.1\\ \\mathrm{g}\\\\ & 50.8\\ \\mathrm{g} & 49.6\\ \\mathrm{g}\\\\ & 52.2\\ \\mathrm{g} & 51.0\\ \\mathrm{g}\\\\ & 50.2\\ \\mathrm{g} & 49.4\\ \\mathrm{g}\\\\ \\hline \\text{Average:} & 51.3\\ \\mathrm{g} & 50.0\\ \\mathrm{g}\\end{array}$$\n\nIf the exact mass of the object is 51.0 g, then which of the following statements is true?\n\n(A) Student A’s results are more accurate and more precise.\n(B) Student B’s results are more accurate and more precise.\n(C) Student A’s results are more accurate but less precise.\n(D) Student B’s results are more accurate but less precise.\n(E) The two sets of results are equally precise."
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Bonds with the greatest ionic character",
+     "problem": "Question 31.\n\nWhich of the following compounds displays the greatest ionic character in its bonds?\n\n(A) $\\ce{NO2}$\n(B) $\\ce{CO2}$\n(C) $\\ce{H2O}$\n(D) $\\ce{NH3}$\n(E) $\\ce{F2O}$"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Oxidation state of oxygen in FOCN",
+     "problem": "Question 32.\n\nWhat is the oxidation state of oxygen in FOCN? The molecular structure of FOCN is shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-32-fig1.png\n\n(A) zero\n(B) +2\n(C) −2\n(D) +1\n(E) −1"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Lewis structure of formamide",
+     "problem": "Question 33.\n\nExperiment shows that in the formamide molecule, $\\ce{H2NCHO}$, the H-N-H angle is $119^\\circ$ and the N-C-O angle is $124^\\circ$. Which of the following structures is an acceptable structure for $\\ce{H2NCHO}$ and is consistent with the experimentally-determined bond angles?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-33-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Bonding in the nitrogen molecule",
+     "problem": "Question 34.\n\nWhich of the following best describes the bonding in the $\\ce{N2}$ molecule?\n\n(A) one σ bond and one π bond\n(B) two σ bonds and one π bond\n(C) two π bonds\n(D) three π bonds\n(E) one σ bond and two π bonds"
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Orbital filled after 5s",
+     "problem": "Question 35.\n\nWhen building up the electron configuration of a neutral atom, which orbital fills immediately after the 5s orbital?\n\n(A) 4d\n(B) 4f\n(C) 5p\n(D) 6s\n(E) 5d"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Formula of perovskite from its unit cell",
+     "problem": "Question 36.\n\nPerovskite is a mineral containing Ca, O and Ti. The smallest repeating unit in the structure of perovskite is shown below. (There is a single titanium atom at the centre of the cube.) By considering the total number of atoms of each type that lie inside the cube below, determine the formula of perovskite. What is the formula of perovskite?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-36-fig1.png\n\n(A) $\\ce{CaOTi}$\n(B) $\\ce{CaO6Ti}$\n(C) $\\ce{Ca8O6Ti}$\n(D) $\\ce{Ca2O3Ti}$\n(E) $\\ce{CaO3Ti}$"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Central atom of an ion from its Lewis structure",
+     "problem": "Question 37.\n\nConsider the Lewis structure shown below for the polyatomic ion, $\\ce{EOF2^2-}$. The central atom, E, is an unidentified element. Which of the following atoms could E represent?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-1-37-fig1.png\n\n(A) oxygen (O)\n(B) sulfur (S)\n(C) bromine (Br)\n(D) nitrogen (N)\n(E) xenon (Xe)"
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Role of a carbocation in a mechanism",
+     "problem": "Question 38.\n\nConsider the following reaction mechanism.\n\n$$\\begin{array}{l}\\ce{(CH3)3CBr <=> (CH3)3C+ + Br^-}\\\\ \\ce{(CH3)3C+ + N3^- -> (CH3)3CN3}\\end{array}$$\n\nAccording to this mechanism, $\\ce{(CH3)3C+}$ is\n\n(A) a reaction product\n(B) a reaction intermediate\n(C) an activated complex\n(D) a catalyst\n(E) a Lewis base"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Final temperature of mixed water samples",
+     "problem": "Question 39.\n\nWhat is the final temperature when 100.0 mL of water at 90.0 $^\\circ$C and 200.0 mL of water at 10.0 $^\\circ$C are mixed? Assume no heat is lost to the surroundings. Choose the closest value.\n\nProperties of water\n\n$$\\begin{array}{l}\\text{density} = 1.0\\ \\mathrm{g\\,mL^{-1}}\\\\ \\text{specific heat} = 4.18\\ \\mathrm{J\\,g^{-1}\\,{}^\\circ C^{-1}}\\\\ \\text{heat of vaporization} = 2260\\ \\mathrm{J\\,g^{-1}}\\end{array}$$\n\n(A) 40 $^\\circ$C\n(B) 50 $^\\circ$C\n(C) 70 $^\\circ$C\n(D) 80 $^\\circ$C\n(E) 100 $^\\circ$C"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Most numerous species in dilute sulfuric acid",
+     "problem": "Question 40.\n\nWhich of the following is present in the greatest number in a dilute sulfuric acid ($\\ce{H2SO4}$) solution?\n\n(A) $\\ce{H2SO4}$ molecules\n(B) $\\ce{HSO4^-}$ ions\n(C) $\\ce{SO4^2-}$ ions\n(D) $\\ce{H+}$ ions\n(E) $\\ce{OH^-}$ ions"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Avogadro Exam",
+     "title": "Composition of pencil lead",
+     "problem": "Question 1.\n\nThe “lead” of a pencil is mostly\n\n(A) lead, Pb\n(B) carbon, C\n(C) silicon dioxide, $\\ce{SiO2}$\n(D) silicon, Si\n(E) calcium carbonate, $\\ce{CaCO3}$"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Avogadro Exam",
+     "title": "Subatomic particles in a polonium atom",
+     "problem": "Question 2.\n\nHow many protons, neutrons and electrons are there in a single atom of ${}^{209}_{84}\\mathrm{Po}$?\n\n(A) 84 protons, 84 neutrons, 209 electrons\n(B) 84 protons, 209 neutrons, 84 electrons\n(C) 209 protons, 125 neutrons, 209 electrons\n(D) 125 protons, 84 neutrons, 125 electrons\n(E) 84 protons, 125 neutrons, 84 electrons"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Avogadro Exam",
+     "title": "Number of nucleons in a human body",
+     "problem": "Question 3.\n\nThe mass of one atom of ${}^{12}\\mathrm{C}$ is exactly 12 atomic mass units. With the assumption that a proton and a neutron are equally massive, what is the total number of protons and neutrons in the body of a 75-kg person? (You may neglect the mass of an electron is negligible compared to that of a proton or neutron.)\n\n(A) $2.2 \\times10^{27}$\n(B) $4.5 \\times10^{28}$\n(C) $8.0 \\times10^{21}$\n(D) $3.8 \\times10^{23}$\n(E) $8.0 \\times10^{24}$"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Avogadro Exam",
+     "title": "Volume of a mass of mercury",
+     "problem": "Question 4.\n\nMercury, Hg(l), has a density of $13.6\\ \\mathrm{g\\,mL^{-1}}$ at 25 $^\\circ$C. What is the volume of 4.25 grams of Hg(l) at 25 $^\\circ$C?\n\n(A) 0.0173 mL\n(B) 3.20 mL\n(C) 0.0562 mL\n(D) 0.313 mL\n(E) 0.0735 mL"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Avogadro Exam",
+     "title": "Molecule with as many electrons as water",
+     "problem": "Question 5.\n\nWhich of the following molecules has the same number of electrons as a water molecule?\n\n(A) $\\ce{HF}$\n(B) $\\ce{BH3}$\n(C) $\\ce{CO}$\n(D) $\\ce{H2S}$\n(E) $\\ce{F2}$"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "paper_label": "Avogadro Exam",
+     "title": "An element that is liquid at room temperature",
+     "problem": "Question 6.\n\nWhich of the following elements is a liquid at room temperature and atmospheric pressure?\n\n(A) chlorine\n(B) phosphorus\n(C) sulfur\n(D) bromine\n(E) iodine"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "paper_label": "Avogadro Exam",
+     "title": "Binary compound of magnesium and phosphorus",
+     "problem": "Question 7.\n\nWhat is the formula of the binary compound formed between Mg and P?\n\n(A) $\\ce{MgP}$\n(B) $\\ce{Mg2P}$\n(C) $\\ce{MgP2}$\n(D) $\\ce{Mg2P3}$\n(E) $\\ce{Mg3P2}$"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "paper_label": "Avogadro Exam",
+     "title": "An element without known stable compounds",
+     "problem": "Question 8.\n\nWhich of the following elements has no known stable compounds?\n\n(A) neon, Ne\n(B) xenon, Xe\n(C) gold, Au\n(D) platinum, Pt\n(E) uranium, U"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "paper_label": "Avogadro Exam",
+     "title": "Most abundant element in the earth's crust",
+     "problem": "Question 9.\n\nWhich of the following elements is believed to be the most abundant in the earth’s crust?\n\n(A) hydrogen\n(B) oxygen\n(C) carbon\n(D) nitrogen\n(E) silicon"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "paper_label": "Avogadro Exam",
+     "title": "Main species in hydrochloric acid",
+     "problem": "Question 10.\n\nWhich of the following has the highest concentration at equilibrium when one mole of HCl is dissolved in 1.0 L of water at 25 $^\\circ$C?\n\n(A) $\\ce{Cl^-}$\n(B) $\\ce{Cl+}$\n(C) $\\ce{Cl2}$\n(D) $\\ce{H2}$\n(E) $\\ce{HCl}$"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "paper_label": "Avogadro Exam",
+     "title": "Adding two protons to a calcium atom",
+     "problem": "Question 11.\n\nWhat is the symbol for the atom or ion that results from the addition of two protons to a single atom of ${}^{42}_{20}\\mathrm{Ca}$?\n\n(A) ${}^{42}_{22}\\mathrm{Ca}^{2+}$\n(B) ${}^{44}_{22}\\mathrm{Ca}^{2+}$\n(C) ${}^{42}_{22}\\mathrm{Ti}$\n(D) ${}^{44}_{22}\\mathrm{Ti}^{2+}$\n(E) ${}^{44}_{20}\\mathrm{Ti}^{2+}$"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "paper_label": "Avogadro Exam",
+     "title": "A property shared by molecules in a gas mixture",
+     "problem": "Question 12.\n\nIn a mixture of $\\ce{N2}$ and $\\ce{O2}$ gases, all the $\\ce{N2}$ molecules and the $\\ce{O2}$ molecules have the same\n\n(A) average speed\n(B) average kinetic energy\n(C) partial pressure\n(D) average molecular mass\n(E) average momentum"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "paper_label": "Avogadro Exam",
+     "title": "Oxygen coefficient in the combustion of ethanol",
+     "problem": "Question 13.\n\nWhen ethanol, $\\ce{CH3CH2OH}$, is burned in excess oxygen, carbon dioxide and water are the only products. What is the coefficient of $\\ce{O2}$ when the chemical equation representing the combustion reaction is balanced using the smallest whole number coefficients?\n\n(A) 1\n(B) 2\n(C) 3\n(D) 7\n(E) none of the above"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "paper_label": "Avogadro Exam",
+     "title": "Percentage yield in the combustion of methane",
+     "problem": "Question 14.\n\nIn an experiment, 16 g of methane and 32 g of oxygen react to produce 11 g of carbon dioxide. A balanced chemical equation for the reaction is given below.\n\n$$\\ce{CH4(g) + 2O2(g) -> CO2(g) + 2H2O(g)}$$\n\nWhat is the percentage yield of carbon dioxide in this experiment?\n\n(A) 10%\n(B) 25%\n(C) 50%\n(D) 67%\n(E) 75%"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "paper_label": "Avogadro Exam",
+     "title": "Empirical formula of a nitrogen oxide",
+     "problem": "Question 15.\n\nIf an oxide of nitrogen contains 25.9% by mass of nitrogen, what is its empirical formula?\n\n(A) $\\ce{NO}$\n(B) $\\ce{N2O}$\n(C) $\\ce{NO2}$\n(D) $\\ce{N2O4}$\n(E) $\\ce{N2O5}$"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "paper_label": "Avogadro Exam",
+     "title": "Sodium content of a salt mixture",
+     "problem": "Question 16.\n\nWhat is the percentage by mass of sodium in a mixture containing 1.00 mol NaCl and 1.00 mol NaF?\n\n(A) 39.3%\n(B) 45.8%\n(C) 47.1%\n(D) 50.0%\n(E) 54.8%"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "paper_label": "Avogadro Exam",
+     "title": "Boiling point order of group 16 hydrides",
+     "problem": "Question 17.\n\nWhen the hydrides of the group 16 elements are arranged in order of increasing boiling point, the order is\n\n(A) $\\ce{H2S}$$\\quad$$\\ce{H2Se}$$\\quad$$\\ce{H2Te}$$\\quad$$\\ce{H2O}$\n(B) $\\ce{H2O}$$\\quad$$\\ce{H2S}$$\\quad$$\\ce{H2Se}$$\\quad$$\\ce{H2Te}$\n(C) $\\ce{H2Te}$$\\quad$$\\ce{H2Se}$$\\quad$$\\ce{H2S}$$\\quad$$\\ce{H2O}$\n(D) $\\ce{H2O}$$\\quad$$\\ce{H2Te}$$\\quad$$\\ce{H2Se}$$\\quad$$\\ce{H2S}$\n(E) $\\ce{H2S}$$\\quad$$\\ce{H2O}$$\\quad$$\\ce{H2Se}$$\\quad$$\\ce{H2Te}$"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "paper_label": "Avogadro Exam",
+     "title": "Unpaired electrons in a manganese(II) ion",
+     "problem": "Question 18.\n\nHow many unpaired electrons are there in a ground state $\\ce{Mn^2+}$ ion?\n\n(A) zero\n(B) one\n(C) two\n(D) three\n(E) more than three"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "paper_label": "Avogadro Exam",
+     "title": "Gas pressure from a mercury manometer",
+     "problem": "Question 19.\n\nWhat is the pressure (in mmHg) of the gas inside the apparatus below if $\\mathrm{P_{atm}} = 750$ mmHg, $\\Delta\\mathrm{h}_1 = 40$ mm and $\\Delta\\mathrm{h}_2 = 30$ mm?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-2-19-fig1.png\n\n(A) 710 mmHg\n(B) 790 mmHg\n(C) 720 mmHg\n(D) 780 mmHg\n(E) 820 mmHg"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "paper_label": "Avogadro Exam",
+     "title": "Bond angle in formaldehyde",
+     "problem": "Question 20.\n\nWhat is the HCH bond angle in a formaldehyde ($\\ce{H2CO}$) molecule? Choose the closest value.\n\n(A) $45^\\circ$\n(B) $90^\\circ$\n(C) $109^\\circ$\n(D) $120^\\circ$\n(E) $180^\\circ$"
+    },
+    {
+     "day": 2,
+     "number": 21,
+     "paper_label": "Avogadro Exam",
+     "title": "Strongest bond among diatomic molecules",
+     "problem": "Question 21.\n\nWhich of the following diatomic molecules has the strongest bond?\n\n(A) $\\ce{N2}$\n(B) $\\ce{O2}$\n(C) $\\ce{F2}$\n(D) $\\ce{Cl2}$\n(E) $\\ce{Br2}$"
+    },
+    {
+     "day": 2,
+     "number": 22,
+     "paper_label": "Avogadro Exam",
+     "title": "Identifying a planar species",
+     "problem": "Question 22.\n\nWhich of the following molecules or ions is planar? (The central atom is underlined and all other atoms are bonded to it.)\n\n(A) $\\underline{\\mathrm{N}}\\mathrm{H_3}$\n(B) $\\underline{\\mathrm{N}}\\mathrm{H_4^+}$\n(C) $\\underline{\\mathrm{S}}\\mathrm{F_4}$\n(D) $\\underline{\\mathrm{S}}\\mathrm{O_3^{2-}}$\n(E) $\\underline{\\mathrm{S}}\\mathrm{O_3}$"
+    },
+    {
+     "day": 2,
+     "number": 23,
+     "paper_label": "Avogadro Exam",
+     "title": "Formula of iron(II) sulfate",
+     "problem": "Question 23.\n\nWhat is the formula of iron(II) sulfate?\n\n(A) $\\ce{Fe2S}$\n(B) $\\ce{FeS2}$\n(C) $\\ce{FeSO4}$\n(D) $\\ce{FeSO3}$\n(E) $\\ce{Fe2(SO4)3}$"
+    },
+    {
+     "day": 2,
+     "number": 24,
+     "paper_label": "Avogadro Exam",
+     "title": "Hydrogen ion concentration of lemon juice",
+     "problem": "Question 24.\n\nThe pH of lemon juice is about 2.3. What is $[\\ce{H+}]$ in lemon juice?\n\n(A) $0.36\\ \\mathrm{mol\\,L^{-1}}$\n(B) $0.83\\ \\mathrm{mol\\,L^{-1}}$\n(C) $0.10\\ \\mathrm{mol\\,L^{-1}}$\n(D) $5.0\\times10^{-3}\\ \\mathrm{mol\\,L^{-1}}$\n(E) $0.071\\ \\mathrm{mol\\,L^{-1}}$"
+    },
+    {
+     "day": 2,
+     "number": 25,
+     "paper_label": "Avogadro Exam",
+     "title": "Excess reactant left after dissolving aluminium",
+     "problem": "Question 25.\n\nSolid aluminum dissolves in hydrochloric acid solution according to the following chemical equation.\n\n$$\\ce{2Al(s) + 6HCl(aq) -> 2AlCl3(aq) + 3H2(g)}$$\n\nA reaction mixture contains 0.500 mol HCl and 0.400 mol Al. Assuming the reaction goes to completion, how many moles of the excess reactant remain?\n\n(A) 0.000 mol\n(B) 0.100 mol\n(C) 0.167 mol\n(D) 0.233 mol\n(E) 0.400 mol"
+    },
+    {
+     "day": 2,
+     "number": 26,
+     "paper_label": "Avogadro Exam",
+     "title": "Volume of carbon dioxide at standard conditions",
+     "problem": "Question 26.\n\nWhat volume does 11 kg of carbon dioxide occupy at 0 $^\\circ$C and 101.3 kPa?\n\n(A) $246\\ \\mathrm{m^3}$\n(B) $5.6\\times10^{3}\\ \\mathrm{L}$\n(C) 11 L\n(D) 0.25 L\n(E) $0.22\\ \\mathrm{m^3}$"
+    },
+    {
+     "day": 2,
+     "number": 27,
+     "paper_label": "Avogadro Exam",
+     "title": "Electron configuration of sulfur",
+     "problem": "Question 27.\n\nWhat is the ground state electron configuration of an isolated sulfur (S) atom?\n\n(A) $1s^2\\,2s^2\\,2p^2\\,3s^2\\,3p^2\\,4s^2\\,3d^2\\,4p^2$\n(B) $1s^2\\,2s^2\\,2p^6\\,3s^1\\,3p^3\\,3d^5$\n(C) $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^4$\n(D) $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6$\n(E) $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3d^6$"
+    },
+    {
+     "day": 2,
+     "number": 28,
+     "paper_label": "Avogadro Exam",
+     "title": "Acid volume to neutralize sodium hydroxide",
+     "problem": "Question 28.\n\nWhat volume of 0.123 mol/L aqueous $\\ce{H2SO4}$ is needed to neutralize 40.0 mL of 0.175 mol/L aqueous NaOH? A balanced chemical equation for the reaction is given below.\n\n$$\\ce{H2SO4(aq) + 2NaOH(aq) -> Na2SO4(aq) + 2H2O(l)}$$\n\n(A) 28.5 mL\n(B) 56.9 mL\n(C) 114 mL\n(D) 80.0 mL\n(E) 40.0 mL"
+    },
+    {
+     "day": 2,
+     "number": 29,
+     "paper_label": "Avogadro Exam",
+     "title": "Three successive elements from ionization energies",
+     "problem": "Question 29.\n\nThree successive elements, in order of increasing atomic number, have these first ionization energies:\n\n$$1680\\quad 2080\\quad 494\\ \\ \\mathrm{kJ/mol}$$\n\nWhich of following sets represents the three elements?\n\n(A) N, O, F\n(B) O, F, N\n(C) Ne, Na, Mg\n(D) F, Ne, Na\n(E) Na, Mg, Al"
+    },
+    {
+     "day": 2,
+     "number": 30,
+     "paper_label": "Avogadro Exam",
+     "title": "Identifying an unreactive gas by tests",
+     "problem": "Question 30.\n\nWhich of the following gases does not burn, does not support combustion, and has no effect on lime water, $\\ce{Ca(OH)2(aq)}$?\n\n(A) hydrogen, $\\ce{H2}$\n(B) oxygen, $\\ce{O2}$\n(C) carbon monoxide, CO\n(D) nitrogen, $\\ce{N2}$\n(E) carbon dioxide, $\\ce{CO2}$"
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "paper_label": "Avogadro Exam",
+     "title": "Element most similar to element 20",
+     "problem": "Question 31.\n\nWhich of the following elements would you expect to be the most similar in chemical properties to element 20?\n\n(A) element 19\n(B) element 21\n(C) element 18\n(D) element 4\n(E) element 38"
+    },
+    {
+     "day": 2,
+     "number": 32,
+     "paper_label": "Avogadro Exam",
+     "title": "Temperature reached by a weather balloon",
+     "problem": "Question 32.\n\nA weather balloon filled with helium gas, He(g), has a volume of $2.00\\times10^{3}\\ \\mathrm{m^3}$ at ground level where the atmospheric pressure is 1.000 atm and the temperature is 27 $^\\circ$C. After the balloon rises high above the earth to a point where the atmospheric pressure is 0.400 atm, its volume increases to $4.00\\times10^{3}\\ \\mathrm{m^3}$. What is the temperature of the atmosphere at this altitude?\n\n(A) −33 $^\\circ$C\n(B) −22 $^\\circ$C\n(C) −73 $^\\circ$C\n(D) 22 $^\\circ$C\n(E) 240 $^\\circ$C"
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "paper_label": "Avogadro Exam",
+     "title": "Highest oxidation state of oxygen",
+     "problem": "Question 33.\n\nIn which of these compounds is the oxidation state of O the highest (i.e., the most positive)?\n\n(A) $\\ce{F2O}$\n(B) $\\ce{O2}$\n(C) $\\ce{O3}$\n(D) $\\ce{H2O2}$\n(E) $\\ce{H2SO4}$"
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "paper_label": "Avogadro Exam",
+     "title": "Molar volumes of ethane and hydrogen",
+     "problem": "Question 34.\n\nThe molar volumes of $\\ce{C2H6(g)}$ and $\\ce{H2(g)}$, measured at 300 K and 10.0 atm, are 2.30 L and 2.51 L, respectively. Which of the following statements accounts for the observation that the molar volume of $\\ce{C2H6(g)}$ is smaller than that of $\\ce{H2(g)}$?\n\n(A) $\\ce{C2H6}$ molecules are larger than $\\ce{H2}$ molecules.$\\ce{CO2}$\n(B) The intermolecular attractions in $\\ce{C2H6(g)}$ are weaker than they are in $\\ce{H2(g)}$.\n(C) The intermolecular attractions in $\\ce{C2H6(g)}$ are stronger than they are in $\\ce{H2(g)}$.\n(D) The average kinetic energy of $\\ce{H2}$ molecules is greater than that of $\\ce{C2H6}$ molecules.\n(E) The average kinetic energy of $\\ce{H2}$ molecules is less than that of $\\ce{C2H6}$ molecules."
+    },
+    {
+     "day": 2,
+     "number": 35,
+     "paper_label": "Avogadro Exam",
+     "title": "Net ionic equation for carbonate and acid",
+     "problem": "Question 35.\n\nWhen aqueous sodium carbonate, $\\ce{Na2CO3}$, is treated with dilute hydrochloric acid, HCl, the products are sodium chloride, water and carbon dioxide gas. What is the net ionic equation for this reaction?\n\n(A) $\\ce{Na2CO3(aq) + 2HCl(aq) -> 2NaCl(aq) + CO2(g) + H2O(l)}$\n(B) $\\ce{CO3^2-(aq) + 2HCl(aq) -> H2O(l) + CO2(g) + 2Cl^-(aq)}$\n(C) $\\ce{CO3^2-(aq) + 2H+(aq) -> H2O(l) + CO2(g)}$\n(D) $\\ce{Na2CO3(s) + 2H+(aq) -> 2Na+(aq) + CO2(g) + H2O(l)}$\n(E) $\\ce{H+(aq) + OH^-(aq) -> H2O(l)}$"
+    },
+    {
+     "day": 2,
+     "number": 36,
+     "paper_label": "Avogadro Exam",
+     "title": "Best Lewis structure of dinitrogen oxide",
+     "problem": "Question 36.\n\nWhich of the following is the best Lewis structure (i.e., the best electron dot structure) for the $\\ce{N2O}$ molecule?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2009-2-36-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 37,
+     "paper_label": "Avogadro Exam",
+     "title": "Formula of a cobalt(II) fluoride hydrate",
+     "problem": "Question 37.\n\nA 2.4917-g sample of a hydrate of cobalt (II) fluoride, $\\ce{CoF2.}x\\ce{H2O}$, was heated to drive off all of the water of hydration. The remaining solid weighed 1.4290 g. What is the formula of the hydrate?\n\n(A) $\\ce{CoF2.H2O}$\n(B) $\\ce{CoF2.2H2O}$\n(C) $\\ce{CoF2.3H2O}$\n(D) $\\ce{CoF2.4H2O}$\n(E) $\\ce{CoF2.5H2O}$"
+    },
+    {
+     "day": 2,
+     "number": 38,
+     "paper_label": "Avogadro Exam",
+     "title": "Isomers of butene formula including stereoisomers",
+     "problem": "Question 38.\n\nHow many isomers are there for $\\ce{C4H8}$? Consider both structural (i.e. constitutional) isomers and stereoisomers.\n\n(A) one\n(B) two\n(C) three\n(D) four\n(E) more than four"
+    },
+    {
+     "day": 2,
+     "number": 39,
+     "paper_label": "Avogadro Exam",
+     "title": "Reagents that give a precipitate",
+     "problem": "Question 39.\n\nWhich of the following combinations reagents react to form an insoluble precipitate?\n\n(A) $\\ce{HNO3(aq)}$ and $\\ce{Ca(OH)2(aq)}$\n(B) $\\ce{Zn(s)}$ and $\\ce{HCl(aq)}$\n(C) $\\ce{Zn(s)}$ and $\\ce{Cu(NO3)2(aq)}$\n(D) $\\ce{NaHCO3(aq)}$ and $\\ce{NaOH(aq)}$\n(E) $\\ce{Na2CO3(aq)}$ and $\\ce{CaCl2(aq)}$"
+    },
+    {
+     "day": 2,
+     "number": 40,
+     "paper_label": "Avogadro Exam",
+     "title": "Diluting an acetic acid solution",
+     "problem": "Question 40.\n\nWhich of the following will occur if a $0.10\\ \\mathrm{mol\\,L^{-1}}$ solution of acetic acid ($\\ce{CH3COOH}$) is diluted to $0.010\\ \\mathrm{mol\\,L^{-1}}$ at constant temperature?\n\n(A) the pH will decrease\n(B) the dissociation constant of $\\ce{CH3COOH}$ will increase\n(C) the dissociation constant of $\\ce{CH3COOH}$ will decrease\n(D) the hydrogen ion concentration will decrease to $0.010\\ \\mathrm{mol\\,L^{-1}}$\n(E) the percentage ionization of $\\ce{CH3COOH}$ will increase"
+    }
+   ]
+  },
+  {
+   "year": 2010,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Gaseous elements among the first eighteen",
+     "problem": "Question 1.\n\nOf the first 18 elements, how many are gases at 25 $^\\circ$C and 100 kPa?\n\n(A) less than seven\n(B) seven\n(C) eight\n(D) nine\n(E) more than nine"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Highest vapour pressure",
+     "problem": "Question 2.\n\nWhich of the following substances has the highest vapour pressure at 25 $^\\circ$C?\n\n(A) $\\ce{CH3OH}$\n(B) $\\ce{CH3CH2CH2OH}$\n(C) $\\ce{LiF}$\n(D) $\\ce{H2CO}$\n(E) $\\ce{Li}$"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Highest melting point among ionic compounds",
+     "problem": "Question 3.\n\nWhich of the following compounds has the highest melting point?\n\n$$\\begin{array}{ll}\\text{Ionic Radii (in pm)}\\\\ \\ce{Li+},\\ 68 & \\ce{F^-},\\ 136\\\\ \\ce{Zn^2+},\\ 74 & \\ce{O^2-},\\ 140\\\\ \\ce{Na+},\\ 97 & \\ce{Cl^-},\\ 181\\end{array}$$\n\n(A) LiF\n(B) ZnO\n(C) LiCl\n(D) NaF\n(E) NaCl"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Chem 13 News Exam",
+     "title": "The most exothermic phase transition",
+     "problem": "Question 4.\n\nFor a given substance, which of the following phase transitions is the most exothermic?\n\n(A) solid $\\rightarrow$ liquid\n(B) gas $\\rightarrow$ liquid\n(C) liquid $\\rightarrow$ gas\n(D) solid $\\rightarrow$ gas\n(E) gas $\\rightarrow$ solid"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Electron configuration of selenium",
+     "problem": "Question 5.\n\nWhat is the ground state electron configuration of selenium, Se?\n\n(A) $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,4s^2\\,4p^4$\n(B) $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,3d^{10}\\,4p^6$\n(C) $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,3d^{10}\\,4s^2\\,4p^4$\n(D) $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,3d^{10}\\,4s^2\\,4p^6$\n(E) $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,4s^2\\,4p^4\\,4d^{10}$"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Changing the value of an equilibrium constant",
+     "problem": "Question 6.\n\nThe reaction below reaches equilibrium in a closed reaction vessel.\n\n$\\ce{C6H12O6(s) <=> 2C2H5OH(l) + 2CO2(g)}$, $\\Delta H^\\circ = -72\\ \\mathrm{kJ}$\n\nWhich of the following actions causes an increase in the value of $K_{\\mathrm{c}}$?\n\n(i) adding some $\\ce{CO2(g)}$\n\n(ii) transferring the reaction mixture to a vessel of larger volume\n\n(iii) increasing the temperature\n\n(A) (i) only\n(B) (ii) only\n(C) (iii) only\n(D) (i) and (ii)\n(E) none of the above"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Cell potential of a silver and mercury reaction",
+     "problem": "Question 7.\n\nGiven that\n\n$$\\begin{array}{ll}\\ce{2Hg^2+(aq) + 2e^- <=> Hg2^2+(aq)} & E^\\circ = 0.920\\ \\mathrm{V}\\\\ \\ce{Ag+(aq) + e^- <=> Ag(s)} & E^\\circ = 0.799\\ \\mathrm{V}\\end{array}$$\n\nwhat is $E^\\circ$ for the reaction below?\n\n$$\\ce{2Ag+(aq) + Hg2^2+(aq) <=> 2Ag(s) + 2Hg^2+(aq)}$$\n\n(A) 0.121 V\n(B) −0.121 V\n(C) 0.678 V\n(D) −0.678 V\n(E) 0.339 V"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Chem 13 News Exam",
+     "title": "The strongest reducing agent",
+     "problem": "Question 8.\n\nGiven that\n\n$$\\begin{array}{ll}\\ce{Fe^2+(aq) + 2e^- <=> Fe(s)} & E^\\circ = -0.40\\ \\mathrm{V}\\\\ \\ce{2H+(aq) + 2e^- <=> H2(g)} & E^\\circ = 0.00\\ \\mathrm{V}\\\\ \\ce{Br2(l) + 2e^- <=> 2Br^-(aq)} & E^\\circ = +1.09\\ \\mathrm{V}\\end{array}$$\n\nwhich of the following is the strongest reducing agent under standard conditions?\n\n(A) $\\ce{Fe^2+(aq)}$\n(B) $\\ce{H+(aq)}$\n(C) $\\ce{Br2(l)}$\n(D) $\\ce{Br^-(aq)}$\n(E) $\\ce{H2(g)}$"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Balancing the combustion of naphthalene",
+     "problem": "Question 9.\n\nWhat is the coefficient of $\\ce{O2}$ when the following equation is balanced?\n\n$$1\\,\\ce{C10H8(s)} + x\\,\\ce{O2(g)} \\rightarrow y\\,\\ce{CO2(g)} + z\\,\\ce{H2O(l)}$$\n\n(A) 1\n(B) 6\n(C) 7\n(D) 12\n(E) 14"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Chem 13 News Exam",
+     "title": "A substance that releases hydrogen from water",
+     "problem": "Question 10.\n\nWhich of the following will react appreciably with water at room temperature and pressure to produce hydrogen?\n\n(A) $\\ce{NaH}$\n(B) $\\ce{NH3}$\n(C) $\\ce{CH4}$\n(D) $\\ce{HCl}$\n(E) $\\ce{H2S}$"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Formula of a caesium oxide from its oxygen content",
+     "problem": "Question 11.\n\nCesium forms a number of compounds with oxygen. A particular compound is found to be 26.5% oxygen by mass. What is the formula of this compound?\n\n$$\\begin{array}{l}\\text{Molar masses (in g/mol)}\\\\ \\text{O},\\ 16.00\\\\ \\text{Cs},\\ 132.9\\end{array}$$\n\n(A) $\\ce{Cs2O}$\n(B) $\\ce{Cs2O2}$\n(C) $\\ce{CsO2}$\n(D) $\\ce{CsO3}$\n(E) $\\ce{CsO4}$"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Chem 13 News Exam",
+     "title": "The strongest acid in water",
+     "problem": "Question 12.\n\nWhich of the following is the strongest acid in water?\n\n(A) $\\ce{HBr}$\n(B) $\\ce{HOBrO2}$\n(C) $\\ce{HF}$\n(D) $\\ce{HOIO2}$\n(E) $\\ce{HI}$"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Energy of a hydrogen atom level",
+     "problem": "Question 13.\n\nLet the energy of the 2s level in a hydrogen atom be $-E$. What is the energy of the 3s level?\n\n(A) $-\\frac{2}{3}E$\n(B) $-\\frac{4}{9}E$\n(C) $-\\frac{3}{2}E$\n(D) $-\\frac{9}{4}E$\n(E) $-3E$"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Converting vegetable oils into solid fats",
+     "problem": "Question 14.\n\nNatural oils, such as vegetable oil, are converted into solid, edible fats by a process called\n\n(A) fusion\n(B) hydrogenation\n(C) crystallization\n(D) flash freezing\n(E) saponification"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Activation energy in an energy diagram",
+     "problem": "Question 15.\n\nThe value for the activation energy of the forward reaction is represented by which letter in the diagram below?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2010-1-15-fig1.png\n\n(A) A\n(B) B\n(C) C\n(D) D\n(E) E"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Enthalpy of decomposing carbon monoxide",
+     "problem": "Question 16.\n\nThe heat of combustion of C(s) is −394 kJ/mol and that of CO(g) is −111 kJ/mol. What is the enthalpy change for the reaction below?\n\n$$\\ce{CO(g) -> C(s) + 1/2O2(g)}$$\n\n(A) 505 kJ\n(B) 283 kJ\n(C) 111 kJ\n(D) −283 kJ\n(E) −505 kJ"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Volume of dry oxygen collected over water",
+     "problem": "Question 17.\n\nExactly 850 mL of $\\ce{O2}$ gas is collected over water at 30.0 $^\\circ$C using the setup below. Given that the barometric pressure was 98.5 kPa and the vapour pressure of water is 4.24 kPa at 30 $^\\circ$C, what volume would the pure $\\ce{O2}$ gas occupy at 98.5 kPa and 30 $^\\circ$C?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2010-1-17-fig1.png\n\n(A) 813 mL\n(B) 818 mL\n(C) 850 mL\n(D) 882 mL\n(E) 888 mL"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Effect of a dissolved salt on boiling and freezing points",
+     "problem": "Question 18.\n\nHow are the boiling and freezing points of water affected by the addition of a soluble salt?\n\n(A) The freezing and boiling points are both lowered.\n(B) The freezing and boiling points are both raised.\n(C) The freezing is lowered and the boiling point is raised.\n(D) The freezing is raised and the boiling point is lowered.\n(E) The boiling and freezing points are not affected."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Equilibrium constant for nitrogen dioxide decomposition",
+     "problem": "Question 19.\n\nThe reaction below comes to equilibrium in a closed reaction vessel of volume 2.50 L.\n\n$$\\ce{2NO2(g) <=> 2NO(g) + O2(g)}$$\n\nAt equilibrium, there are 3.0 mol NO, 4.00 mol $\\ce{O2}$ and 22.0 mol $\\ce{NO2}$. What is the value of $K_{\\mathrm{c}}$ for the reaction above?\n\n(A) 0.0298\n(B) 33.6\n(C) 1.83\n(D) 13.4\n(E) 0.218"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Diluting a weak acid",
+     "problem": "Question 20.\n\nWhich of the following occurs if a 0.10 mol/L solution of a weak acid is diluted to 0.010 mol/L at constant temperature?\n\n(A) The hydrogen ion concentration decreases to 0.010 mol/L.\n(B) The pH decreases.\n(C) The ionization constant, $K_{\\mathrm{a}}$, decreases.\n(D) The percentage ionization increases.\n(E) all of the above"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Silver ion concentration after precipitation",
+     "problem": "Question 21.\n\nWhat is the equilibrium concentration of $\\ce{Ag+}$ in solution when 0.50 L of 0.10 mol/L $\\ce{AgNO3(aq)}$ and 0.50 L of 0.20 mol/L NaCl(aq) are mixed? Assume the temperature is 25 $^\\circ$C.\n\nFor AgCl, $K_{\\mathrm{sp}} = 1.8\\times10^{-10}$ at 25 $^\\circ$C.\n\n(A) 0 mol/L\n(B) $3.6\\times10^{-9}\\ \\mathrm{mol/L}$\n(C) $9.0\\times10^{-10}\\ \\mathrm{mol/L}$\n(D) $1.3\\times10^{-5}\\ \\mathrm{mol/L}$\n(E) 0.05 mol/L"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Ions with equal numbers of electrons",
+     "problem": "Question 22.\n\nIn which ionic compound does the cation have the same number of electrons as the anion?\n\n(A) $\\ce{LiF}$\n(B) $\\ce{NaCl}$\n(C) $\\ce{CaO}$\n(D) $\\ce{MgF2}$\n(E) $\\ce{KI}$"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Adjusting the pH of a formic acid solution",
+     "problem": "Question 23.\n\nHow many moles of NaOH or HCl should be added to 1.0 L of $0.010\\ \\mathrm{mol\\,L^{-1}}$ formic acid (HCOOH) solution to obtain a solution with pH = 3.50? Assume no change in volume. (Choose the closest value.)\n\n$K_{\\mathrm{a}} = 1.8\\times10^{-4}$ for HCOOH\n\n(A) $3.6\\times10^{-3}$ mol NaOH\n(B) $3.6\\times10^{-3}$ mol HCl\n(C) $5.8\\times10^{-3}$ mol NaOH\n(D) $5.8\\times10^{-3}$ mol HCl\n(E) $3.2\\times10^{-4}$ mol HCl"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Equilibrium concentration of nitric oxide",
+     "problem": "Question 24.\n\nFor the reaction below, $K_{\\mathrm{c}} = 6.3\\times10^{4}$ at 25 $^\\circ$C.\n\n$$\\ce{2NO(g) + Cl2(g) <=> 2NOCl(g)}$$\n\nIn an experiment, carried out at 25 $^\\circ$C, 1.0 mol NO and 1.0 mol $\\ce{Cl2}$ are added to an evacuated reaction vessel of volume 1.0 L and then the vessel is quickly sealed. What is the equilibrium concentration of NO?\n\n(A) 0.50 mol/L\n(B) $5.6\\times10^{-3}\\ \\mathrm{mol/L}$\n(C) $2.8\\times10^{-3}\\ \\mathrm{mol/L}$\n(D) $1.6\\times10^{-5}\\ \\mathrm{mol/L}$\n(E) $7.9\\times10^{-6}\\ \\mathrm{mol/L}$"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Molecular geometry of bromine trifluoride",
+     "problem": "Question 25.\n\nWhat is the molecular geometry of the $\\ce{BrF3}$ molecule? The Br atom is the central atom and all the F atoms are bonded directly to Br.\n\n(A) trigonal planar\n(B) trigonal bipyramidal\n(C) T-shaped\n(D) square planar\n(E) trigonal pyramidal"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Acid constant from a measured pH",
+     "problem": "Question 26.\n\nWhen 0.012 moles of a monoprotic acid is dissolved in water to give 1.0 L of solution at 25 $^\\circ$C, the final pH is 1.95. What is $K_{\\mathrm{a}}$ for this acid?\n\n(A) $2.9\\times10^{-1}$\n(B) $1.1\\times10^{-2}$\n(C) $1.6\\times10^{-1}$\n(D) $1.3\\times10^{-4}$\n(E) $1.5\\times10^{-6}$"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Anode reaction in an electrolysis of copper(II) nitrate",
+     "problem": "Question 27.\n\nA 1.00 mol/L solution of $\\ce{Cu(NO3)2(aq)}$ is electrolyzed using the setup illustrated below. What is the reaction occurring at the anode?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2010-1-27-fig1.png\n\n(A) $\\ce{Cu^2+(aq) + 2e^- -> Cu(s)}$\n(B) $\\ce{Cu(s) -> Cu^2+(aq) + 2e^-}$\n(C) $\\ce{2H2O(l) + 2e^- -> H2(g) + 2OH^-(aq)}$\n(D) $\\ce{2H2O(l) -> O2(g) + 4H+(aq) + 4e^-}$\n(E) $\\ce{Pt(s) -> Pt^4+(aq) + 4e^-}$"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Radiation with the longest wavelength",
+     "problem": "Question 28.\n\nWhich of the following forms of radiation has the longest wavelength?\n\n(A) infrared\n(B) x-ray\n(C) microwave\n(D) ultraviolet\n(E) visible"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Balancing the oxidation of iron(II) by bromine",
+     "problem": "Question 29.\n\nIn the unbalanced chemical equation below, $x$, $y$ and $z$ are coefficients to be determined.\n\n$$1\\,\\ce{Fe^2+} + x\\,\\ce{Br2} \\rightarrow y\\,\\ce{Fe^3+} + z\\,\\ce{Br^-}$$\n\nWhen the equation is properly balanced, what is the value of $z$?\n\n(A) 1\n(B) 2\n(C) $\\frac{1}{2}$\n(D) 4\n(E) $\\frac{1}{4}$"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Change of hydrogen ion concentration with pH",
+     "problem": "Question 30.\n\nIf the pH of a solution changed from 4.0 to 8.0, what happened to the hydrogen ion concentration?\n\n(A) It increased by a factor of two.\n(B) It decreased by a factor of two.\n(C) It increased by a factor of $10^4$.\n(D) It decreased by a factor of $10^4$.\n(E) It decreased by a factor of $10^2$."
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "paper_label": "Chem 13 News Exam",
+     "title": "A compound with only covalent bonding",
+     "problem": "Question 31.\n\nWhich of the following compounds displays only covalent bonding?\n\n(A) $\\ce{NH4OH}$\n(B) $\\ce{Li2O}$\n(C) $\\ce{HOCN}$\n(D) $\\ce{NaNO3}$\n(E) $\\ce{KH}$"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Sigma and pi bonds in allene",
+     "problem": "Question 32.\n\nHow many sigma ($\\sigma$) and pi ($\\pi$) bonds are there in the allene molecule, $\\ce{H2CCCH2}$?\n\n(A) six $\\sigma$ bonds and two $\\pi$ bonds\n(B) two $\\sigma$ bonds and six $\\pi$ bonds\n(C) four $\\sigma$ bonds and four $\\pi$ bonds\n(D) eight $\\sigma$ bonds and no $\\pi$ bonds\n(E) two $\\sigma$ bonds and six $\\pi$ bonds"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Oxidation state of sulfur in peroxydisulfate",
+     "problem": "Question 33.\n\nWhat is the oxidation state of each sulfur atom in the peroxydisulfate ion, $\\ce{S2O8^2-}$? In the structure below, lone pairs are not shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2010-1-33-fig1.png\n\n(A) −2\n(B) 0\n(C) +4\n(D) +6\n(E) +7"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Lewis structure of phosphoryl chloride",
+     "problem": "Question 34.\n\nA Lewis structure for $\\ce{POCl3}$ is shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2010-1-34-fig1.png\n\nWhich of the following statements is correct?\n\n(A) This is most important Lewis structure for the $\\ce{POCl3}$ molecule.\n(B) The phosphorus atom is $sp^2$-hybridized.\n(C) The Cl-P-Cl angles are $90^\\circ$.\n(D) The oxidation state of phosphorus is +4.\n(E) None of the statements above are true."
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Electrons with principal quantum number four",
+     "problem": "Question 35.\n\nWhat is the maximum number of electrons that can have a principal quantum number of 4 within one atom?\n\n(A) two\n(B) four\n(C) eight\n(D) sixteen\n(E) thirty-two"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Unpaired electrons in manganese(II)",
+     "problem": "Question 36.\n\nHow many unpaired electrons are there in a $\\ce{Mn^2+}$ ion in its ground electronic state? The atomic number of manganese is $Z = 25$.\n\n(A) 0\n(B) 2\n(C) 3\n(D) 5\n(E) 6"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Lone pairs in a completed skeletal structure",
+     "problem": "Question 37.\n\nThe skeletal structure below for the $\\ce{CH2CHOCN}$ molecule is incomplete; additional bonding pairs or lone pairs must be added. When the structure is properly completed, how many lone pairs are there in this molecule?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2010-1-37-fig1.png\n\n(A) none\n(B) one\n(C) two\n(D) three\n(E) four"
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Why reaction rates rise with temperature",
+     "problem": "Question 38.\n\nWhen temperature is increased, the rate of a reaction also increases. This observation is best explained by\n\n(A) an increase in the frequency of molecular collisions\n(B) a decrease in the activation energy, $E_{\\mathrm{a}}$, for the reaction\n(C) an increase in the activation energy, $E_{\\mathrm{a}}$, for the reaction\n(D) a decrease in the enthalpy change, $\\Delta H$, for the reaction\n(E) an increase in the fraction of molecules that have enough energy to react"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Smallest quantity of heat",
+     "problem": "Question 39.\n\nWhich of the following would need the smallest quantity of heat to change the temperature of 5 g by 10°C?\n\n$$\\begin{array}{lc} & \\text{Specific Heat (in J g}^{-1}\\ ^\\circ\\text{C}^{-1}\\text{)}\\\\ \\ce{I2(s)} & 0.158\\\\ \\ce{H2O(l)} & 4.18\\\\ \\ce{Au(s)} & 0.129\\\\ \\ce{He(g)} & 5.19\\\\ \\ce{Cu(s)} & 0.385\\end{array}$$\n\n(A) $\\ce{I2(s)}$\n(B) $\\ce{H2O(l)}$\n(C) $\\ce{Au(s)}$\n(D) $\\ce{He(g)}$\n(E) $\\ce{Cu(s)}$"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "Chem 13 News Exam",
+     "title": "pH at the equivalence point of a weak acid titration",
+     "problem": "Question 40.\n\nLet HA represent a weak monoprotic acid with $K_{\\mathrm{a}} = 1.0\\times10^{-5}$. What is the pH at the equivalence point in the titration of 50.0 mL of 0.20 mol/L HA(aq) with 0.20 mol/L NaOH(aq)?\n\n(A) 5.00\n(B) 9.00\n(C) 7.00\n(D) 3.00\n(E) 11.00"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Avogadro Exam",
+     "title": "Comparing a proton with an electron",
+     "problem": "Question 1.\n\nCompared to an electron, a proton has\n\n(A) the same charge and about the same mass\n(B) the same charge but a much greater mass\n(C) the opposite charge and much less mass\n(D) the opposite charge and a much greater mass\n(E) no charge and a much smaller mass"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Avogadro Exam",
+     "title": "Abundance of argon isotopes",
+     "problem": "Question 2.\n\nArgon has three isotopes with relative atomic masses of 36.0, 38.0 and 40.0. Given that the relative atomic mass of naturally occurring argon is 39.95, which of the following statements must be correct?\n\n(A) $\\ce{^{40}Ar}$ is less abundant than $\\ce{^{38}Ar}$.\n(B) $\\ce{^{40}Ar}$ is more abundant than either $\\ce{^{36}Ar}$ or $\\ce{^{38}Ar}$.\n(C) $\\ce{^{38}Ar}$ is more abundant than $\\ce{^{36}Ar}$.\n(D) $\\ce{^{36}Ar}$ is more abundant than $\\ce{^{40}Ar}$.\n(E) Another isotope of lesser mass must exist."
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Avogadro Exam",
+     "title": "Particles from the decay of boron-9",
+     "problem": "Question 3.\n\nAn incomplete equation describing the nuclear decay of boron-9 is given below. How many neutrons or protons are also produced?\n\n$$\\ce{^9_5B -> ^8_4Be} + \\boxed{?}$$\n\n(A) one neutron\n(B) one proton\n(C) one neutron and one proton\n(D) two protons\n(E) two neutrons"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Avogadro Exam",
+     "title": "Density of a water-ethanol mixture",
+     "problem": "Question 4.\n\nWhen 50.0 mL of water and 50.0 mL of ethanol are mixed, the total volume is found to be 96.5 mL. What is the density of this water-ethanol solution?\n\n$$\\begin{array}{l}\\text{Densities, in g/mL:}\\\\ \\text{Water},\\ 1.00\\\\ \\text{Ethanol},\\ 0.789\\end{array}$$\n\n(A) 1.78 g/mL\n(B) 0.895 g/mL\n(C) 0.211 g/mL\n(D) 3.45 mL\n(E) 0.927 g/mL"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Avogadro Exam",
+     "title": "A linear molecule or ion",
+     "problem": "Question 5.\n\nWhich of the following has a linear geometry?\n\n(A) $\\ce{O3}$\n(B) $\\ce{NO2^-}$\n(C) $\\ce{C2H2}$\n(D) $\\ce{H2S}$\n(E) $\\ce{F2O}$"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "paper_label": "Avogadro Exam",
+     "title": "Elements resembling calcium",
+     "problem": "Question 6.\n\nWhich of the following elements has properties that most closely resemble those of calcium, Ca?\n\n(A) sodium, Na\n(B) potassium, K\n(C) magnesium, Mg\n(D) bromine, Br\n(E) krypton, Kr"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "paper_label": "Avogadro Exam",
+     "title": "Formula of lead(II) nitrate",
+     "problem": "Question 7.\n\nWhat is the formula of lead(II) nitrate?\n\n(A) $\\ce{Pb3N2}$\n(B) $\\ce{Pb2N3}$\n(C) $\\ce{Pb2NO3}$\n(D) $\\ce{Pb(NO3)2}$\n(E) $\\ce{PbNO3}$"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "paper_label": "Avogadro Exam",
+     "title": "Gas that forms acid rain",
+     "problem": "Question 8.\n\nWhich of the following reacts with moisture in the air to form acid rain?\n\n(A) sulfur trioxide, $\\ce{SO3}$\n(B) nitrogen, $\\ce{N2}$\n(C) carbon dioxide, $\\ce{CO2}$\n(D) methane, $\\ce{CH4}$\n(E) ozone, $\\ce{O3}$"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "paper_label": "Avogadro Exam",
+     "title": "An example of chemical change",
+     "problem": "Question 9.\n\nWhich of the following is an example of chemical change?\n\n(A) boiling water\n(B) dissolving alcohol in water\n(C) heating copper metal\n(D) compressing a gas\n(E) rusting of iron"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "paper_label": "Avogadro Exam",
+     "title": "Sodium ion concentration in a mixture",
+     "problem": "Question 10.\n\nWhat is $[\\ce{Na+}]$ in a solution obtained by mixing 50.0 mL of 0.100 mol/L $\\ce{NaNO3(aq)}$ and 25.0 mL of 0.100 mol/L $\\ce{Na2CO3(aq)}$?\n\n(A) $0.133\\ \\mathrm{mol\\,L^{-1}}$\n(B) $0.200\\ \\mathrm{mol\\,L^{-1}}$\n(C) $0.300\\ \\mathrm{mol\\,L^{-1}}$\n(D) $0.167\\ \\mathrm{mol\\,L^{-1}}$\n(E) $0.125\\ \\mathrm{mol\\,L^{-1}}$"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "paper_label": "Avogadro Exam",
+     "title": "Mass of a given amount of sodium",
+     "problem": "Question 11.\n\nWhat is the mass of 0.67 mol Na?\n\n(A) 29 mg\n(B) 15 g\n(C) 10 g\n(D) 23 g\n(E) 0.67 g"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "paper_label": "Avogadro Exam",
+     "title": "Comparing equal volumes of two gases",
+     "problem": "Question 12.\n\nOne litre of oxygen gas is compared to one litre of carbon dioxide gas, both at 25 $^\\circ$C and 100 kPa. Which statement is correct?\n\n(A) The density of the oxygen gas is greater than that of the carbon dioxide gas.\n(B) On average, the kinetic energy of a carbon dioxide molecule is greater than that of an oxygen molecule.\n(C) On average, a carbon dioxide molecule moves faster than does an oxygen molecule.\n(D) On average, the kinetic energy of carbon dioxide molecule is less than that of an oxygen molecule.\n(E) The two samples contain the same number of molecules."
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "paper_label": "Avogadro Exam",
+     "title": "Net ionic equation of a precipitation",
+     "problem": "Question 13.\n\nWhat is the net ionic equation for the reaction of $\\ce{Na2CO3(aq)}$ and $\\ce{CaCl2(aq)}$?\n\n(A) $\\ce{Na+(aq) + Cl^-(aq) -> NaCl(s)}$\n(B) $\\ce{Na2CO3(aq) + CaCl2(aq) -> 2NaCl(aq) + CaCO3(s)}$\n(C) $\\ce{Ca+(aq) + CO3^-(aq) -> CaCO3(s)}$\n(D) $\\ce{Ca^2+(aq) + CO3^2-(aq) -> CaCO3(s)}$\n(E) $\\ce{2Na+(aq) + CO3^2-(aq) -> CO2(g) + Na2O(s)}$"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "paper_label": "Avogadro Exam",
+     "title": "Percentage yield of sulfur trioxide",
+     "problem": "Question 14.\n\nIn an experiment, 16.0 g $\\ce{SO2}$ is treated with 6.0 g $\\ce{O2}$ and 18.0 g $\\ce{SO3}$ is obtained. A balanced chemical equation for the reaction is given below.\n\n$$\\ce{2SO2(g) + O2(g) -> 2SO3(g)}$$\n\nWhat is the percentage yield of $\\ce{SO3}$ in this experiment?\n\n$$\\begin{array}{ll}\\text{Molar masses (in g/mol)}\\\\ \\ce{SO2} & 64.1\\\\ \\ce{O2} & 32.0\\\\ \\ce{SO3} & 96.2\\end{array}$$\n\n(A) 25%\n(B) 38%\n(C) 67%\n(D) 60%\n(E) 75%"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "paper_label": "Avogadro Exam",
+     "title": "Matching numbers of carbon atoms",
+     "problem": "Question 15.\n\nWhat amount of $\\ce{C8H10O2N4}$ contains the same number of C atoms as 2 mol $\\ce{CO2}$?\n\n(A) 2 mol\n(B) 8 mol\n(C) 4 mol\n(D) 0.25 mol\n(E) 0.5 mol"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "paper_label": "Avogadro Exam",
+     "title": "Region of highest electronegativity",
+     "problem": "Question 16.\n\nIn which region of the periodic table would you find the elements of highest electronegativity?\n\n(A) top, left\n(B) top, right\n(C) near the middle\n(D) bottom, left\n(E) bottom, right"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "paper_label": "Avogadro Exam",
+     "title": "A species with an odd number of electrons",
+     "problem": "Question 17.\n\nWhich of the following has an odd-number of electrons?\n\n(A) $\\ce{NO3^-}$\n(B) $\\ce{NO2}$\n(C) $\\ce{N2O}$\n(D) $\\ce{NO+}$\n(E) $\\ce{NO2^-}$"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "paper_label": "Avogadro Exam",
+     "title": "Electron arrangement of scandium",
+     "problem": "Question 18.\n\nWhat is the correct electron arrangement for a scandium (Sc) atom? (The first number in each list refers to the number of electrons in the first shell; the second number refers to the number of electrons in the second shell; and so on.)\n\n(A) 2, 8, 9, 2\n(B) 2, 8, 2, 8, 1\n(C) 2, 8, 8, 3\n(D) 10, 10, 1\n(E) 4, 4, 4, 4, 1"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "paper_label": "Avogadro Exam",
+     "title": "Total pressure after connecting two cylinders",
+     "problem": "Question 19.\n\nA 10.0 L cylinder containing neon gas with a measured pressure of 550 kPa at 298 K is connected through a valve to a 2.50 L cylinder containing 275 kPa of helium gas at 298 K. The valve is opened and the gases mix with no change in temperature. What is the final total pressure in the system?\n\n(A) 277 kPa\n(B) 326 kPa\n(C) 413 kPa\n(D) 495 kPa\n(E) 599 kPa"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "paper_label": "Avogadro Exam",
+     "title": "Bond angle in ammonia",
+     "problem": "Question 20.\n\nWhat is the H-N-H angle in the $\\ce{NH3}$ molecule? Choose the closest value.\n\n(A) $45^\\circ$\n(B) $90^\\circ$\n(C) $109^\\circ$\n(D) $120^\\circ$\n(E) $180^\\circ$"
+    },
+    {
+     "day": 2,
+     "number": 21,
+     "paper_label": "Avogadro Exam",
+     "title": "The strongest carbon-carbon bond",
+     "problem": "Question 21.\n\nWhich of the following molecules has the strongest carbon-carbon bond?\n\n(A) ethanol, $\\ce{CH3CH2OH}$\n(B) ethanoic acid, $\\ce{CH3CO2H}$\n(C) ethane, $\\ce{C2H6}$\n(D) ethene, $\\ce{C2H4}$\n(E) ethyne, $\\ce{C2H2}$"
+    },
+    {
+     "day": 2,
+     "number": 22,
+     "paper_label": "Avogadro Exam",
+     "title": "Coplanar atoms in propyne",
+     "problem": "Question 22.\n\nConsider the Lewis structure below for the $\\ce{CH3CCH}$ molecule.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2010-2-22-fig1.png\n\nWhat is the maximum number of atoms that can lie in the same plane?\n\n(A) three\n(B) four\n(C) five\n(D) six\n(E) seven"
+    },
+    {
+     "day": 2,
+     "number": 23,
+     "paper_label": "Avogadro Exam",
+     "title": "Ordering isoelectronic ions by size",
+     "problem": "Question 23.\n\nThe following ions all have the same number of electrons.\n\n$$\\ce{O^2-},\\ \\ce{F^-},\\ \\ce{Na+},\\ \\ce{Mg^2+}$$\n\nIn which of following lists are these ions arranged in order of increasing radius (from smallest to largest)?\n\n(A) $\\ce{O^2-} < \\ce{F^-} < \\ce{Na+} < \\ce{Mg^2+}$\n(B) $\\ce{Mg^2+} < \\ce{Na+} < \\ce{F^-} < \\ce{O^2-}$\n(C) $\\ce{Na+} < \\ce{Mg^2+} < \\ce{O^2-} < \\ce{F^-}$\n(D) $\\ce{Mg^2+} < \\ce{Na+} < \\ce{O^2-} < \\ce{F^-}$\n(E) $\\ce{F^-} < \\ce{O^2-} < \\ce{Na+} < \\ce{Mg^2+}$"
+    },
+    {
+     "day": 2,
+     "number": 24,
+     "paper_label": "Avogadro Exam",
+     "title": "A pair that is not conjugate",
+     "problem": "Question 24.\n\nWhich of the following is not a Bronsted-Lowry conjugate acid-base pair?\n\n(A) $\\ce{NH3}$ and $\\ce{NH2^-}$\n(B) $\\ce{OH^-}$ and $\\ce{O^2-}$\n(C) $\\ce{H3O+}$ and $\\ce{OH^-}$\n(D) $\\ce{HCl}$ and $\\ce{Cl^-}$\n(E) $\\ce{NH4+}$ and $\\ce{NH3}$"
+    },
+    {
+     "day": 2,
+     "number": 25,
+     "paper_label": "Avogadro Exam",
+     "title": "Molar mass of an acid by titration",
+     "problem": "Question 25.\n\nA 0.350 g sample of acid HX requires 25.4 mL of 0.140 mol/L NaOH(aq) for complete reaction. What is the molar mass of the acid?\n\n(A) 42.3 g/mol\n(B) 68.4 g/mol\n(C) 98.4 g/mol\n(D) 121 g/mol\n(E) 84.6 g/mol"
+    },
+    {
+     "day": 2,
+     "number": 26,
+     "paper_label": "Avogadro Exam",
+     "title": "Density of carbon dioxide gas",
+     "problem": "Question 26.\n\nWhat is the density of carbon dioxide gas at 0.00 $^\\circ$C and 101.3 kPa?\n\n(A) 1.96 g/L\n(B) 0.0446 g/L\n(C) 22.4 g/L\n(D) 44.6 g/L\n(E) 0.509 g/L"
+    },
+    {
+     "day": 2,
+     "number": 27,
+     "paper_label": "Avogadro Exam",
+     "title": "Comparing an atom with its cation",
+     "problem": "Question 27.\n\nAn element M forms an ion $\\ce{M^3+}$. The atom M and the ion $\\ce{M^3+}$ have the same\n\n(A) number of protons\n(B) number of electrons\n(C) radius\n(D) ionization energy\n(E) chemical properties"
+    },
+    {
+     "day": 2,
+     "number": 28,
+     "paper_label": "Avogadro Exam",
+     "title": "pH of a methanoic acid solution",
+     "problem": "Question 28.\n\nMethanoic acid, HCOOH, is a weak electrolyte. In a solution prepared by dissolving 0.10 mol HCOOH in water to make 1.0 L of solution, approximately 4.1% of the HCOOH molecules ionize. What is the pH of this solution?\n\n(A) 0.61\n(B) 1.39\n(C) 2.39\n(D) 4.10\n(E) 6.10"
+    },
+    {
+     "day": 2,
+     "number": 29,
+     "paper_label": "Avogadro Exam",
+     "title": "Name of element 112",
+     "problem": "Question 29.\n\nIn March of this year, the International Union of Pure and Applied Chemistry (IUPAC) officially approved the name and atomic symbol (Cn) for element 112. What is the official name of element 112?\n\n(A) copernicium\n(B) californium\n(C) cupenium\n(D) cernium\n(E) cuternium"
+    },
+    {
+     "day": 2,
+     "number": 30,
+     "paper_label": "Avogadro Exam",
+     "title": "Predicted appearance of element 114",
+     "problem": "Question 30.\n\nElement 114 would be placed directly below lead (element 82). At the present time, nuclear scientists have managed to synthesize only a few atoms of element 114 at any one time and thus, the physical appearance of a larger sample is not yet known. Based on its position in the periodic table, element 114 is most likely to be a\n\n(A) reddish-brown volatile liquid\n(B) a pale yellow green gas\n(C) a colourless crystal\n(D) a gray-silvery metal\n(E) a black powdery solid"
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "paper_label": "Avogadro Exam",
+     "title": "A household product containing sodium hydroxide",
+     "problem": "Question 31.\n\nSodium hydroxide, NaOH, is most likely found in which household product?\n\n(A) vinegar\n(B) soap\n(C) bleach\n(D) window cleaner\n(E) drain cleaner"
+    },
+    {
+     "day": 2,
+     "number": 32,
+     "paper_label": "Avogadro Exam",
+     "title": "A helium balloon on two different days",
+     "problem": "Question 32.\n\nA balloon was filled with helium gas to a volume of 3.0 L on a day when the atmospheric pressure was 101 kPa and the temperature was 31 $^\\circ$C. The following day, the atmospheric pressure and temperature were measured as 98.3 kPa and 33 $^\\circ$C, respectively. The volume of the balloon had not changed. Which of the following statements is consistent with these data?\n\n(A) Based on the changes in pressure and temperature that occurred, the volume of the balloon would not be expected to change.\n(B) The balloon absorbed some air from the atmosphere.\n(C) Some helium gas leaked out of the balloon.\n(D) Helium atoms in the balloon lost energy to the surroundings.\n(E) Based on the changes in pressure and temperature that occurred, the volume of the balloon should have decreased."
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "paper_label": "Avogadro Exam",
+     "title": "Preparing a diluted hydrochloric acid solution",
+     "problem": "Question 33.\n\nTo prepare exactly 250 mL of 0.10 mol/L HCl(aq) starting from 1.0 L of 0.20 mol/L HCl(aq), one should\n\n(A) slowly add exactly 125 mL of 0.20 mol/L HCl(aq) to exactly 125 mL of water.\n(B) slowly add exactly 125 mL of 0.20 mol/L HCl(aq) to about 100 mL of water and then dilute with water to a total volume of 250 mL.\n(C) evaporate 750 mL of water from 1.0 L of 0.20 mol/L HCl(aq).\n(D) slowly add exactly 125 mL of water to exactly 125 mL of 0.20 mol/L HCl(aq).\n(E) add 750 mL of 0.10 mol/L NaOH to 1.0 L of 0.20 mol/L HCl(aq)."
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "paper_label": "Avogadro Exam",
+     "title": "Distinguishing chloride from nitrate",
+     "problem": "Question 34.\n\nWhich of the following dilute solutions would allow a chemist to distinguish between dilute solutions of NaCl(aq) and $\\ce{NaNO3(aq)}$?\n\n(A) $\\ce{NaOH(aq)}$\n(B) $\\ce{HCl(aq)}$\n(C) $\\ce{NH3(aq)}$\n(D) $\\ce{H2SO4(aq)}$\n(E) $\\ce{AgNO3(aq)}$"
+    },
+    {
+     "day": 2,
+     "number": 35,
+     "paper_label": "Avogadro Exam",
+     "title": "Sodium compared with chlorine",
+     "problem": "Question 35.\n\nCompared to a chlorine atom, a sodium atom has a larger\n\n(A) radius\n(B) mass\n(C) number of electrons\n(D) ionization energy\n(E) electronegativity"
+    },
+    {
+     "day": 2,
+     "number": 36,
+     "paper_label": "Avogadro Exam",
+     "title": "Bond with the greatest ionic character",
+     "problem": "Question 36.\n\nWhich of the following bonds has the greatest ionic character?\n\n(A) C−H\n(B) O−H\n(C) O−F\n(D) H−F\n(E) C−O"
+    },
+    {
+     "day": 2,
+     "number": 37,
+     "paper_label": "Avogadro Exam",
+     "title": "Simplest formula of a hydrocarbon",
+     "problem": "Question 37.\n\nA compound is found to be 85.62% carbon by mass and 14.38% hydrogen. What is the simplest formula of this compound?\n\n(A) $\\ce{CH}$\n(B) $\\ce{CH2}$\n(C) $\\ce{CH3}$\n(D) $\\ce{CH4}$\n(E) $\\ce{C3H4}$"
+    },
+    {
+     "day": 2,
+     "number": 38,
+     "paper_label": "Avogadro Exam",
+     "title": "Water needed for a saturated mercury sulfide solution",
+     "problem": "Question 38.\n\nMercury(II) sulfide, HgS, is practically insoluble in pure water. Its solubility at 25 $^\\circ$C is probably no more than $3\\times10^{-25}$ g/L. Of the following quantities of pure water, which is the smallest quantity that could be used to make a saturated solution of HgS?\n\n$$\\begin{array}{ll}\\text{Molar masses (in g/mol)}\\\\ \\text{Hg} & 200.6\\\\ \\text{S} & 32.07\\end{array}$$\n\n(A) 20,000 L\n(B) 1000 L\n(C) 10,000 L\n(D) 2000 L\n(E) 200 L"
+    },
+    {
+     "day": 2,
+     "number": 39,
+     "paper_label": "Avogadro Exam",
+     "title": "pH after mixing hydrochloric acid and calcium hydroxide",
+     "problem": "Question 39.\n\nWhat is the pH of a solution prepared by mixing 50.0 mL of 0.010 mol/L HCl(aq) and 50.0 mL of 0.010 mol/L $\\ce{Ca(OH)2(aq)}$? Assume the temperature is 25 $^\\circ$C.\n\n$K_{\\mathrm{w}} = 1.0\\times10^{-14}$ at 25 $^\\circ$C\n\n(A) 2.00\n(B) 2.30\n(C) 7.00\n(D) 11.70\n(E) 12.00"
+    },
+    {
+     "day": 2,
+     "number": 40,
+     "paper_label": "Avogadro Exam",
+     "title": "Charge of a bromine fluoride species",
+     "problem": "Question 40.\n\nConsider the Lewis structure below. What is the charge on this molecule or ion?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2010-2-40-fig1.png\n\n(A) −2\n(B) −1\n(C) 0\n(D) +1\n(E) +2"
+    }
+   ]
+  },
+  {
+   "year": 2011,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Chem 13 News Exam",
+     "title": "States of the elements at room conditions",
+     "problem": "Question 1.\n\nAt 25 $^\\circ$C and 100 kPa, most of the known elements are\n\n(A) monatomic gases\n(B) diatomic gases\n(C) liquids\n(D) metallic solids\n(E) non-metallic or semi-metallic solids"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Ordering the boiling points of group 16 hydrides",
+     "problem": "Question 2.\n\nWhich of the following series lists the compounds in order of increasing boiling point? (from lowest to highest)\n\n(A) $\\ce{H2Te} < \\ce{H2Se} < \\ce{H2S} < \\ce{H2O}$\n(B) $\\ce{H2S} < \\ce{H2Se} < \\ce{H2Te} < \\ce{H2O}$\n(C) $\\ce{H2S} < \\ce{H2O} < \\ce{H2Se} < \\ce{H2Te}$\n(D) $\\ce{H2O} < \\ce{H2S} < \\ce{H2Se} < \\ce{H2Te}$\n(E) $\\ce{H2O} < \\ce{H2Te} < \\ce{H2Se} < \\ce{H2S}$"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Oxidation state of oxygen in compounds",
+     "problem": "Question 3.\n\nIn which of the following compounds does oxygen have the highest oxidation state?\n\n(A) $\\ce{CsO2}$\n(B) $\\ce{H2O}$\n(C) $\\ce{O2}$\n(D) $\\ce{H2O2}$\n(E) $\\ce{OF2}$"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Chem 13 News Exam",
+     "title": "The most endothermic process",
+     "problem": "Question 4.\n\nWhich of the following processes is the most endothermic?\n\n(A) $\\ce{H2O(l) -> H2O(g)}$\n(B) $\\ce{F(g) + e^- -> F^-(g)}$\n(C) $\\ce{NaCl(s) ->[H2O] NaCl(aq)}$\n(D) $\\ce{Na(g) -> Na+(g) + e^-}$\n(E) $\\ce{K+(g) + Cl^-(g) -> KCl(s)}$"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Identifying an atom from its outer configuration",
+     "problem": "Question 5.\n\nWhich of the following atoms has electrons in its outermost shell arranged in the configuration $4s^2\\,4p^3$? Assume each atom is in its lowest energy state.\n\n(A) Rb\n(B) Kr\n(C) As\n(D) Cr\n(E) Sb"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Shifting a gas-phase equilibrium",
+     "problem": "Question 6.\n\nThe following reaction reaches equilibrium in a closed reaction vessel at 200 $^\\circ$C.\n\n$\\ce{CO(g) + 3H2(g) <=> CH4(g) + H2O(g)}$, $\\Delta H^\\circ = -206\\ \\mathrm{kJ}$\n\nWhich of the following actions causes the reaction to proceed from left to right in order to restore equilibrium?\n\n(A) increasing the volume of the container, holding temperature constant\n(B) adding some $\\ce{CH4}$ gas to the system, with volume and temperature held constant\n(C) adding some $\\ce{H2}$ gas to the system, with volume and temperature held constant\n(D) increasing the temperature, holding the pressure constant\n(E) removing some CO gas from the system, with volume and temperature held constant"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Combining equilibrium constants",
+     "problem": "Question 7.\n\nAt a certain temperature, the following equilibrium constants have been measured.\n\n$$\\begin{array}{ll}\\ce{A2(s) + 2B(g) <=> 2C(g)} & K_1 = 36\\\\ \\ce{D(s) + 2E(g) <=> C(g)} & K_2 = 20\\end{array}$$\n\nWhat is the equilibrium constant at the same temperature for the reaction below?\n\n$$\\ce{1/2A2(s) + B(g) <=> D(s) + 2E(g)}$$\n\n(A) 720\n(B) 1.8\n(C) 0.56\n(D) 0.30\n(E) 0.090"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Selective precipitation with silver nitrate",
+     "problem": "Question 8.\n\nIn a particular solution, $[\\ce{Br^-}] = 0.020\\ \\mathrm{mol\\,L^{-1}}$ and $[\\ce{CrO4^2-}] = 0.0030\\ \\mathrm{mol\\,L^{-1}}$. Finely-divided solid silver nitrate, $\\ce{AgNO3}$, is slowly added to the solution. What is $[\\ce{Br^-}]$ when $\\ce{Ag2CrO4(s)}$ just begins to precipitate?\n\n$$\\begin{array}{lc} & K_{\\mathrm{sp}}\\\\ \\ce{Ag2CrO4} & 1.9\\times10^{-12}\\\\ \\ce{AgBr} & 5.2\\times10^{-13}\\end{array}$$\n\n(A) $2.1\\times10^{-8}\\ \\mathrm{mol\\,L^{-1}}$\n(B) $6.0\\times10^{-8}\\ \\mathrm{mol\\,L^{-1}}$\n(C) $2.7\\times10^{-7}\\ \\mathrm{mol\\,L^{-1}}$\n(D) $5.2\\times10^{-13}\\ \\mathrm{mol\\,L^{-1}}$\n(E) $6.4\\times10^{-4}\\ \\mathrm{mol\\,L^{-1}}$"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Formula of the compound of magnesium and nitrogen",
+     "problem": "Question 9.\n\nWhat is the formula of the stable compound formed by magnesium and nitrogen?\n\n(A) $\\ce{MgN}$\n(B) $\\ce{Mg2N}$\n(C) $\\ce{Mg3N2}$\n(D) $\\ce{Mg2N3}$\n(E) $\\ce{MgN2}$"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Protonation of anions in liquid acetic acid",
+     "problem": "Question 10.\n\nWhich of the following ions has the smallest tendency to be protonated when dissolved in liquid acetic acid, $\\ce{CH3COOH(l)}$?\n\n(A) hydroxide, $\\ce{OH^-}$\n(B) fluoride, $\\ce{F^-}$\n(C) chloride, $\\ce{Cl^-}$\n(D) bromide, $\\ce{Br^-}$\n(E) iodide, $\\ce{I^-}$"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Chem 13 News Exam",
+     "title": "X-ray and microwave radiation",
+     "problem": "Question 11.\n\nX-ray radiation is more energetic than microwave radiation because\n\n(A) photons of X-ray radiation travel faster than those of microwave radiation\n(B) photons of X-ray radiation are heavier than those of microwave radiation\n(C) X-ray radiation has a higher frequency than does microwave radiation\n(D) X-ray radiation has a longer wavelength than does microwave radiation\n(E) photons of X-ray radiation travel slower than those of microwave radiation"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Chem 13 News Exam",
+     "title": "A species with only single bonds",
+     "problem": "Question 12.\n\nWhich of the following contains only single bonds?\n\n(A) $\\ce{NO+}$\n(B) $\\ce{CO}$\n(C) $\\ce{CN^-}$\n(D) $\\ce{N2^2-}$\n(E) $\\ce{O2^2-}$"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Empirical formula from mass percentages",
+     "problem": "Question 13.\n\nWhat is the empirical formula of a compound that is 66.64% carbon, 7.45% hydrogen and 25.91% nitrogen by mass?\n\n(A) $\\ce{C3H4N}$\n(B) $\\ce{C3H4N2}$\n(C) $\\ce{C3H3N}$\n(D) $\\ce{C4H4N}$\n(E) $\\ce{C4H3N2}$"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Comparing double and single bond dissociation energies",
+     "problem": "Question 14.\n\nLet $D_{\\mathrm{C=C}}$ represent the C=C bond dissociation energy in ethene, $\\ce{H2C=CH2}$, and $D_{\\mathrm{C-C}}$ the C-C bond dissociation energy in ethane, $\\ce{H3C-CH3}$. How do these bond dissociation energies compare?\n\n(A) $D_{\\mathrm{C=C}}$ equals $D_{\\mathrm{C-C}}$\n(B) $D_{\\mathrm{C=C}}$ is exactly equal to $2 \\times D_{\\mathrm{C-C}}$\n(C) $D_{\\mathrm{C=C}}$ is exactly equal to $\\frac{1}{2} \\times D_{\\mathrm{C-C}}$\n(D) $D_{\\mathrm{C=C}}$ is greater than $D_{\\mathrm{C-C}}$ but less than $2 \\times D_{\\mathrm{C-C}}$\n(E) $D_{\\mathrm{C=C}}$ is greater than $2 \\times D_{\\mathrm{C-C}}$"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Chem 13 News Exam",
+     "title": "The most polar bond",
+     "problem": "Question 15.\n\nWhich of the following bonds is most polar?\n\n(A) B−O\n(B) B-F\n(C) C-O\n(D) C=O\n(E) C−F"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Reading a multi-step energy diagram",
+     "problem": "Question 16.\n\nConsider the following energy level diagram for the reaction $\\mathrm{R} \\rightarrow \\mathrm{P}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-1-16-fig1.png\n\nWhich of the following statements is false?\n\n(A) The conversion of R to P occurs via a two-step process.\n(B) X and Y represent reaction intermediates.\n(C) The conversion of R to P is endothermic.\n(D) At equilibrium, the rate of conversion of R to P is equal to the rate of conversion of P to R.\n(E) The rate-limiting step is the conversion of X to Y."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Iodide concentration over two silver halides",
+     "problem": "Question 17.\n\nA solution in which the bromide concentration is $2.0\\times10^{-5}\\ \\mathrm{mol\\,L^{-1}}$ is in equilibrium with solid AgBr and solid AgI. What is the concentration of iodide ion?\n\n$$\\begin{array}{lc} & K_{\\mathrm{sp}}\\\\ \\ce{AgBr} & 5.2\\times10^{-13}\\\\ \\ce{AgI} & 1.5\\times10^{-16}\\end{array}$$\n\n(A) $2.6\\times10^{-8}\\ \\mathrm{mol\\,L^{-1}}$\n(B) $5.8\\times10^{-9}\\ \\mathrm{mol\\,L^{-1}}$\n(C) $1.5\\times10^{-16}\\ \\mathrm{mol\\,L^{-1}}$\n(D) $7.5\\times10^{-12}\\ \\mathrm{mol\\,L^{-1}}$\n(E) $2.9\\times10^{-4}\\ \\mathrm{mol\\,L^{-1}}$"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Properties of the hydrogen halides",
+     "problem": "Question 18.\n\nConsider the hydrogen halides HF, HCl, HBr and HI. Which of the statements about them is true?\n\n(A) They are all strong acids.\n(B) They are all weak acids.\n(C) The boiling point increases with molar mass.\n(D) The bond dissociation energy increases with molar mass.\n(E) none of above"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Concentrations at equilibrium for a very small constant",
+     "problem": "Question 19.\n\nFor the reaction below, $K_{\\mathrm{c}} = 1.0\\times10^{-20}$.\n\n$$\\ce{2A(g) + B(g) <=> C(g)}$$\n\nIn an experiment, 1.0 mol each of A, B and C are placed in an empty 1.0 L container and then the container is quickly sealed. When equilibrium is established, which of the following will be true?\n\n(A) [A] < [B] < [C]\n(B) [A] > [B] > [C]\n(C) [A] = [B] = [C]\n(D) [A] = [B] < [C]\n(E) [A] > [B] = [C]"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Percent ionization of dilute acetic acid",
+     "problem": "Question 20.\n\nWhat percentage of $\\ce{CH3COOH}$ molecules are ionized in $1.8\\times10^{-5}\\ \\mathrm{mol\\,L^{-1}}$ $\\ce{CH3COOH(aq)}$?\n\n$K_{\\mathrm{a}}(\\ce{CH3COOH}) = 1.8\\times10^{-5}$\n\n(A) 1.8%\n(B) 4.2%\n(C) 42%\n(D) 62%\n(E) almost 100%"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Identifying a titration from its curve",
+     "problem": "Question 21.\n\nA technician recorded the following curve during a titration.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-1-21-fig1.png\n\nThe curve represents the titration of a\n\n(A) weak acid by adding strong base\n(B) strong acid by adding weak base\n(C) strong base by adding weak acid\n(D) strong base by adding strong acid\n(E) a weak base by adding strong acid"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Chem 13 News Exam",
+     "title": "The strongest oxidizing agent in a potential table",
+     "problem": "Question 22.\n\nUse the table of standard reduction potentials given below to answer questions 22 through 25.\n\n$$\\begin{array}{lr}\\text{Half–Reaction} & E^\\circ\\\\ \\ce{Ag+(aq) + e^- <=> Ag(s)} & +0.80\\ \\mathrm{V}\\\\ \\ce{O2(g) + 2H2O(l) + 4e^- <=> 4OH^-(aq)} & +0.40\\ \\mathrm{V}\\\\ \\ce{2H+(aq) + 2e^- <=> H2(g)} & 0.0\\ \\mathrm{V}\\\\ \\ce{Sn^2+(aq) + 2e^- <=> Sn(s)} & -0.14\\ \\mathrm{V}\\\\ \\ce{Ni^2+(aq) + 2e^- <=> Ni(s)} & -0.25\\ \\mathrm{V}\\\\ \\ce{Fe^2+(aq) + 2e^- <=> Fe(s)} & -0.41\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & -0.76\\ \\mathrm{V}\\\\ \\ce{2H2O(l) + 2e^- <=> H2(g) + 2OH^-(aq)} & -0.83\\ \\mathrm{V}\\\\ \\ce{Al^3+(aq) + 3e^- <=> Al(s)} & -1.66\\ \\mathrm{V}\\end{array}$$\n\nWhich of the following is the strongest oxidizing agent under standard conditions?\n\n(A) $\\ce{Ag+(aq)}$\n(B) $\\ce{Ag(s)}$\n(C) $\\ce{H+(aq)}$\n(D) $\\ce{Al(s)}$\n(E) $\\ce{Al^3+(aq)}$"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Silver produced by hydrogen",
+     "problem": "Question 23.\n\nUse the table of standard reduction potentials given below to answer questions 22 through 25.\n\n$$\\begin{array}{lr}\\text{Half–Reaction} & E^\\circ\\\\ \\ce{Ag+(aq) + e^- <=> Ag(s)} & +0.80\\ \\mathrm{V}\\\\ \\ce{O2(g) + 2H2O(l) + 4e^- <=> 4OH^-(aq)} & +0.40\\ \\mathrm{V}\\\\ \\ce{2H+(aq) + 2e^- <=> H2(g)} & 0.0\\ \\mathrm{V}\\\\ \\ce{Sn^2+(aq) + 2e^- <=> Sn(s)} & -0.14\\ \\mathrm{V}\\\\ \\ce{Ni^2+(aq) + 2e^- <=> Ni(s)} & -0.25\\ \\mathrm{V}\\\\ \\ce{Fe^2+(aq) + 2e^- <=> Fe(s)} & -0.41\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & -0.76\\ \\mathrm{V}\\\\ \\ce{2H2O(l) + 2e^- <=> H2(g) + 2OH^-(aq)} & -0.83\\ \\mathrm{V}\\\\ \\ce{Al^3+(aq) + 3e^- <=> Al(s)} & -1.66\\ \\mathrm{V}\\end{array}$$\n\nWhen $\\ce{Ag+(aq)}$ reacts completely with exactly one mole of $\\ce{H2(g)}$ under standard conditions, how many moles of solid Ag are produced?\n\n(A) 1 mol\n(B) 2 mol\n(C) 0.5 mol\n(D) 4 mol\n(E) 0.25 mol"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Cell potential for the formation of water",
+     "problem": "Question 24.\n\nUse the table of standard reduction potentials given below to answer questions 22 through 25.\n\n$$\\begin{array}{lr}\\text{Half–Reaction} & E^\\circ\\\\ \\ce{Ag+(aq) + e^- <=> Ag(s)} & +0.80\\ \\mathrm{V}\\\\ \\ce{O2(g) + 2H2O(l) + 4e^- <=> 4OH^-(aq)} & +0.40\\ \\mathrm{V}\\\\ \\ce{2H+(aq) + 2e^- <=> H2(g)} & 0.0\\ \\mathrm{V}\\\\ \\ce{Sn^2+(aq) + 2e^- <=> Sn(s)} & -0.14\\ \\mathrm{V}\\\\ \\ce{Ni^2+(aq) + 2e^- <=> Ni(s)} & -0.25\\ \\mathrm{V}\\\\ \\ce{Fe^2+(aq) + 2e^- <=> Fe(s)} & -0.41\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & -0.76\\ \\mathrm{V}\\\\ \\ce{2H2O(l) + 2e^- <=> H2(g) + 2OH^-(aq)} & -0.83\\ \\mathrm{V}\\\\ \\ce{Al^3+(aq) + 3e^- <=> Al(s)} & -1.66\\ \\mathrm{V}\\end{array}$$\n\nWhat is $E^\\circ$ for the reaction $\\ce{2H2(g) + O2(g) -> 2H2O(l)}$?\n\n(A) 1.23 V\n(B) 0.43 V\n(C) 4.06 V\n(D) 0.43 V\n(E) 2.06 V"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Chem 13 News Exam",
+     "title": "A reagent that reduces nickel(II)",
+     "problem": "Question 25.\n\nUse the table of standard reduction potentials given below to answer questions 22 through 25.\n\n$$\\begin{array}{lr}\\text{Half–Reaction} & E^\\circ\\\\ \\ce{Ag+(aq) + e^- <=> Ag(s)} & +0.80\\ \\mathrm{V}\\\\ \\ce{O2(g) + 2H2O(l) + 4e^- <=> 4OH^-(aq)} & +0.40\\ \\mathrm{V}\\\\ \\ce{2H+(aq) + 2e^- <=> H2(g)} & 0.0\\ \\mathrm{V}\\\\ \\ce{Sn^2+(aq) + 2e^- <=> Sn(s)} & -0.14\\ \\mathrm{V}\\\\ \\ce{Ni^2+(aq) + 2e^- <=> Ni(s)} & -0.25\\ \\mathrm{V}\\\\ \\ce{Fe^2+(aq) + 2e^- <=> Fe(s)} & -0.41\\ \\mathrm{V}\\\\ \\ce{Zn^2+(aq) + 2e^- <=> Zn(s)} & -0.76\\ \\mathrm{V}\\\\ \\ce{2H2O(l) + 2e^- <=> H2(g) + 2OH^-(aq)} & -0.83\\ \\mathrm{V}\\\\ \\ce{Al^3+(aq) + 3e^- <=> Al(s)} & -1.66\\ \\mathrm{V}\\end{array}$$\n\nWhich of the following reagents would spontaneously reduce $\\ce{Ni^2+(aq)}$ to Ni(s) under standard conditions?\n\n(A) $\\ce{Ag+(aq)}$\n(B) $\\ce{Ag(s)}$\n(C) $\\ce{Zn(s)}$\n(D) $\\ce{Sn(s)}$\n(E) $\\ce{Al^3+(aq)}$"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Ordering isoelectronic ions by radius",
+     "problem": "Question 26.\n\nConsider the ions $\\ce{K+}$, $\\ce{Ca^2+}$, $\\ce{Cl^-}$ and $\\ce{S^2-}$. In which series are the species listed in order of decreasing radius? (from largest to smallest)\n\n(A) $\\ce{S^2-} > \\ce{Cl^-} > \\ce{K+} > \\ce{Ca^2+}$\n(B) $\\ce{K+} > \\ce{Ca^2+} > \\ce{S^2-} > \\ce{Cl^-}$\n(C) $\\ce{S^2-} > \\ce{Ca^2+} > \\ce{Cl^-} > \\ce{K+}$\n(D) $\\ce{Ca^2+} > \\ce{K+} > \\ce{Cl^-} > \\ce{S^2-}$\n(E) $\\ce{Ca^2+} > \\ce{K+} > \\ce{S^2-} > \\ce{Cl^-}$"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Charge balance in a solution of two hydroxides",
+     "problem": "Question 27.\n\nA solution is prepared by completely dissolving a solid mixture of NaOH and $\\ce{Mg(OH)2}$ in water. For the resulting solution, which of the following conditions must be satisfied?\n\n(A) $[\\ce{Na+}] = [\\ce{Mg^2+}] = [\\ce{OH^-}]$\n(B) $[\\ce{Na+}] = [\\ce{Mg^2+}] = 3\\,[\\ce{OH^-}]$\n(C) $[\\ce{Na+}] + [\\ce{Mg^2+}] = 3\\,[\\ce{OH^-}]$\n(D) $[\\ce{Na+}] + 2\\,[\\ce{Mg^2+}] = [\\ce{OH^-}]$\n(E) $[\\ce{Na+}] + [\\ce{Mg^2+}] = [\\ce{OH^-}]$"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Water needed to dissolve strontium fluoride",
+     "problem": "Question 28.\n\nWhat is the minimum volume of water needed to dissolve completely 1.0 g $\\ce{SrF2}$?\n\n$$\\begin{array}{l}K_{\\mathrm{sp}}(\\ce{SrF2}) = 2.8\\times10^{-9}\\\\ \\text{Sr},\\ 87.62\\ \\mathrm{g\\,mol^{-1}}\\\\ \\text{F},\\ 19.00\\ \\mathrm{g\\,mol^{-1}}\\end{array}$$\n\n(A) 9.0 L\n(B) 150 L\n(C) 10.5 L\n(D) 5.6 L\n(E) 2.8 L"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Molecular geometry of sulfur tetrafluoride",
+     "problem": "Question 29.\n\nWhat is the molecular geometry of $\\ce{SF4}$?\n\n(A) T-shaped\n(B) tetrahedral\n(C) see-saw\n(D) square planar\n(E) square pyramidal"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Conjugate base of ammonia",
+     "problem": "Question 30.\n\nIn the incomplete equation below, $\\ce{NH3}$ acts as a Bronsted-Lowry acid and “X” represents a Bronsted-Lowry base. What is the conjugate base of $\\ce{NH3}$?\n\n$$\\ce{NH3 + X -> ?}$$\n\n(A) X\n(B) $\\ce{XH+}$\n(C) $\\ce{NH4+}$\n(D) $\\ce{NH2^-}$\n(E) $\\ce{OH^-}$"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Trends in first ionization energies",
+     "problem": "Question 31.\n\nWhat is the general trend observed for the first ionization energies of the elements in groups 13 through 17?\n\n(A) Ionization energies tend to increase from left to right in a period, and are approximately constant in a group.\n(B) Ionization energies tend to increase from left to right in a period, and decrease from top to bottom in a group.\n(C) Ionization energies tend to decrease from left to right in a period, and increase from top to bottom in a group.\n(D) Ionization energies tend to decrease from left to right in a period, and decrease from top to bottom in a group.\n(E) Ionization energies are approximately constant in a period, and decrease from top to bottom in a group."
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Hybridization of sulfur in sulfite",
+     "problem": "Question 32.\n\nWhat is the hybridization of the sulfur atom in the $\\ce{SO3^2-}$ ion?\n\n(A) $sp$\n(B) $sp^2$\n(C) $sp^3$\n(D) $sp^3d$\n(E) $sp^3d^2$"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Reading a phase diagram",
+     "problem": "Question 33.\n\nThe phase diagram for an unidentified substance is shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-1-33-fig1.png\n\nWhich of the following statements is true?\n\n(A) Liquid can be converted to solid by increasing the pressure at constant temperature.\n(B) The melting temperature of the solid increases as pressure increases.\n(C) Solid cannot be converted into gas without first being converted to liquid.\n(D) There is only one combination of temperature and pressure for which solid, liquid and gas can coexist.\n(E) More than one of the statements above are true."
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Balancing the oxidation of ammonia",
+     "problem": "Question 34.\n\nWhen the following equation is balanced using the smallest whole number coefficients, what is the coefficient of $\\ce{O2}$?\n\n$$\\ce{NH3 + O2 -> NO + H2O}$$\n\n(A) 2\n(B) 3\n(C) 4\n(D) 5\n(E) 6"
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Acetic acid left after adding excess base",
+     "problem": "Question 35.\n\nWhat is $[\\ce{CH3COOH}]$ at equilibrium if 0.10 moles of $\\ce{CH3COOH}$ and 0.15 moles of NaOH are dissolved in enough water to make 1.0 L of solution at 25 $^\\circ$C? For $\\ce{CH3COOH}$, $K_{\\mathrm{a}} = 1.8\\times10^{-5}$ at 25 $^\\circ$C.\n\n(A) $0\\ \\mathrm{mol\\,L^{-1}}$\n(B) $1.8\\times10^{-5}\\ \\mathrm{mol\\,L^{-1}}$\n(C) $5.6\\times10^{-10}\\ \\mathrm{mol\\,L^{-1}}$\n(D) $1.1\\times10^{-9}\\ \\mathrm{mol\\,L^{-1}}$\n(E) $1.3\\times10^{-3}\\ \\mathrm{mol\\,L^{-1}}$"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Structure of benzene",
+     "problem": "Question 36.\n\nThe following diagram is sometimes used to illustrate the structure of benzene, $\\ce{C6H6}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-1-36-fig1.png\n\nWhich of the statements concerning the structure of benzene is false?\n\n(A) The double bonds oscillate rapidly back and forth between adjacent pairs of carbon atoms.\n(B) The H-C-C angles are $120^\\circ$.\n(C) The carbon atoms form a flat hexagonal ring.\n(D) The oxidation state of carbon is −1.\n(E) The carbon-carbon bonds are all the same length."
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Concentration after several half-lives",
+     "problem": "Question 37.\n\nA particular substance, X, decomposes such that its concentration decreases by a factor of two every 35 s. If the initial concentration of X was $1.0\\ \\mathrm{mol\\,L^{-1}}$, what is [X] after exactly 140 s?\n\n(A) $0.33\\ \\mathrm{mol\\,L^{-1}}$\n(B) $0.13\\ \\mathrm{mol\\,L^{-1}}$\n(C) $0.25\\ \\mathrm{mol\\,L^{-1}}$\n(D) $0.063\\ \\mathrm{mol\\,L^{-1}}$\n(E) $0.67\\ \\mathrm{mol\\,L^{-1}}$"
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Bond energy of chlorine monofluoride",
+     "problem": "Question 38.\n\nThe bond dissociation energies for $\\ce{F2}$ and $\\ce{Cl2}$ are approximately 158 and $242\\ \\mathrm{kJ\\,mol^{-1}}$, respectively. Given that the enthalpy change for the reaction below is $\\Delta H = -54\\ \\mathrm{kJ\\,mol^{-1}}$, what is the bond dissociation energy for the F-Cl bond?\n\n$$\\ce{1/2F2(g) + 1/2Cl2(g) -> FCl(g)}$$\n\n(A) $200\\ \\mathrm{kJ\\,mol^{-1}}$\n(B) $254\\ \\mathrm{kJ\\,mol^{-1}}$\n(C) $146\\ \\mathrm{kJ\\,mol^{-1}}$\n(D) $454\\ \\mathrm{kJ\\,mol^{-1}}$\n(E) $346\\ \\mathrm{kJ\\,mol^{-1}}$"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Counting unpaired electrons",
+     "problem": "Question 39.\n\nWhich of the following has the greatest number of unpaired electrons in its ground electronic state?\n\n(A) Al\n(B) Cl\n(C) $\\ce{Ti^2+}$\n(D) $\\ce{Zn^2+}$\n(E) $\\ce{S^2-}$"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "Chem 13 News Exam",
+     "title": "Where hydrogen and hydroxide concentrations are equal",
+     "problem": "Question 40.\n\nLet HA represent a weak monoprotic acid with $K_{\\mathrm{a}} = 1.0\\times10^{-5}$. In an experiment, a 50.0 mL sample of $0.10\\ \\mathrm{mol\\,L^{-1}}$ HA(aq) is titrated with $0.10\\ \\mathrm{mol\\,L^{-1}}$ NaOH(aq). At which point during the titration are the equilibrium concentrations of $\\ce{H+}$ and $\\ce{OH^-}$ equal?\n\n(A) after the addition of exactly 25.0 mL of NaOH(aq)\n(B) after the addition of slightly less than 50.0 mL of NaOH(aq)\n(C) after the addition of exactly 50.0 mL of NaOH(aq)\n(D) after the addition of more than 50.0 mL of NaOH(aq)\n(E) The equilibrium concentrations of $\\ce{H+}$ and $\\ce{OH^-}$ are never equal."
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Avogadro Exam",
+     "title": "Particles in an atom of iodine-131",
+     "problem": "Question 1.\n\nIodine-131 is a radioactive isotope used to treat hyperthyroidism (an overactive thyroid gland) and thyroid cancer. How many protons, neutrons and electrons are there in a single atom of iodine-131?\n\n(A) 131 protons, 131 neutrons, 131 electrons\n(B) 53 protons, 78 neutrons, 53 electrons\n(C) 78 protons, 53 neutrons, 78 electrons\n(D) 53 protons, 131 neutrons, 53 electrons\n(E) 78 protons, 131 neutrons, 78 electrons"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Avogadro Exam",
+     "title": "Average atomic weight of a hypothetical element",
+     "problem": "Question 2.\n\nData are given below for the hypothetical element avogadrium, symbol Av. What is the average atomic weight of avogadrium?\n\n$$\\begin{array}{lcc}\\text{Isotope} & \\text{Relative weight} & \\text{Fractional abundance}\\\\ \\text{Av-58} & 58.017\\ \\mathrm{u} & 36.02\\%\\\\ \\text{Av-60} & 60.154\\ \\mathrm{u} & 63.98\\%\\end{array}$$\n\n(A) 58.79 u\n(B) 59.09 u\n(C) 58.55 u\n(D) 59.38 u\n(E) 59.62 u"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Avogadro Exam",
+     "title": "An incorrectly written energy equation",
+     "problem": "Question 3.\n\nWhich of the following equations is not correct?\n\n(A) $\\ce{H2(g) -> 2H(g)}$ + energy\n(B) $\\ce{Na(g) + e^- -> Na^-(g)}$ + energy\n(C) $\\ce{Mg(g)}$ + energy $\\rightarrow$ $\\ce{Mg^2+(g) + 2e^-}$\n(D) $\\ce{Cu(s)}$ + energy $\\rightarrow$ $\\ce{Cu(l)}$\n(E) $\\ce{Na+(g) + Cl^-(g) -> NaCl(s)}$ + energy"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Avogadro Exam",
+     "title": "Electron pairs around sulfur",
+     "problem": "Question 4.\n\nHow many electron pairs are there around the S atom in the $\\ce{SF3^-}$ ion?\n\n(A) three bonding pairs\n(B) three bonding pairs and one unshared pair\n(C) three bonding pairs and two unshared pairs\n(D) four bonding pairs and two unshared pairs\n(E) six bonding pairs"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Avogadro Exam",
+     "title": "Identifying an ideal gas graph",
+     "problem": "Question 5.\n\nA student prepared the following graph to illustrate one aspect of ideal gas behaviour. However, he forgot to label the axes.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-2-5-fig1.png\n\nWhich of the following graphs could it be?\n\nNote: In the responses below, the symbols have their usual meanings: $P$ is pressure; $V$ is volume; $T$ is kelvin temperature; $n$ is amount in moles.\n\n(A) $P$ versus $T$, with $n$ and $V$ held constant\n(B) $T$ versus $n$, with $P$ and $V$ held constant\n(C) $PV$ versus $T$, with $n$ held constant\n(D) $P$ versus $V$, with $n$ and $T$ held constant\n(E) $PV/T$ versus $P$, with $n$ held constant"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "paper_label": "Avogadro Exam",
+     "title": "Identifying a solid from its properties",
+     "problem": "Question 6.\n\nWhich substance, in the solid state, is likely to have the following characteristics: hard; brittle; soluble in water; high melting point?\n\n(A) $\\ce{Cl2}$\n(B) RbCl\n(C) C(diamond)\n(D) Cu\n(E) IBr"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "paper_label": "Avogadro Exam",
+     "title": "Significant figures in a mass",
+     "problem": "Question 7.\n\nThe mass of a sample is measured as 0.03050 g. How many significant figures are there in this quantity?\n\n(A) two\n(B) three\n(C) four\n(D) five\n(E) six"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "paper_label": "Avogadro Exam",
+     "title": "Description of graphite",
+     "problem": "Question 8.\n\nGraphite is best described as\n\n(A) a hard, white solid\n(B) a soft, white solid\n(C) a soft, black solid\n(D) a hard, silvery solid\n(E) a yellowish liquid"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "paper_label": "Avogadro Exam",
+     "title": "Disinfection of drinking water",
+     "problem": "Question 9.\n\nAccording to the World Health Organization, the development of methods for the disinfection of drinking water is considered one of the major achievements of modern times. Which of the following substances has been widely used to disinfect drinking water?\n\n(A) $\\ce{NaF}$\n(B) $\\ce{O2}$\n(C) $\\ce{Cl2}$\n(D) $\\ce{CO2}$\n(E) $\\ce{HCl}$"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "paper_label": "Avogadro Exam",
+     "title": "Concentration after dilution",
+     "problem": "Question 10.\n\nBy the addition of water, 40.0 mL of 8.0 mol/L HI is diluted to 160.0 mL. What is the molar concentration of HI after dilution?\n\n(A) 0.50 mol/L\n(B) 1.0 mol/L\n(C) 1.6 mol/L\n(D) 2.0 mol/L\n(E) 4.0 mol/L"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "paper_label": "Avogadro Exam",
+     "title": "A substance that gives no ions in water",
+     "problem": "Question 11.\n\nWhich of the following substances does not produce ions when it is added to water?\n\n(A) sodium metal, Na\n(B) ethanol, $\\ce{CH3CH2OH}$\n(C) citric acid, $\\ce{C6H8O7}$\n(D) carbon dioxide, $\\ce{CO2}$\n(E) potassium nitrate, $\\ce{KNO3}$"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "paper_label": "Avogadro Exam",
+     "title": "Mass of diborane produced",
+     "problem": "Question 12.\n\nHow many grams of $\\ce{B2H6}$ can be made starting with 5.00 g $\\ce{LiAlH4}$ and excess $\\ce{BF3}$, according to the following reaction?\n\n$$\\ce{3LiAlH4 + 4BF3 -> 3LiF + 3AlF3 + 2B2H6}$$\n\n(A) 1.85 g\n(B) 2.43 g\n(C) 3.65 g\n(D) 5.47 g\n(E) 7.29 g"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "paper_label": "Avogadro Exam",
+     "title": "Identifying an element from its neutron excess",
+     "problem": "Question 13.\n\nAn isotope of a particular element has a mass number of 208 and it has 46 more neutrons than protons. What is the element?\n\n(A) mercury, Hg\n(B) polonium, Po\n(C) lead, Pb\n(D) bismuth, Bi\n(E) thallium, Tl"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "paper_label": "Avogadro Exam",
+     "title": "Mass of a line of hydrogen atoms",
+     "problem": "Question 14.\n\nThe covalent radius of hydrogen is 74 pm. Assume that hydrogen atoms could be arranged side-by-side in a single line, as suggested in the diagram below. What is the mass of a line of hydrogen atoms that is exactly 10 cm long?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-2-14-fig1.png\n\n(A) $7.3\\times10^{-10}$ g\n(B) $1.1\\times10^{-15}$ g\n(C) $2.3\\times10^{-15}$ g\n(D) $1.2\\times10^{-21}$ g\n(E) $7.4\\times10^{-11}$ g"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "paper_label": "Avogadro Exam",
+     "title": "Bond angle in ethene",
+     "problem": "Question 15.\n\nWhat is the H-C-H angle in the ethene molecule, $\\ce{C2H4}$? Choose the closest value.\n\n(A) $45^\\circ$\n(B) $90^\\circ$\n(C) $109^\\circ$\n(D) $120^\\circ$\n(E) $180^\\circ$"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "paper_label": "Avogadro Exam",
+     "title": "Oxygen required in iron production",
+     "problem": "Question 16.\n\nA process for producing iron, Fe, is based on the following reactions.\n\n$$\\ce{2C(g) + O2(g) -> 2CO(g)}$$\n\n$$\\ce{Fe2O3(s) + 3CO(g) -> 2Fe(s) + 3CO2(g)}$$\n\nWhat mass of $\\ce{O2}$ is required to produce $1.0\\times10^{2}$ kg Fe?\n\n(A) 19 kg\n(B) 43 kg\n(C) 50 kg\n(D) 75 kg\n(E) 170 kg"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "paper_label": "Avogadro Exam",
+     "title": "Elements called metalloids",
+     "problem": "Question 17.\n\nTo which one of these pairs of elements does the term metalloids apply most fittingly apply?\n\n(A) potassium and strontium\n(B) nickel and silver\n(C) lithium and beryllium\n(D) sulfur and bromine\n(E) boron and silicon"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "paper_label": "Avogadro Exam",
+     "title": "Periodic properties of elements",
+     "problem": "Question 18.\n\nWhich of the following statements is true?\n\n(A) Silicon conducts electricity better than aluminum.\n(B) Sulfur is more electronegative than chlorine.\n(C) The +1 oxidation state is common for sodium but not for aluminum.\n(D) The ionic radius of $\\ce{Cl^-}$ is greater than that of $\\ce{S^2-}$.\n(E) The atomic radius of aluminum is greater than that of sodium."
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "paper_label": "Avogadro Exam",
+     "title": "The molecule with the longest bond",
+     "problem": "Question 19.\n\nWhich of the following molecules has the longest bond?\n\n(A) $\\ce{I2}$\n(B) $\\ce{IBr}$\n(C) $\\ce{ICl}$\n(D) $\\ce{Cl2}$\n(E) $\\ce{Br2}$"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "paper_label": "Avogadro Exam",
+     "title": "Finding an incorrect Lewis structure",
+     "problem": "Question 20.\n\nWhich of the following Lewis structures is incorrect?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-2-20-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 21,
+     "paper_label": "Avogadro Exam",
+     "title": "Neutrons released in uranium fission",
+     "problem": "Question 21.\n\nThe following equation represents a fission reaction in which an isotope of uranium is bombarded with neutrons. What must be the value of $x$ in order to balance the equation?\n\n$$\\ce{^1_0n + ^235_92U -> ^141_56Ba + ^92_36Kr} + x\\,\\ce{^1_0n}$$\n\n(A) 0\n(B) 1\n(C) 2\n(D) 3\n(E) 4"
+    },
+    {
+     "day": 2,
+     "number": 22,
+     "paper_label": "Avogadro Exam",
+     "title": "pH of stomach acid",
+     "problem": "Question 22.\n\nThe concentration of $\\ce{H+}$ in stomach acid is about a million times greater than it is in pure water. What is the approximate pH of stomach acid at 25 $^\\circ$C?\n\n(A) 1.0\n(B) 1.5\n(C) 2.0\n(D) 3.0\n(E) 5.5"
+    },
+    {
+     "day": 2,
+     "number": 23,
+     "paper_label": "Avogadro Exam",
+     "title": "Group of an element from successive ionization energies",
+     "problem": "Question 23.\n\nThe first six ionization energies of a particular element are shown in the graph below. To which group of the periodic table does this element belong?\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-2-23-fig1.png\n\n(A) group1\n(B) group 2\n(C) group 13\n(D) group 14\n(E) group 15"
+    },
+    {
+     "day": 2,
+     "number": 24,
+     "paper_label": "Avogadro Exam",
+     "title": "Greatest mass of metal per mole of electrons",
+     "problem": "Question 24.\n\nWhich of the following produces the greatest mass of metal upon reduction with one mole of electrons?\n\n(A) $\\ce{Al^3+}$\n(B) $\\ce{Cu^2+}$\n(C) $\\ce{Pt^2+}$\n(D) $\\ce{Mg^2+}$\n(E) $\\ce{Ag+}$"
+    },
+    {
+     "day": 2,
+     "number": 25,
+     "paper_label": "Avogadro Exam",
+     "title": "Volume of a second gas cylinder",
+     "problem": "Question 25.\n\nA 10.0 L gas cylinder contains neon gas with a measured pressure of 65.0 kPa at 315 K. The 10.0 L cylinder is then connected to an empty cylinder of unknown volume, and the neon gas expands to fill both cylinders. If the final pressure is found to be 46.3 kPa at 315 K, then what is the volume of the second cylinder?\n\n(A) 4.04 L\n(B) 13.0 L\n(C) 14.0 L\n(D) 1.87 L\n(E) 7.12 L"
+    },
+    {
+     "day": 2,
+     "number": 26,
+     "paper_label": "Avogadro Exam",
+     "title": "Atoms with half-filled subshells",
+     "problem": "Question 26.\n\nWhich of the following atoms, in their ground electronic states, does not have a half-filled subshell?\n\n(A) Ga\n(B) H\n(C) Mn\n(D) K\n(E) As"
+    },
+    {
+     "day": 2,
+     "number": 27,
+     "paper_label": "Avogadro Exam",
+     "title": "Formula of magnesium phosphate",
+     "problem": "Question 27.\n\nWhat is the formula of the stable compound that contains only magnesium and phosphate ions?\n\n(A) $\\ce{Mg2(PO4)3}$\n(B) $\\ce{MgPO4}$\n(C) $\\ce{Mg(PO4)3}$\n(D) $\\ce{Mg3PO4}$\n(E) $\\ce{Mg3(PO4)2}$"
+    },
+    {
+     "day": 2,
+     "number": 28,
+     "paper_label": "Avogadro Exam",
+     "title": "pH change on diluting hydrochloric acid",
+     "problem": "Question 28.\n\nSuppose 10.0 mL of a 1.0 mol/L solution of HCl is diluted with water to a final volume of 1.0 L. What happened to the pH of the solution?\n\n(A) The pH decreases by 10 units.\n(B) The pH increases by 10 units.\n(C) The pH decreases by 2 units.\n(D) The pH increases by 2 units.\n(E) The pH changes by less than 1 unit."
+    },
+    {
+     "day": 2,
+     "number": 29,
+     "paper_label": "Avogadro Exam",
+     "title": "Bromide ions in a mixed solution",
+     "problem": "Question 29.\n\nHow many moles of $\\ce{Br^-}$ are in 250.0 mL of a solution that is 0.148 mol/L with respect to NaBr and 0.212 mol/L with respect to $\\ce{CaBr2}$?\n\n(A) 0.572 mol\n(B) 0.090 mol\n(C) 0.143 mol\n(D) 0.360 mol\n(E) 0.427 mol"
+    },
+    {
+     "day": 2,
+     "number": 30,
+     "paper_label": "Avogadro Exam",
+     "title": "Statements about periodic trends",
+     "problem": "Question 30.\n\nSelect the one correct or the one incorrect statement.\n\n(A) Ionization energies generally decrease from left to right across a row in the periodic table.\n(B) Ionization energies generally decrease from top to bottom in a vertical group of the periodic table.\n(C) Atomic sizes generally increase from top to bottom in a vertical group of the periodic table.\n(D) The atomic radius generally decreases from left to right across a row in the periodic table.\n(E) The second ionization energy of an element is always larger than the first ionization energy."
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "paper_label": "Avogadro Exam",
+     "title": "Conditions for non-ideal gas behaviour",
+     "problem": "Question 31.\n\nDeviations from ideal gas behaviour are most evident for a gas at\n\n(A) high temperature and high pressure\n(B) low temperature and low pressure\n(C) high temperature and low pressure\n(D) low temperature and high pressure\n(E) high temperature in a large volume"
+    },
+    {
+     "day": 2,
+     "number": 32,
+     "paper_label": "Avogadro Exam",
+     "title": "Moles of one gas in a mixture",
+     "problem": "Question 32.\n\nThe partial pressures of three gases in a 5.00 L cylinder at 1000 $^\\circ$C are as follows.\n\n$\\ce{CO2}$: 239 kPa, $\\ce{H2}$: 72 kPa, $\\ce{H2O}$: 106 kPa\n\nHow many moles of $\\ce{CO2}$ are in the cylinder?\n\n(A) 0.203 mol\n(B) 0.144 mol\n(C) 0.113 mol\n(D) 0.261 mol\n(E) 0.355 mol"
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "paper_label": "Avogadro Exam",
+     "title": "Molarity of a sulfuric acid solution",
+     "problem": "Question 33.\n\nA sulfuric acid ($\\ce{H2SO4}$) solution has a density of 1.29 g/mL and it is 38% by mass $\\ce{H2SO4}$. What is the molar concentration of this solution?\n\n$$\\begin{array}{l}\\text{Molar masses, in g/mol}\\\\ \\text{H},\\ 1.008\\\\ \\text{O},\\ 16.00\\\\ \\text{S},\\ 32.07\\end{array}$$\n\n(A) 0.38 mol/L\n(B) 0.49 mol/L\n(C) 0.98 mol/L\n(D) 5.0 mol/L\n(E) 10.0 mol/L"
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "paper_label": "Avogadro Exam",
+     "title": "Identifying the central atom of an ion",
+     "problem": "Question 34.\n\nIn the structure below, X represents an unidentified element.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-2-34-fig1.png\n\nWhat is the possible identity of X?\n\n(A) carbon, C\n(B) nitrogen, N\n(C) sulfur, S\n(D) phosphorus, P\n(E) chlorine, Cl"
+    },
+    {
+     "day": 2,
+     "number": 35,
+     "paper_label": "Avogadro Exam",
+     "title": "Water retained by an airship",
+     "problem": "Question 35.\n\nA particular airship (a zeppelin or blimp) uses $\\ce{C8H16}$ as fuel.\n\n$$\\ce{C8H16 + 12O2 -> 8CO2 + 8H2O}$$\n\nTo counterbalance the weight loss of fuel used in the operation of the airship, part of the water contained in the exhaust gases must be condensed and retained. The remainder of the water and the $\\ce{CO2}$ are vented to the atmosphere. If the mass of water retained exactly offsets the mass of fuel burned, what percentage of the water is retained?\n\n(A) 22%\n(B) 39%\n(C) 11%\n(D) 61%\n(E) 78%"
+    },
+    {
+     "day": 2,
+     "number": 36,
+     "paper_label": "Avogadro Exam",
+     "title": "Isomers among four hydrocarbons",
+     "problem": "Question 36.\n\nIn the following structures for four different carbon-hydrogen compounds, a carbon atom exists wherever a line ends or meets another line, and the number of H atoms needed to complete each carbon atom’s four bonds are assumed to be present.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-2-36-fig1.png\n\nWhich two compounds are isomers with the formula $\\ce{C6H10}$?\n\n(A) (1) and (2)\n(B) (2) and (3)\n(C) (3) and (4)\n(D) (2) and (4)\n(E) (1) and (3)"
+    },
+    {
+     "day": 2,
+     "number": 37,
+     "paper_label": "Avogadro Exam",
+     "title": "Equal carbon-carbon bond lengths",
+     "problem": "Question 37.\n\nIn the following structures for four different carbon-hydrogen compounds, a carbon atom exists wherever a line ends or meets another line, and the number of H atoms needed to complete each carbon atom’s four bonds are assumed to be present.\n\nhttps://raw.githubusercontent.com/Eisatopon/chemistry-olympiads-bank/main/images/uw-2011-2-37-fig1.png\n\nRefer to the information and structures given in question 36. In which compound are all the carbon-carbon bond lengths the same?\n\n(A) (1)\n(B) (2)\n(C) (3)\n(D) (4)\n(E) none of the above"
+    },
+    {
+     "day": 2,
+     "number": 38,
+     "paper_label": "Avogadro Exam",
+     "title": "Temperature change of an endothermic reaction",
+     "problem": "Question 38.\n\nIn a well-insulated container, an endothermic chemical reaction takes place. When the reaction is done, the temperature of the contents will be\n\n(A) higher than before the reaction began\n(B) higher or lower than at the start of the reaction, depending on the heat capacities of the substances involved\n(C) the same as before the reaction began\n(D) lower than before the reaction began\n(E) independent of the heat capacities of the substances involved"
+    },
+    {
+     "day": 2,
+     "number": 39,
+     "paper_label": "Avogadro Exam",
+     "title": "Preparing an ammonium chloride solution",
+     "problem": "Question 39.\n\nTo a weighed, clean and dry 1.000 L volumetric flask is added some pure $\\ce{NH4Cl}$. The flask is reweighed. Then distilled water is added to dissolve the $\\ce{NH4Cl}$, and finally enough water is added, with stirring, to bring the solution to the 1.000 L mark. The flask is reweighed. Data are shown below.\n\n$$\\begin{array}{lr}\\text{Mass of clean and dry 1.000 L flask:} & 224.3\\ \\mathrm{g}\\\\ \\text{Mass of flask plus }\\ce{NH4Cl}\\text{:} & 280.1\\ \\mathrm{g}\\\\ \\text{Mass of flask plus }\\ce{NH4Cl}\\text{ plus water:} & 1239.5\\ \\mathrm{g}\\end{array}$$\n\nWhich of the following statements concerning the resulting solution is correct?\n\n(A) The molar concentration of $\\ce{NH4Cl}$ is 5.23 mol/L.\n(B) The density of the solution is 1.24 g/mL.\n(C) The solution is 22.6% $\\ce{NH4Cl}$ by mass.\n(D) All of A, B and C are true.\n(E) None of A, B and C are true."
+    },
+    {
+     "day": 2,
+     "number": 40,
+     "paper_label": "Avogadro Exam",
+     "title": "Time for carbon dioxide to escape from a balloon",
+     "problem": "Question 40.\n\nOne of two identical balloons contained carbon dioxide ($\\ce{CO2}$, $44\\ \\mathrm{g\\,mol^{-1}}$) and the other contained hydrogen ($\\ce{H2}$, $2.0\\ \\mathrm{g\\,mol^{-1}}$). If it took 24 hours for all of the $\\ce{H2}$ to escape from its balloon, how long did it take for all of the $\\ce{CO2}$ to escape? (Choose the closest value.)\n\nHint: For a sample of gas at a fixed temperature $T$, the average speed of molecules is inversely proportional to $m^{1/2}$, where $m$ is the molecular mass.\n\n(A) 530 hours\n(B) 110 hours\n(C) 230 hours\n(D) 1 hour\n(E) 5 hours"
+    }
+   ]
+  }
+ ]
+}
